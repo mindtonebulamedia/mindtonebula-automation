@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "brand": "MindToNebula",
+  "billing_policy": "STRICT_FREE_TIER_ONLY_NO_AUTO_BILLING",
+  "alert_thresholds_percent": {
+    "warning": 70,
+    "urgent": 85,
+    "critical": 95,
+    "hard_stop": 100
+  },
+  "services": {
+    "youtube_data_api_uploads": {
+      "metric_name": "YouTube Data API v3 videos.insert calls/day",
+      "daily_limit": 100,
+      "cost_per_upload_units": 1,
+      "estimated_per_short": 1,
+      "estimated_2_shorts_day": 2,
+      "estimated_60_shorts_month": 60,
+      "live_telemetry_source": "local_tracked_ledger"
+    },
+    "youtube_data_api_general": {
+      "metric_name": "YouTube Data API v3 general units/day",
+      "daily_limit": 10000,
+      "estimated_per_short": 5,
+      "estimated_2_shorts_day": 10,
+      "estimated_60_shorts_month": 300,
+      "live_telemetry_source": "local_tracked_ledger"
+    },
+    "gemini_api_free_tier": {
+      "metric_name": "Gemini API requests/day (Free Tier local reference)",
+      "daily_reference_limit": 250,
+      "estimated_per_short": 6,
+      "estimated_2_shorts_day": 12,
+      "estimated_60_shorts_month": 360,
+      "live_telemetry_source": "MANUAL_CHECK_REQUIRED_IN_AI_STUDIO",
+      "manual_check_url": "https://aistudio.google.com/usage"
+    },
+    "github_actions_private_repo": {
+      "metric_name": "GitHub Actions minutes/month (Private repo pool)",
+      "monthly_limit": 2000,
+      "public_repo_note": "Public repositories receive Unlimited $0 Actions minutes (still subject to 60-day inactivity rule).",
+      "estimated_minutes_per_short": 3.5,
+      "estimated_2_shorts_day_minutes": 7.0,
+      "estimated_60_shorts_month_minutes": 210.0,
+      "live_telemetry_source": "github_rest_api_plus_estimate"
+    },
+    "gmail_smtp_alerts": {
+      "metric_name": "Gmail SMTP emails/day",
+      "daily_limit": 500,
+      "estimated_daily_emails": 2,
+      "live_telemetry_source": "local_tracked_ledger"
+    },
+    "pixabay_free_api": {
+      "metric_name": "Pixabay API rate limit",
+      "rate_limit_note": "100 requests/minute (cache reused across runs)",
+      "estimated_requests_per_short": 24,
+      "live_telemetry_source": "local_cache_and_estimate"
+    },
+    "pexels_free_api": {
+      "metric_name": "Pexels API monthly limit (optional)",
+      "monthly_limit": 20000,
+      "estimated_requests_per_short": 24,
+      "live_telemetry_source": "optional_key"
+    }
+  },
+  "github_inactivity_protection": {
+    "disable_threshold_days": 60,
+    "alert_days": [30, 45, 55]
+  }
+}

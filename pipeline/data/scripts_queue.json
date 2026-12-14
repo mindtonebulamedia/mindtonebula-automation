@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "brand": "MindToNebula",
+  "scripts": [
+    {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "pillar_id": "human_body",
+      "source_id": "PMID:25830558",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25830558/",
+      "source_institution": "Annals of gastroenterology",
+      "youtube_title": "Your Gut and Brain Are Constantly Talking",
+      "hook_1_to_3_sec": "Right now, microbes inside your gut are signaling your brain.",
+      "setup_paradox": "We treat digestion and emotion like separate worlds, yet stress ties your stomach in knots. That gut feeling is real biology.",
+      "mechanism_core": "A review in the Annals of gastroenterology describes this network as the gut-brain axis. It links your brain's emotional and cognitive centers directly with your gut's enteric nervous system. Even better, your gut microbiota actively join the conversation. Signals travel both ways, from microbes to brain and brain back to microbes, through neural, endocrine, immune, and humoral pathways. Using germ-free animal models, probiotics, and antibiotics, researchers linked disrupted microbial balance to anxiety-depressive behaviors and irritable bowel syndrome.",
+      "payoff": "Your mind and digestive tract are constantly listening to each other in real time.",
+      "cta_narration": "Next time you trust a gut feeling, remember the network behind it, and follow MindToNebula for more human science.",
+      "cta_visual_cue": "Animated MindToNebula end-badge in deep space navy (#0A0F1E) with glowing cyan (#38BDF8) and amber (#F59E0B) gut-brain pulse wave and text overlay: 'Follow MindToNebula — What part of the body should we explore next?'",
+      "full_narration": "Right now, microbes inside your gut are signaling your brain. We treat digestion and emotion like separate worlds, yet stress ties your stomach in knots. That gut feeling is real biology. A review in the Annals of gastroenterology describes this network as the gut-brain axis. It links your brain's emotional and cognitive centers directly with your gut's enteric nervous system. Even better, your gut microbiota actively join the conversation. Signals travel both ways, from microbes to brain and brain back to microbes, through neural, endocrine, immune, and humoral pathways. Using germ-free animal models, probiotics, and antibiotics, researchers linked disrupted microbial balance to anxiety-depressive behaviors and irritable bowel syndrome. Your mind and digestive tract are constantly listening to each other in real time. Next time you trust a gut feeling, remember the network behind it, and follow MindToNebula for more human science.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 3,
+          "narration_segment": "Right now, microbes inside your gut are signaling your brain.",
+          "caption_text": "Gut microbes signal your brain",
+          "visual_prompt": "Vertical 9:16 stylized medical motion graphic on deep #0A0F1E background showing a luminous human silhouette; glowing #F59E0B microscopic gut microbes inside the intestines launch a bright #38BDF8 pulse upward toward the brain.",
+          "citation_badge": "Source: Annals of gastroenterology"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3,
+          "end_sec": 12,
+          "narration_segment": "We treat digestion and emotion like separate worlds, yet stress ties your stomach in knots. That gut feeling is real biology.",
+          "caption_text": "Stress meets your stomach",
+          "visual_prompt": "Vertical 9:16 split-focus anatomical diagram on #0A0F1E background; upper frame highlights glowing #38BDF8 brain emotional regions under tension while the lower frame shows #F59E0B swirling intestinal nerve ripples tightening into a glowing knot.",
+          "citation_badge": "Source: Annals of gastroenterology"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12,
+          "end_sec": 27,
+          "narration_segment": "A review in the Annals of gastroenterology describes this network as the gut-brain axis. It links your brain's emotional and cognitive centers directly with your gut's enteric nervous system. Even better, your gut microbiota actively join the conversation.",
+          "caption_text": "The two-way gut-brain axis",
+          "visual_prompt": "Vertical 9:16 editorial vector animation on #0A0F1E showing a glowing fiber-optic highway connecting brain emotional and cognitive centers to the enteric nervous system of the intestines, with stylized #F59E0B microbiota lighting up along the intestinal wall.",
+          "citation_badge": "Source: Annals of gastroenterology"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 27,
+          "end_sec": 42,
+          "narration_segment": "Signals travel both ways, from microbes to brain and brain back to microbes, through neural, endocrine, immune, and humoral pathways. Using germ-free animal models, probiotics, and antibiotics, researchers linked disrupted microbial balance to anxiety-depressive behaviors and irritable bowel syndrome.",
+          "caption_text": "Four biological signaling highways",
+          "visual_prompt": "Vertical 9:16 clean scientific infographic on #0A0F1E showing bidirectional signal packets in #38BDF8 and #F59E0B traveling up and down four labeled parallel tracks—Neural, Endocrine, Immune, Humoral—then subtly flickering out of sync to illustrate microbial disruption.",
+          "citation_badge": "Source: Annals of gastroenterology"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 42,
+          "end_sec": 50,
+          "narration_segment": "Your mind and digestive tract are constantly listening to each other in real time.",
+          "caption_text": "Listening in real time",
+          "visual_prompt": "Vertical 9:16 rhythmic anatomical motion graphic on #0A0F1E zooming out to reveal the synchronized #38BDF8 neural network of the brain and #F59E0B microbial activity in the gut pulsing in balanced harmony.",
+          "citation_badge": "Source: Annals of gastroenterology"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 50,
+          "end_sec": 57,
+          "narration_segment": "Next time you trust a gut feeling, remember the network behind it, and follow MindToNebula for more human science.",
+          "caption_text": "Follow MindToNebula for science",
+          "visual_prompt": "Vertical 9:16 sleek MindToNebula end-card on #0A0F1E featuring a minimal glowing #38BDF8 and #F59E0B gut-brain pulse waveform beneath the crisp MindToNebula brand emblem and follow prompt.",
+          "citation_badge": "Source: Annals of gastroenterology"
+        }
+      ],
+      "youtube_description": "Your gut and brain are connected by a two-way biological highway called the gut-brain axis. Microbes inside your digestive tract exchange neural, endocrine, immune, and humoral signals with your brain's emotional and cognitive centers.\n\nSource: Annals of gastroenterology (PMID:25830558) — https://pubmed.ncbi.nlm.nih.gov/25830558/\nSubscribe to MindToNebula for real science about your mind, body, and universe.\n\n#GutBrainAxis #HumanBiology #Microbiome #Neuroscience #ScienceShorts",
+      "youtube_tags": [
+        "gut brain axis",
+        "gut microbiota",
+        "enteric nervous system",
+        "human biology",
+        "neuroscience",
+        "gut feeling science",
+        "microbiome",
+        "science shorts",
+        "MindToNebula",
+        "how the body works"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 141,
+        "estimated_duration_sec": 54.6,
+        "qa_score": 86,
+        "scores_breakdown": {
+          "hook_strength": 17,
+          "scientific_accuracy": 17,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 17,
+          "cta_quality": 17
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-14T05:31:24.304561+00:00"
+    },
+    {
+      "topic_slug": "why-the-webb-telescope-beat-its-own-predictions",
+      "pillar_id": "space_universe",
+      "source_id": "DOI:10.1088/1538-3873/acb293",
+      "source_url": "https://doi.org/10.1088/1538-3873/acb293",
+      "source_institution": "Publications of the Astronomical Society of the Pacific",
+      "youtube_title": "Why the Webb Telescope Beat Its Own Predictions",
+      "hook_1_to_3_sec": "Webb didn't just work. It beat pre-launch expectations.",
+      "setup_paradox": "Before launch, scientists projected how the spacecraft, instruments, and ground system would perform. Then Webb's six-month commissioning period put those plans to the test.",
+      "mechanism_core": "According to a paper in the Astronomical Society of the Pacific's journal, Webb is fully capable of the discoveries it was built for. Better yet, its science performance beat expectations almost across the board, going deeper and faster in most cases while demonstrating the sensitivity, stability, image quality, and spectral range needed to transform our understanding of the cosmos.",
+      "payoff": "That gives astronomers one observatory able to capture everything from near-Earth asteroids all the way to the most distant galaxies.",
+      "cta_narration": "Which fascinates you more, nearby asteroids or the most distant galaxies? Tell us below, and follow MindToNebula for real space science.",
+      "cta_visual_cue": "Animated MindToNebula glowing badge in #0A0F1E, #38BDF8, and #F59E0B with an interactive split poll overlay: 'Near-Earth Asteroids vs. Distant Galaxies' and a subscribe prompt.",
+      "full_narration": "Webb didn't just work. It beat pre-launch expectations. Before launch, scientists projected how the spacecraft, instruments, and ground system would perform. Then Webb's six-month commissioning period put those plans to the test. According to a paper in the Astronomical Society of the Pacific's journal, Webb is fully capable of the discoveries it was built for. Better yet, its science performance beat expectations almost across the board, going deeper and faster in most cases while demonstrating the sensitivity, stability, image quality, and spectral range needed to transform our understanding of the cosmos. That gives astronomers one observatory able to capture everything from near-Earth asteroids all the way to the most distant galaxies. Which fascinates you more, nearby asteroids or the most distant galaxies? Tell us below, and follow MindToNebula for real space science.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 3.5,
+          "narration_segment": "Webb didn't just work. It beat pre-launch expectations.",
+          "caption_text": "Webb beat pre-launch expectations",
+          "visual_prompt": "Vertical 9:16 editorial motion graphic on a deep #0A0F1E background showing a stylized golden hexagonal JWST mirror glowing in #F59E0B and #38BDF8 calibration gridlines snapping past a target baseline bar.",
+          "citation_badge": "Source: Publications of the Astronomical Society of the Pacific"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3.5,
+          "end_sec": 12.5,
+          "narration_segment": "Before launch, scientists projected how the spacecraft, instruments, and ground system would perform. Then Webb's six-month commissioning period put those plans to the test.",
+          "caption_text": "Six months of orbital testing",
+          "visual_prompt": "Vertical 9:16 minimalist technical schematic on #0A0F1E illustrating four connected nodes—spacecraft, telescope, science instruments, and ground system—linked by #38BDF8 telemetry arcs as a 6-month timeline slider fills in #F59E0B.",
+          "citation_badge": "Source: Publications of the Astronomical Society of the Pacific"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12.5,
+          "end_sec": 24.5,
+          "narration_segment": "According to a paper in the Astronomical Society of the Pacific's journal, Webb is fully capable of the discoveries it was built for.",
+          "caption_text": "Built for cosmic discoveries",
+          "visual_prompt": "Vertical 9:16 split comparison graphic on #0A0F1E: the left panel shows a dimmer, slower 'Pre-Launch Expected Exposure' starfield, while the right panel illuminates a sharper, faster-brightening JWST view accented in #38BDF8.",
+          "citation_badge": "Source: Publications of the Astronomical Society of the Pacific"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 24.5,
+          "end_sec": 40.5,
+          "narration_segment": "Better yet, its science performance beat expectations almost across the board, going deeper and faster in most cases while demonstrating the sensitivity, stability, image quality, and spectral range needed to transform our understanding of the cosmos.",
+          "caption_text": "Deeper and faster in space",
+          "visual_prompt": "Vertical 9:16 data visualization on #0A0F1E displaying crisp #F59E0B and #38BDF8 waveform bars labeled Sensitivity, Stability, Image Quality, and Spectral Range as a deep-field exposure resolves rapidly in the background.",
+          "citation_badge": "Source: Publications of the Astronomical Society of the Pacific"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 40.5,
+          "end_sec": 49.5,
+          "narration_segment": "That gives astronomers one observatory able to capture everything from near-Earth asteroids all the way to the most distant galaxies.",
+          "caption_text": "Asteroids to distant galaxies",
+          "visual_prompt": "Vertical 9:16 stylized cosmic zoom on #0A0F1E starting on a rocky near-Earth asteroid outlined in #F59E0B, then pulling smoothly back through starfields into glowing distant galaxies framed in #38BDF8.",
+          "citation_badge": "Source: Publications of the Astronomical Society of the Pacific"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 49.5,
+          "end_sec": 56,
+          "narration_segment": "Which fascinates you more, nearby asteroids or the most distant galaxies? Tell us below, and follow MindToNebula for real space science.",
+          "caption_text": "Follow MindToNebula for space science",
+          "visual_prompt": "Vertical 9:16 end card on #0A0F1E featuring the clean MindToNebula emblem in #38BDF8 and #F59E0B, subtle orbital rings, and a topic question prompt comparing Near-Earth Asteroids and Distant Galaxies.",
+          "citation_badge": "Source: Publications of the Astronomical Society of the Pacific"
+        }
+      ],
+      "youtube_description": "During its six-month commissioning period, the James Webb Space Telescope didn't just meet its design goals—its science performance beat pre-launch expectations almost across the board. By demonstrating the sensitivity, stability, image quality, and spectral range needed to go deeper and faster, Webb can observe everything from near-Earth asteroids to the most distant galaxies.\n\nSource: Publications of the Astronomical Society of the Pacific (https://doi.org/10.1088/1538-3873/acb293)\n\nSubscribe to MindToNebula for real science about space, your body, and your mind.\n\n#JWST #JamesWebbSpaceTelescope #SpaceScience #Astronomy #MindToNebula",
+      "youtube_tags": [
+        "James Webb Space Telescope",
+        "JWST",
+        "Webb telescope",
+        "space science",
+        "astronomy",
+        "distant galaxies",
+        "near-Earth asteroids",
+        "space observatory",
+        "commissioning",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 132,
+        "estimated_duration_sec": 51.1,
+        "qa_score": 87,
+        "scores_breakdown": {
+          "hook_strength": 17,
+          "scientific_accuracy": 20,
+          "storytelling_clarity": 17,
+          "pacing_and_visual_fit": 16,
+          "cta_quality": 17
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-14T05:33:08.108826+00:00"
+    }
+  ]
+}

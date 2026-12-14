@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "brand": "MindToNebula",
+  "note": "Real local request log only. Never contains fabricated cloud quotas.",
+  "events": [
+    {
+      "timestamp_utc": "2026-12-14T05:31:13.222915+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1511,
+      "output_tokens": 1770,
+      "total_tokens": 8285
+    },
+    {
+      "timestamp_utc": "2026-12-14T05:31:24.302469+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1115,
+      "output_tokens": 136,
+      "total_tokens": 2855
+    },
+    {
+      "timestamp_utc": "2026-12-14T05:32:02.556492+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1491,
+      "output_tokens": 1796,
+      "total_tokens": 7229
+    },
+    {
+      "timestamp_utc": "2026-12-14T05:32:17.207131+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1061,
+      "output_tokens": 349,
+      "total_tokens": 4040
+    },
+    {
+      "timestamp_utc": "2026-12-14T05:32:52.224595+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_revision",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1710,
+      "output_tokens": 1801,
+      "total_tokens": 8741
+    },
+    {
+      "timestamp_utc": "2026-12-14T05:33:08.107916+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1070,
+      "output_tokens": 136,
+      "total_tokens": 2766
+    },
+    {
+      "timestamp_utc": "2026-12-14T09:11:15.198861+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-14T12:34:55.925459+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-14T12:38:11.836342+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-14T12:40:45.344843+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded your-gut-and-brain-are-having-a-two-way-conversation -> dK1DBJcHAg4"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "brand": "MindToNebula",
+  "handle": "@MindToNebula",
+  "cadence": {
+    "shorts_per_day": 2,
+    "shorts_per_week": 14,
+    "shorts_per_month_estimate": 60,
+    "publish_windows_utc": ["17:30", "23:30"],
+    "publish_windows_note": "17:30 UTC = 12:30 PM EST / 5:30 PM GMT; 23:30 UTC = 6:30 PM EST / 10:30 AM AEDT"
+  },
+  "pillars": [
+    {
+      "id": "brain_psychology",
+      "name": "Human Brain & Psychology",
+      "target_share": 0.35,
+      "weekly_slots": 5,
+      "cycle_20_slots": 7,
+      "source_provider": "pubmed",
+      "search_queries": [
+        "neuroscience cognitive bias decision making brain imaging",
+        "memory consolidation sleep hippocampus fMRI",
+        "perception optical illusion auditory brain processing",
+        "neuroplasticity emotion regulation amygdala prefrontal cortex"
+      ],
+      "avoid_patterns": [
+        "diagnostic advice",
+        "mental health treatment claims",
+        "pop-psychology myths like 10% of brain"
+      ]
+    },
+    {
+      "id": "human_body",
+      "name": "Human Body Science",
+      "target_share": 0.30,
+      "weekly_slots": 4,
+      "cycle_20_slots": 6,
+      "source_provider": "pubmed",
+      "search_queries": [
+        "human physiology circadian rhythm autonomic nervous system",
+        "human microbiome immune signaling gut brain axis",
+        "biomechanics muscle fascia cardiovascular adaptation",
+        "sensory biology thermoreception proprioception human"
+      ],
+      "avoid_patterns": [
+        "medical cure claims",
+        "supplement prescriptions",
+        "unverified clinical dosage advice"
+      ]
+    },
+    {
+      "id": "space_universe",
+      "name": "Space & Universe",
+      "target_share": 0.20,
+      "weekly_slots": 3,
+      "cycle_20_slots": 4,
+      "source_provider": "nasa_and_openalex",
+      "search_queries": [
+        "exoplanet atmosphere JWST discovery",
+        "neutron star black hole gravitational wave",
+        "solar wind magnetosphere planetary geology"
+      ],
+      "avoid_patterns": [
+        "alien life clickbait",
+        "doomsday asteroid sensationalism"
+      ]
+    },
+    {
+      "id": "strange_science",
+      "name": "Strange Science & Discoveries",
+      "target_share": 0.15,
+      "weekly_slots": 2,
+      "cycle_20_slots": 3,
+      "source_provider": "openalex",
+      "search_queries": [
+        "quantum biology magnetoreception avian navigation",
+        "extremophile tardigrade deep sea bioluminescence",
+        "fluid dynamics materials physics counterintuitive phenomenon"
+      ],
+      "avoid_patterns": [
+        "pseudoscience",
+        "paranormal claims",
+        "clickbait mysteries without peer-reviewed mechanism"
+      ]
+    }
+  ],
+  "weekly_schedule_14_slots": [
+    {"day": "Monday", "slot_a": "brain_psychology", "slot_b": "space_universe"},
+    {"day": "Tuesday", "slot_a": "human_body", "slot_b": "brain_psychology"},
+    {"day": "Wednesday", "slot_a": "strange_science", "slot_b": "human_body"},
+    {"day": "Thursday", "slot_a": "brain_psychology", "slot_b": "space_universe"},
+    {"day": "Friday", "slot_a": "human_body", "slot_b": "brain_psychology"},
+    {"day": "Saturday", "slot_a": "space_universe", "slot_b": "strange_science"},
+    {"day": "Sunday", "slot_a": "brain_psychology", "slot_b": "human_body"}
+  ],
+  "approved_source_domains": [
+    "nih.gov",
+    "pubmed.ncbi.nlm.nih.gov",
+    "pmc.ncbi.nlm.nih.gov",
+    "nasa.gov",
+    "science.nasa.gov",
+    "esa.int",
+    "nature.com",
+    "science.org",
+    "pnas.org",
+    "cell.com",
+    "nejm.org",
+    "thelancet.com",
+    "sciencedirect.com",
+    "springer.com",
+    "oup.com",
+    "mit.edu",
+    "stanford.edu",
+    "harvard.edu",
+    "ox.ac.uk",
+    "cam.ac.uk",
+    "arxiv.org",
+    "doi.org",
+    "openalex.org"
+  ]
+}

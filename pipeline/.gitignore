@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+output/
+secrets/
+*client_secret*.json
+*youtube_token*.json
+*.mp4
+*.wav
+*.mp3

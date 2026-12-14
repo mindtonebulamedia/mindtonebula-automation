@@ -1,0 +1,34 @@
+{
+  "generated_at_utc": "2026-12-14T12:37:46.683364+00:00",
+  "brand": "MindToNebula",
+  "billing_policy": "STRICT_FREE_TIER_ONLY_NO_AUTO_BILLING",
+  "overall_status": "HEALTHY_0_DOLLAR",
+  "stop_pipeline": false,
+  "tracked_usage": {
+    "gemini_requests_today_local": 6,
+    "gemini_requests_month_local": 6,
+    "gemini_live_upstream_status": "MANUAL CHECK REQUIRED in https://aistudio.google.com/usage",
+    "youtube_uploads_today": 0,
+    "youtube_uploads_daily_limit": 100,
+    "youtube_general_units_today_est": 3,
+    "youtube_general_daily_limit": 10000,
+    "gmail_emails_today": 1,
+    "gmail_daily_limit": 500
+  },
+  "projected_monthly_60_shorts": {
+    "youtube_upload_calls": 60,
+    "gemini_requests_est": 360,
+    "github_actions_minutes_est": 210.0,
+    "verdict": "Well within $0 free-tier limits when running 2 Shorts/day."
+  },
+  "github_health": {
+    "status": "NOT_CONFIGURED_LOCAL_ONLY",
+    "repo": null,
+    "visibility": "unknown",
+    "days_since_last_commit": null,
+    "disabled_workflows": [],
+    "monthly_runs_count": null,
+    "note": "Set GITHUB_REPOSITORY (owner/repo) or push to GitHub to enable live REST API checks."
+  },
+  "active_alerts": []
+}

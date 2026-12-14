@@ -1,0 +1,46 @@
+name: MindToNebula Free-Tier Quota & 60-Day Watchdog
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: pipeline
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install minimal dependencies
+        run: pip install requests python-dotenv
+
+      - name: Run Free-Tier Quota & 60-Day GitHub Protection Check
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+        run: python src/phase6_quota_monitor.py --send-alerts
+
+      - name: Persist updated watchdog state
+        run: |
+          git config user.name "mindtonebula-bot"
+          git config user.email "mindtonebulamedia@gmail.com"
+          git add data/quota_report_latest.json data/alert_history.json data/quota_usage_local.json
+          git diff --staged --quiet || git commit -m "chore(watchdog): daily quota & 60-day health snapshot [skip ci]"
+          git push || true

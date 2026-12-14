@@ -1,0 +1,40 @@
+{
+  "brand": "MindToNebula",
+  "handle": "@MindToNebula",
+  "target_audience": ["USA", "UK", "Canada", "Australia"],
+  "language": "Natural American English",
+  "duration_target_sec": {
+    "min": 45,
+    "max": 60,
+    "speaking_wpm": 155
+  },
+  "word_count_bounds": {
+    "min": 110,
+    "max": 160,
+    "ideal_min": 125,
+    "ideal_max": 148
+  },
+  "quality_gate": {
+    "min_passing_score": 80,
+    "max_revisions": 1
+  },
+  "banned_openers_and_phrases": [
+    "did you know",
+    "believe it or not",
+    "you won't believe",
+    "doctors hate",
+    "scientists are shocked",
+    "mind blown",
+    "smash that subscribe",
+    "like and subscribe right now",
+    "this cures",
+    "guaranteed to cure"
+  ],
+  "mandatory_cta_templates": [
+    "Subscribe to MindToNebula for more science that makes you think.",
+    "Would you have guessed that? Tell us in the comments, and follow MindToNebula.",
+    "Follow MindToNebula for another fascinating discovery tomorrow.",
+    "What part of the brain or cosmos should we explore next? Let us know below.",
+    "Share this with someone who loves real science, and follow MindToNebula."
+  ]
+}

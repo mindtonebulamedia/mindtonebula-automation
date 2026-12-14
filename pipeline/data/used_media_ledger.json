@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "brand": "MindToNebula",
+  "used_clips": {
+    "pixabay:9854": {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "desc": "bacterium, microbe, microorganism, germ, pathogen, magnifying glass, lens, magnification, microscopic, microbiology, biology, science, infection, medical, animation, illustration, floating, colorful, turquoise, pink, green, red",
+      "used_at": "2026-12-14T08:16:57.748542+00:00"
+    },
+    "pixabay:119967": {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "desc": "human body, male, anatomy, internal organ, brain, lung, heart, digestive system, stomach, intestine, liver, medical, healthcare, education, illustration, hologram, transparent, digital, black background, full body, science",
+      "used_at": "2026-12-14T08:16:57.748542+00:00"
+    },
+    "pixabay:262188": {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "desc": "microscope, laboratory, scientist, biology, research, experiment, petri-dish, glass-dish, specimen, sample, blue-glove, glove, examination, analysis, microbiology, medical-research, close-up, precision, laboratory-equipment, science, glass-slide",
+      "used_at": "2026-12-14T08:16:57.748542+00:00"
+    },
+    "pixabay:159049": {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "desc": "brain, neuron, neural network, synapse, neural activity, neuroscience, cognition, intelligence, knowledge, education, science, technology, digital, animation, glowing, particle, connection, blue, red, three-dimensional",
+      "used_at": "2026-12-14T08:16:57.748542+00:00"
+    },
+    "pixabay:260163": {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "desc": "neuron, neural-network, synapse, brain, nerve-cell, neural-pathway, neuroscience, cognition, intelligence, connection, abstract, animation, digital-art, tunnel, vortex, glowing, purple, pink, microscopic, energy, motion",
+      "used_at": "2026-12-14T08:16:57.748542+00:00"
+    },
+    "pixabay:143567": {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "desc": "brain, neuron, synapse, neural-network, nerve-cell, neuroscience, nervous-system, brain-activity, neural-signal, electrical-impulse, connection, dendrite, axon, scientific-research, medical-science, abstract, 3d-animation, glowing, blue, purple, cognition",
+      "used_at": "2026-12-14T08:16:57.748542+00:00"
+    },
+    "pixabay:83237": {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "desc": "coronavirus, virus, red blood cell, bloodstream, infection, pathogen, spike protein, microscopic, 3d animation, medical illustration, disease, biology, healthcare, blood cell, floating, viral particle, immune system, contagion, pandemic, pink background",
+      "used_at": "2026-12-14T08:16:57.748542+00:00"
+    },
+    "pixabay:43238": {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "desc": "man, reading, book, page-turning, traditional-robe, chinese-culture, tea-culture, tea, teapot, clay-teapot, teacup, tea-table, bamboo-screen, hand, close-up, literature, contemplation, burgundy, traditional-clothing, chinese-characters, calm",
+      "used_at": "2026-12-14T08:16:57.748542+00:00"
+    },
+    "pixabay:57049": {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "desc": "capsule, pill, medicine, pharmaceutical, pharmaceutical-production, drug, medication, healthcare, red, blue, mixing, rotation, spinning, metal-blade, manufacturing, factory, close-up, macro, pile, gelatin-capsule, dosage, 3d-animation",
+      "used_at": "2026-12-14T08:16:57.748542+00:00"
+    },
+    "pixabay:94791": {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "desc": "colon, large intestine, digestive system, digestion, anatomy, biology, organ, health, medical, 3d animation, human body, intestine, rectum, gastrointestinal tract, medical illustration, educational, isolated, rotation, colorful, cgi, anatomical model",
+      "used_at": "2026-12-14T08:16:57.748542+00:00"
+    },
+    "pixabay:235": {
+      "topic_slug": "why-the-webb-telescope-beat-its-own-predictions",
+      "desc": "space shuttle, rocket launch, liftoff, spacecraft, rocket engine, booster, exhaust plume, flame, smoke, launch pad, space exploration, aerospace, propulsion, ascent, flight, earth, cloud, blue sky, fire, technology, orbital, launch tower",
+      "used_at": "2026-12-14T08:34:09.804872+00:00"
+    },
+    "pixabay:233053": {
+      "topic_slug": "why-the-webb-telescope-beat-its-own-predictions",
+      "desc": "astronaut, satellite, space station, land, planet, space, universe",
+      "used_at": "2026-12-14T08:34:09.804872+00:00"
+    },
+    "pixabay:290111": {
+      "topic_slug": "why-the-webb-telescope-beat-its-own-predictions",
+      "desc": "space telescope, telescope, satellite, space observatory, golden mirror, hexagonal mirror, solar panel, spacecraft, orbit, deep space, galaxy, nebula, star, astronomy, space exploration, science, technology, cosmic, 3d render, digital art",
+      "used_at": "2026-12-14T08:34:09.804872+00:00"
+    },
+    "pixabay:29342": {
+      "topic_slug": "why-the-webb-telescope-beat-its-own-predictions",
+      "desc": "observatory, telescope, astronomy, la palma, canary islands, mountain, cloud, cloudscape, sky, twilight, dusk, nightfall, landscape, volcanic, science, research, high-altitude, observatory-dome, stargazing, evening",
+      "used_at": "2026-12-14T08:34:09.804872+00:00"
+    },
+    "pixabay:6044": {
+      "topic_slug": "why-the-webb-telescope-beat-its-own-predictions",
+      "desc": "nebula, beautiful wallpaper, space, cosmos, universe, star, starfield, interstellar, astronomy, cosmic-dust, gas-cloud, deep-space, colorful, abstract, animation, swirling, motion, light, fantasy, celestial, background",
+      "used_at": "2026-12-14T08:34:09.804872+00:00"
+    },
+    "pixabay:222962": {
+      "topic_slug": "why-the-webb-telescope-beat-its-own-predictions",
+      "desc": "star, nebula, space, starfield, cosmos, universe, galaxy, interstellar, deep-space, cosmic-cloud, astronomy, celestial, glowing, light, red, pink, purple, animation, zoom, abstract",
+      "used_at": "2026-12-14T08:34:09.804872+00:00"
+    },
+    "pixabay:140151": {
+      "topic_slug": "why-the-webb-telescope-beat-its-own-predictions",
+      "desc": "abstract, green, particle, light, glow, sparkle, glitter, dust, smoke, cloud, motion, floating, shimmering, dark, background, energy, cosmic, nebula, atmosphere, beautiful wallpaper, visual effect",
+      "used_at": "2026-12-14T08:34:09.804872+00:00"
+    },
+    "pixabay:2619": {
+      "topic_slug": "why-the-webb-telescope-beat-its-own-predictions",
+      "desc": "solar system, planet, sun, orbit, space, astronomy, galaxy, milky way, star, celestial body, planetary orbit, orbital motion, space animation, 3d animation, digital illustration, cosmic scene, ringed planet, moon, space object, deep space, universe",
+      "used_at": "2026-12-14T08:34:09.804872+00:00"
+    },
+    "pixabay:205776": {
+      "topic_slug": "why-the-webb-telescope-beat-its-own-predictions",
+      "desc": "planet, asteroid, asteroid belt, space, outer space, celestial body, astronomy, universe, star, starlight, orbit, cosmic, deep space, rocky, silhouette, backlight, blue glow, science fiction, animation, shadow",
+      "used_at": "2026-12-14T08:34:09.804872+00:00"
+    },
+    "pixabay:535": {
+      "topic_slug": "why-the-webb-telescope-beat-its-own-predictions",
+      "desc": "cosmos, galaxy, nebula, star, universe, deep-space, outer-space, spiral-galaxy, cosmic-dust, stellar-cloud, comet, shooting-star, interstellar, astronomy, space-animation, digital-art, science-fiction, colorful, purple, orange",
+      "used_at": "2026-12-14T08:34:09.804872+00:00"
+    }
+  }
+}

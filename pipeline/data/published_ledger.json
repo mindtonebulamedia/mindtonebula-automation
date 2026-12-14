@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "brand": "MindToNebula",
+  "published": [
+    {
+      "topic_slug": "your-gut-and-brain-are-having-a-two-way-conversation",
+      "pillar_id": "human_body",
+      "source_id": "PMID:25830558",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25830558/",
+      "youtube_video_id": "dK1DBJcHAg4",
+      "youtube_url": "https://www.youtube.com/shorts/dK1DBJcHAg4",
+      "youtube_title": "Your Gut and Brain Are Constantly Talking",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": null,
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-14T12:40:45.347163+00:00"
+    }
+  ]
+}
