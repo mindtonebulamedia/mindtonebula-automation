@@ -86,6 +86,51 @@
       "step": "youtube_videos_insert",
       "model": "youtube_data_api_v3",
       "details": "Uploaded your-gut-and-brain-are-having-a-two-way-conversation -> dK1DBJcHAg4"
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:07:25.447189+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 759,
+      "output_tokens": 272,
+      "total_tokens": 2006
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:08:34.924017+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1732,
+      "output_tokens": 1760,
+      "total_tokens": 9943
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:10:21.820848+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1186,
+      "output_tokens": 136,
+      "total_tokens": 3361
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:11:54.405513+00:00",
+      "phase": "phase5_video_producer",
+      "step": "plan_scene_queries",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 569,
+      "output_tokens": 399,
+      "total_tokens": 2454
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:14:39.985021+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

@@ -121,6 +121,16 @@
       "source_url": "https://doi.org/10.1038/d41586-024-01332-w",
       "publication_date": "2024",
       "verified_at": "2026-12-14T05:04:30.259295+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-scores-choices-across-multiple-regions",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:33876728",
+      "source_type": "NIH PubMed",
+      "source_institution": "eLife",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33876728/",
+      "publication_date": "2021",
+      "verified_at": "2026-12-15T06:06:19.568308+00:00"
     }
   ]
 }
