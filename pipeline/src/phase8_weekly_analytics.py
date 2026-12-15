@@ -165,7 +165,7 @@ def generate_ai_recommendations(
             "target_geography_us_uk_ca_au": geo_summary,
             "top_videos": top_videos[:5],
             "pillar_targets": [
-                {"id": p["id"], "name": p["name"], "target_share_percent": p["target_share_percent"]}
+                {"id": p["id"], "name": p["name"], "target_share_percent": round(float(p.get("target_share", 0)) * 100)}
                 for p in pillars_cfg.get("pillars", [])
             ],
         }
@@ -393,10 +393,15 @@ def run_weekly_analytics(dry_run: bool = False) -> int:
                 tv["likes"], tv["shares"],
             ])
 
+    engaged_rate_str = (
+        f"{ov_cur['engaged_view_rate_pct']}%"
+        if ov_cur["engaged_view_rate_pct"] is not None
+        else "N/A (0 views yet)"
+    )
     md_lines = [
         f"# MindToNebula Weekly Analytics Report ({cur_start} to {cur_end})",
         f"- **Channel:** {channel['title']} ({channel['handle']}) | **Lifetime Subscribers:** {ch_stats.get('subscriberCount', '0')} | **Lifetime Views:** {ch_stats.get('viewCount', '0')}",
-        f"- **Weekly Views:** {ov_cur['views']} (WoW: {wow['views_delta']}) | **Engaged Views:** {ov_cur['engaged_views']} | **Engaged Rate:** {ov_cur['engaged_view_rate_pct']}%",
+        f"- **Weekly Views:** {ov_cur['views']} (WoW: {wow['views_delta']}) | **Engaged Views:** {ov_cur['engaged_views']} | **Engaged Rate:** {engaged_rate_str}",
         f"- **Swiped Away %:** {ov_cur['swiped_away_exact_pct']}",
         f"- **Watch Time:** {ov_cur['watch_time_minutes']} min (WoW: {wow['watch_minutes_delta']}) | **Avg View %:** {ov_cur['avg_view_percentage']}%",
         f"- **US/UK/CA/AU Combined Share:** {geo_summary['tier1_combined_share_pct']}%",
@@ -434,7 +439,7 @@ def run_weekly_analytics(dry_run: bool = False) -> int:
          <b>Channel:</b> {html.escape(channel['title'])} ({html.escape(channel['handle'])})</p>
       <table style="border-collapse:collapse;width:100%;margin-bottom:16px;">
         <tr><td style="padding:6px;border:1px solid #cbd5e1;"><b>Views (7d)</b></td><td style="padding:6px;border:1px solid #cbd5e1;">{ov_cur['views']} ({html.escape(wow['views_delta'])})</td></tr>
-        <tr><td style="padding:6px;border:1px solid #cbd5e1;"><b>Engaged Views / Rate</b></td><td style="padding:6px;border:1px solid #cbd5e1;">{ov_cur['engaged_views']} ({ov_cur['engaged_view_rate_pct']}%)</td></tr>
+        <tr><td style="padding:6px;border:1px solid #cbd5e1;"><b>Engaged Views / Rate</b></td><td style="padding:6px;border:1px solid #cbd5e1;">{ov_cur['engaged_views']} ({engaged_rate_str})</td></tr>
         <tr><td style="padding:6px;border:1px solid #cbd5e1;"><b>Watch Time (min)</b></td><td style="padding:6px;border:1px solid #cbd5e1;">{ov_cur['watch_time_minutes']} ({html.escape(wow['watch_minutes_delta'])})</td></tr>
         <tr><td style="padding:6px;border:1px solid #cbd5e1;"><b>Avg View Duration / %</b></td><td style="padding:6px;border:1px solid #cbd5e1;">{ov_cur['avg_view_duration_sec']}s / {ov_cur['avg_view_percentage']}%</td></tr>
         <tr><td style="padding:6px;border:1px solid #cbd5e1;"><b>Net Subscribers (7d)</b></td><td style="padding:6px;border:1px solid #cbd5e1;">{ov_cur['net_subscribers']} ({html.escape(wow['net_subs_delta'])})</td></tr>
