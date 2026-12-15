@@ -8,8 +8,9 @@
 - **Phase 3: Science Research & Content Strategy** — `DONE` (PubMed `efetch`, NASA RSS, OpenAlex/Crossref fallback, duplicate detector, source log)
 - **Phase 4: AI Scriptwriting & Fact Verification Engine** — `DONE` (Dual-pass scriptwriter + ground-truth fact verifier, mandatory 3–5s CTA gate, 0–100 QA scoring)
 - **Phase 5: Automated Shorts Video Production** — `DONE` (Free neural TTS + WordBoundary-aligned scenes, full-bleed 1080×1920 unique stock clips + Gemini semantic visual match judge, sound design, mandatory CTA & dedup QA)
-- **Phase 6: Cloud Automation, YouTube Publishing, Free-Tier Quota Monitor & 60-Day GitHub Protection** — `IN PROGRESS`
-- **Phase 7–8:** Pending sequential sign-off
+- **Phase 6: Cloud Automation, YouTube Publishing, Free-Tier Quota Monitor & 60-Day GitHub Protection** — `DONE` (Isolated OAuth publisher, GitHub Actions twice-daily schedule + watchdog, Gmail SMTP alerts)
+- **Phase 7: Monetization & Digital Business Strategy** — `IN PROGRESS` (`docs/phase7_monetization_strategy.md`)
+- **Phase 8:** Pending sequential sign-off
 
 ## Operating Principles
 1. **$0 Free-Tier Only:** No paid APIs, no auto-billing, no synthetic unverified claims.
