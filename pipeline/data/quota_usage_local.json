@@ -253,6 +253,76 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:25:55.792179+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:25:55.904935+00:00",
+      "phase": "phase8_weekly_analytics",
+      "step": "youtube_channel_stats",
+      "model": "youtube_data_api_v3",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:25:56.269561+00:00",
+      "phase": "phase8_weekly_analytics",
+      "step": "yt_analytics_overview",
+      "model": "youtube_analytics_v2",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:25:56.504396+00:00",
+      "phase": "phase8_weekly_analytics",
+      "step": "yt_analytics_overview",
+      "model": "youtube_analytics_v2",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:25:56.732175+00:00",
+      "phase": "phase8_weekly_analytics",
+      "step": "yt_analytics_video",
+      "model": "youtube_analytics_v2",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:25:56.968357+00:00",
+      "phase": "phase8_weekly_analytics",
+      "step": "yt_analytics_country",
+      "model": "youtube_analytics_v2",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:26:06.988361+00:00",
+      "phase": "phase8_weekly_analytics",
+      "step": "weekly_ai_strategy",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 917,
+      "output_tokens": 1385,
+      "total_tokens": 2845
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:26:07.814438+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

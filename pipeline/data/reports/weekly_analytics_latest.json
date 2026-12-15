@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T07:13:49.179977+00:00",
+  "generated_at_utc": "2026-12-15T07:26:06.991025+00:00",
   "channel": {
     "id": "UCQhXDmJzpNC55BKvrZvCkRA",
     "title": "MindToNebula",
@@ -118,12 +118,85 @@
   ],
   "top_videos": [],
   "ai_strategy": {
-    "summary": "Real analytics retrieved cleanly; continue consistent daily Shorts output to build 7-day sample depth.",
+    "summary": "MindToNebula recorded 0 views, 0 published videos across all four content pillars, and 0.0 watch time minutes over the last 7 days, indicating a pre-launch or early-stage baseline with no audience or geographic data yet. Because there are no measured views, likes, comments, shares, or subscriber changes—and swiped-away rate requires a YouTube Studio UI check—there is no historical retention or Tier-1 geography signal to optimize against yet. The immediate priority is publishing an initial 14-Short slate aligned with target pillar shares to establish baseline view velocity, average view percentage, and US/UK/CA/AU reach.",
     "recommendations": [
-      "Audit opening 1-3 second visual & verbal pattern interrupts on lowest-retention Shorts.",
-      "Keep 35/30/20/15 pillar mix and link top Shorts to a biweekly long-form compilation via Related Video."
+      "Establish a 2-Shorts-per-day publishing cadence across the target 35/30/20/15 pillar split to generate initial Shorts feed testing and collect first-week retention and Tier-1 geography baselines.",
+      "Open every Short within the first 1.5 seconds using a direct visual contrast or counterintuitive question (no channel intros or slow fades) to protect against early swipes before Studio UI swiped-away metrics populate.",
+      "Keep target runtime tight (25–38 seconds) with pattern interrupts every 3–4 seconds—alternating bold captions, micro-zooms, and clean science diagrams—to drive average view percentage above 100% via seamless loop endings.",
+      "Track US, UK, CA, and AU view share alongside YouTube Studio UI 'Viewed vs. Swiped Away' after the first 7 days of uploads, then double down on the top-performing hook structure within brain_psychology and human_body."
     ],
-    "next_week_14_topics": []
+    "next_week_14_topics": [
+      {
+        "pillar_id": "brain_psychology",
+        "working_title": "Why Your Brain Deletes 90% of Your Dreams",
+        "hook_angle": "Start with 'You forgot a whole movie you watched last night—here is the chemical switch your brain flips the second you wake up.'"
+      },
+      {
+        "pillar_id": "brain_psychology",
+        "working_title": "The 200-Millisecond Delay You Live Inside",
+        "hook_angle": "Open on a finger snap: 'You have never actually seen the present—your brain stitches together a 200ms delayed replay.'"
+      },
+      {
+        "pillar_id": "brain_psychology",
+        "working_title": "Why Time Speeds Up Every Decade You Age",
+        "hook_angle": "Use a shrinking timeline visual: 'Why did summer feel endless at age 8, while entire months vanish now?'"
+      },
+      {
+        "pillar_id": "brain_psychology",
+        "working_title": "How Your Brain Edits Your Blind Spot",
+        "hook_angle": "Interactive 3-second test on screen: 'Stare at the dot—your brain is about to fake what is right beside it.'"
+      },
+      {
+        "pillar_id": "brain_psychology",
+        "working_title": "The Doorway Effect: Why You Forget Why You Walked In",
+        "hook_angle": "Point-of-view doorway cut: 'Walk through one frame and your brain hits save-and-clear on short-term memory.'"
+      },
+      {
+        "pillar_id": "human_body",
+        "working_title": "Why Stomach Acid Doesn't Digest You Alive",
+        "hook_angle": "Show a razor blade dissolving comparison: 'Your stomach acid can corrode metal, yet your own tissue survives every day.'"
+      },
+      {
+        "pillar_id": "human_body",
+        "working_title": "The Hidden Organ You Didn't Know You Had Until 2018",
+        "hook_angle": "Open with an anatomy scan zoom: 'Scientists missed a fluid-filled network wrapped around your organs for centuries.'"
+      },
+      {
+        "pillar_id": "human_body",
+        "working_title": "Why Goosebumps Are a 100-Million-Year-Old Glitch",
+        "hook_angle": "Macro shot of arm hair rising: 'Your body still tries to puff up fur you no longer have—here is the nerve reflex behind it.'"
+      },
+      {
+        "pillar_id": "human_body",
+        "working_title": "How Fast a Single Sneeze Actually Travels",
+        "hook_angle": "High-speed droplet slow-mo: 'One sneeze fires tens of thousands of droplets across a room faster than you think.'"
+      },
+      {
+        "pillar_id": "space_universe",
+        "working_title": "The Silent Reason Space Would Boil Your Saliva",
+        "hook_angle": "Open with a vacuum chamber demo: 'In space you don't freeze first—low pressure makes liquids boil at body temperature.'"
+      },
+      {
+        "pillar_id": "space_universe",
+        "working_title": "One Teaspoon of a Neutron Star vs. Every Human",
+        "hook_angle": "Scale comparison graphic: 'A sugar-cube-sized scoop of this collapsed star outweighs a mountain range.'"
+      },
+      {
+        "pillar_id": "space_universe",
+        "working_title": "Why We Only Ever See One Side of the Moon",
+        "hook_angle": "Orbital top-down animation: 'The Moon spins—just at the exact speed that hides its far side from Earth forever.'"
+      },
+      {
+        "pillar_id": "strange_science",
+        "working_title": "The Metal That Melts in the Palm of Your Hand",
+        "hook_angle": "Pouring liquid silver-colored metal into a palm: 'It looks like steel at room temperature, until your body heat turns it to liquid.'"
+      },
+      {
+        "pillar_id": "strange_science",
+        "working_title": "Why Hot Water Can Sometimes Freeze Faster Than Cold",
+        "hook_angle": "Split-screen ice tray timelapse: 'Pour boiling water into a freezer and under specific conditions it beats cold water to ice.'"
+      }
+    ]
   },
   "free_tier_status": "HEALTHY_0_DOLLAR"
 }
