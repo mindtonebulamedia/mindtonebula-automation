@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T06:14:37.972569+00:00",
+  "generated_at_utc": "2026-12-15T06:26:32.129307+00:00",
   "brand": "MindToNebula",
   "billing_policy": "STRICT_FREE_TIER_ONLY_NO_AUTO_BILLING",
   "overall_status": "HEALTHY_0_DOLLAR",
@@ -12,7 +12,7 @@
     "youtube_uploads_daily_limit": 100,
     "youtube_general_units_today_est": 0,
     "youtube_general_daily_limit": 10000,
-    "gmail_emails_today": 0,
+    "gmail_emails_today": 1,
     "gmail_daily_limit": 500
   },
   "projected_monthly_60_shorts": {
@@ -27,9 +27,9 @@
     "visibility": "public",
     "days_since_last_commit": 0.0,
     "disabled_workflows": [],
-    "monthly_runs_count": 1,
-    "estimated_monthly_minutes": 3.5,
-    "last_commit_utc": "2026-12-15T06:02:44Z"
+    "monthly_runs_count": 2,
+    "estimated_monthly_minutes": 7.0,
+    "last_commit_utc": "2026-12-15T06:14:40Z"
   },
   "active_alerts": []
 }
