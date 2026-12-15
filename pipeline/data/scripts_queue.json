@@ -203,6 +203,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-14T05:33:08.108826+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-separates-accuracy-from-confidence",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:35580701",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35580701/",
+      "source_institution": "Behavioural brain research",
+      "youtube_title": "How Your Brain Separates Accuracy From Confidence",
+      "hook_1_to_3_sec": "Your brain can make the right choice while confidence falls apart.",
+      "setup_paradox": "We usually assume accuracy and certainty move together. Yet blocking glutamate receptors can cleanly split those two systems apart.",
+      "mechanism_core": "In a double-blind fMRI study in Behavioural Brain Research, scientists used ketamine to block NMDA glutamate receptors during visual choices. Participants stayed just as fast and just as accurate. Their perception held steady. Yet their metacognition, their ability to judge their own confidence, deteriorated. While overall brain activity showed no detectable change, exploratory scans revealed increased connectivity between frontal and posterior brain regions during confidence ratings, suggesting extra cross-talk can scramble self-monitoring.",
+      "payoff": "So getting an answer right and knowing you got it right run on separate neural tracks.",
+      "cta_narration": "Ever doubted a snap judgment you actually nailed? Share below, and follow MindToNebula for more real brain science.",
+      "cta_visual_cue": "Animated MindToNebula end-badge in #38BDF8 cyan and #F59E0B amber with topic question overlay: 'Ever doubted a snap judgment you nailed?'",
+      "full_narration": "Your brain can make the right choice while confidence falls apart. We usually assume accuracy and certainty move together. Yet blocking glutamate receptors can cleanly split those two systems apart. In a double-blind fMRI study in Behavioural Brain Research, scientists used ketamine to block NMDA glutamate receptors during visual choices. Participants stayed just as fast and just as accurate. Their perception held steady. Yet their metacognition, their ability to judge their own confidence, deteriorated. While overall brain activity showed no detectable change, exploratory scans revealed increased connectivity between frontal and posterior brain regions during confidence ratings, suggesting extra cross-talk can scramble self-monitoring. So getting an answer right and knowing you got it right run on separate neural tracks. Ever doubted a snap judgment you actually nailed? Share below, and follow MindToNebula for more real brain science.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 4,
+          "narration_segment": "Your brain can make the right choice while confidence falls apart.",
+          "caption_text": "Right choice, broken confidence",
+          "visual_prompt": "Vertical 9:16 editorial motion graphics on a deep navy #0A0F1E background. Split-screen clean diagram: lower half shows a cyan #38BDF8 Perception Engine eye icon locking onto a visual choice with a crisp checkmark; upper half shows a translucent 3D brain housing an amber #F59E0B Confidence Dial whose needle suddenly trembles.",
+          "citation_badge": ""
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 4,
+          "end_sec": 11.5,
+          "narration_segment": "We usually assume accuracy and certainty move together. Yet blocking glutamate receptors can cleanly split those two systems apart.",
+          "caption_text": "Two systems split apart",
+          "visual_prompt": "Vertical 9:16 motion diagram on #0A0F1E. A cyan #38BDF8 Accuracy track and an amber #F59E0B Certainty dial move in sync until a glowing molecular block snaps onto a stylized glutamate receptor icon, cleanly separating the upper and lower circuits.",
+          "citation_badge": "Source: Behavioural brain research"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 11.5,
+          "end_sec": 24.5,
+          "narration_segment": "In a double-blind fMRI study in Behavioural Brain Research, scientists used ketamine to block NMDA glutamate receptors during visual choices. Participants stayed just as fast and just as accurate. Their perception held steady.",
+          "caption_text": "Perception stayed fast and accurate",
+          "visual_prompt": "Vertical 9:16 stylized science diagram on #0A0F1E. Subtle #38BDF8 fMRI brain slice outline hovers above the lower Perception Engine, which smoothly processes crisp visual targets with steady reaction-time bars and uninterrupted #38BDF8 checkmarks.",
+          "citation_badge": "Source: Behavioural brain research"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 24.5,
+          "end_sec": 42,
+          "narration_segment": "Yet their metacognition, their ability to judge their own confidence, deteriorated. While overall brain activity showed no detectable change, exploratory scans revealed increased connectivity between frontal and posterior brain regions during confidence ratings, suggesting extra cross-talk can scramble self-monitoring.",
+          "caption_text": "Extra cross-talk scrambles self-monitoring",
+          "visual_prompt": "Vertical 9:16 translucent 3D brain diagram on #0A0F1E. Overall brain brightness stays flat in muted #38BDF8, while glowing amber #F59E0B front-to-back neural cables surge into rapid pulsing cross-talk between frontal hubs and posterior sensory areas, causing the Confidence Dial needle to jitter wildly.",
+          "citation_badge": "Source: Behavioural brain research"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 42,
+          "end_sec": 49.5,
+          "narration_segment": "So getting an answer right and knowing you got it right run on separate neural tracks.",
+          "caption_text": "Two separate neural tracks",
+          "visual_prompt": "Vertical 9:16 clean split-screen schematic on #0A0F1E. The lower cyan #38BDF8 Perception Engine path runs straight and calm, while the upper amber #F59E0B Confidence Dial path highlights distinct frontal-posterior wiring, visually underscoring their separation.",
+          "citation_badge": "Source: Behavioural brain research"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 49.5,
+          "end_sec": 56.5,
+          "narration_segment": "Ever doubted a snap judgment you actually nailed? Share below, and follow MindToNebula for more real brain science.",
+          "caption_text": "Follow MindToNebula for brain science",
+          "visual_prompt": "Vertical 9:16 minimal end card on #0A0F1E. Glowing cyan #38BDF8 MindToNebula badge centers above an amber #F59E0B question overlay reading 'Ever doubted a snap judgment you nailed?' with a subtle prompt toward the comments.",
+          "citation_badge": ""
+        }
+      ],
+      "youtube_description": "Can your brain make the right visual call while losing the ability to tell if it's right? In a double-blind fMRI study, blocking NMDA glutamate receptors impaired confidence judgments without slowing reaction times or hurting perception, while increasing front-to-back brain connectivity.\n\nSource: Behavioural brain research (PMID:35580701) — https://pubmed.ncbi.nlm.nih.gov/35580701/\n\nSubscribe to MindToNebula for real science about your mind, body, and universe.\n\n#Neuroscience #BrainScience #Psychology #Metacognition #MindToNebula",
+      "youtube_tags": [
+        "neuroscience",
+        "brain science",
+        "metacognition",
+        "psychology",
+        "fMRI study",
+        "glutamate receptors",
+        "confidence",
+        "decision making",
+        "MindToNebula",
+        "science shorts"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 136,
+        "estimated_duration_sec": 52.6,
+        "qa_score": 88,
+        "scores_breakdown": {
+          "hook_strength": 17,
+          "scientific_accuracy": 17,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 18,
+          "cta_quality": 18
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-15T06:10:21.823288+00:00"
     }
   ]
 }
