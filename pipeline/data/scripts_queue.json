@@ -304,6 +304,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-15T06:10:21.823288+00:00"
+    },
+    {
+      "topic_slug": "how-gut-microbes-send-chemical-signals-to-your-brain",
+      "pillar_id": "human_body",
+      "source_id": "PMID:35903003",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35903003/",
+      "source_institution": "Gut microbes",
+      "youtube_title": "How Gut Microbes Send Chemical Signals to Your Brain",
+      "hook_1_to_3_sec": "Your gut microbes don't just digest food. They signal your brain.",
+      "setup_paradox": "Most people assume digestion stays in the gut, separate from your thoughts. Yet your brain and microbes hold constant two-way conversations.",
+      "mechanism_core": "A review in Gut Microbes explains how this gut-brain axis works. Tiny microbes take molecules from your diet and your body, transforming them into specialized metabolites. Even a single metabolite or its derivatives can act as a key trigger in this crosstalk. These chemical messengers work through a connected network of nerve, immune, and hormone pathways, with local and body-wide effects. Researchers have also linked gut microbe shifts to neurological and psychiatric disorders.",
+      "payoff": "Even so, scientists are still working to map the exact molecular steps showing how these metabolites change brain function.",
+      "cta_narration": "Which pathway surprises you most? Follow MindToNebula for more science from inside your body.",
+      "cta_visual_cue": "Animated MindToNebula end-badge glowing in #38BDF8 and #F59E0B over #0A0F1E background, paired with a clean overlay question: 'Nerve, Immune, or Hormone — Which Pathway Surprises You Most?'",
+      "full_narration": "Your gut microbes don't just digest food. They signal your brain. Most people assume digestion stays in the gut, separate from your thoughts. Yet your brain and microbes hold constant two-way conversations. A review in Gut Microbes explains how this gut-brain axis works. Tiny microbes take molecules from your diet and your body, transforming them into specialized metabolites. Even a single metabolite or its derivatives can act as a key trigger in this crosstalk. These chemical messengers work through a connected network of nerve, immune, and hormone pathways, with local and body-wide effects. Researchers have also linked gut microbe shifts to neurological and psychiatric disorders. Even so, scientists are still working to map the exact molecular steps showing how these metabolites change brain function. Which pathway surprises you most? Follow MindToNebula for more science from inside your body.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 3,
+          "narration_segment": "Your gut microbes don't just digest food. They signal your brain.",
+          "caption_text": "MICROBES SIGNAL YOUR BRAIN",
+          "visual_prompt": "9:16 vertical stylized scientific cutaway of a translucent human silhouette on a deep navy #0A0F1E background; glowing cyan #38BDF8 microbes inside the lower gut launch bright amber #F59E0B signal pulses straight upward toward an illuminated brain at the top.",
+          "citation_badge": "Source: Gut microbes"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3,
+          "end_sec": 12,
+          "narration_segment": "Most people assume digestion stays in the gut, separate from your thoughts. Yet your brain and microbes hold constant two-way conversations.",
+          "caption_text": "CONSTANT TWO-WAY CONVERSATIONS",
+          "visual_prompt": "9:16 vertical motion graphic on #0A0F1E showing a dotted boundary line dividing the gut and brain briefly shatter, replaced by glowing bidirectional #38BDF8 and #F59E0B light streams flowing smoothly up and down the torso.",
+          "citation_badge": "Source: Gut microbes"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12,
+          "end_sec": 23,
+          "narration_segment": "A review in Gut Microbes explains how this gut-brain axis works. Tiny microbes take molecules from your diet and your body, transforming them into specialized metabolites.",
+          "caption_text": "MICROBES CRAFT CHEMICAL METABOLITES",
+          "visual_prompt": "9:16 vertical close-up animation inside the gut lumen on #0A0F1E; geometric food and host molecules enter stylized #38BDF8 microbial chemistry nodes and emerge transformed as glowing #F59E0B metabolite spheres.",
+          "citation_badge": "Source: Gut microbes"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 23,
+          "end_sec": 42,
+          "narration_segment": "Even a single metabolite or its derivatives can act as a key trigger in this crosstalk. These chemical messengers work through a connected network of nerve, immune, and hormone pathways, with local and body-wide effects. Researchers have also linked gut microbe shifts to neurological and psychiatric disorders.",
+          "caption_text": "NERVE, IMMUNE & HORMONE TRACKS",
+          "visual_prompt": "9:16 vertical cutaway on #0A0F1E showing a single bright #F59E0B metabolite sphere triggering three glowing upward tracks—a pulsing #38BDF8 nerve fiber, an immune-cell pathway, and a bloodstream hormone channel—lighting up the brain while subtle shifts ripple through the gut flora below.",
+          "citation_badge": "Source: Gut microbes (PMID:35903003)"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 42,
+          "end_sec": 51,
+          "narration_segment": "Even so, scientists are still working to map the exact molecular steps showing how these metabolites change brain function.",
+          "caption_text": "MAPPING THE MOLECULAR STEPS",
+          "visual_prompt": "9:16 vertical editorial diagram on #0A0F1E zooming into the brain at the top of the silhouette, where glowing #38BDF8 neural nodes connect partially while faint dotted #F59E0B blueprint lines highlight unmapped molecular pathways.",
+          "citation_badge": "Source: Gut microbes"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 51,
+          "end_sec": 56,
+          "narration_segment": "Which pathway surprises you most? Follow MindToNebula for more science from inside your body.",
+          "caption_text": "WHICH PATHWAY SURPRISES YOU?",
+          "visual_prompt": "9:16 vertical clean MindToNebula end card on #0A0F1E with the three glowing tracks converging into an animated #38BDF8 and #F59E0B MindToNebula logo badge and a crisp prompt asking viewers which pathway surprised them most.",
+          "citation_badge": "MindToNebula"
+        }
+      ],
+      "youtube_description": "The microbes in your gut do far more than break down food—they transform dietary and host molecules into specialized metabolites that communicate with your brain. This two-way gut-brain axis operates across nerve, immune, and hormone pathways, and scientists are still working to map every molecular step.\n\nSource: Review in Gut Microbes (PMID:35903003) — https://pubmed.ncbi.nlm.nih.gov/35903003/\n\nSubscribe to MindToNebula for real, verified science about the world, your body, and your mind.\n\n#GutBrainAxis #Microbiome #HumanBodyScience #Neuroscience #MindToNebula",
+      "youtube_tags": [
+        "gut brain axis",
+        "gut microbes",
+        "microbiome",
+        "metabolites",
+        "human body science",
+        "neuroscience",
+        "brain science",
+        "science shorts",
+        "MindToNebula",
+        "biology explained"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 138,
+        "estimated_duration_sec": 53.4,
+        "qa_score": 90,
+        "scores_breakdown": {
+          "hook_strength": 17,
+          "scientific_accuracy": 19,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 18,
+          "cta_quality": 18
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-15T23:12:49.596507+00:00"
     }
   ]
 }

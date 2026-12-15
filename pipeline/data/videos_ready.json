@@ -185,6 +185,66 @@
       },
       "status": "ready_for_upload",
       "produced_at": "2026-12-15T06:14:36.968804+00:00"
+    },
+    {
+      "topic_slug": "how-gut-microbes-send-chemical-signals-to-your-brain",
+      "pillar_id": "human_body",
+      "source_id": "PMID:35903003",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35903003/",
+      "video_path": "output/videos/how-gut-microbes-send-chemical-signals-to-your-brain.mp4",
+      "youtube_title": "How Gut Microbes Send Chemical Signals to Your Brain",
+      "youtube_description": "The microbes in your gut do far more than break down food—they transform dietary and host molecules into specialized metabolites that communicate with your brain. This two-way gut-brain axis operates across nerve, immune, and hormone pathways, and scientists are still working to map every molecular step.\n\nSource: Review in Gut Microbes (PMID:35903003) — https://pubmed.ncbi.nlm.nih.gov/35903003/\n\nSubscribe to MindToNebula for real, verified science about the world, your body, and your mind.\n\n#GutBrainAxis #Microbiome #HumanBodyScience #Neuroscience #MindToNebula",
+      "youtube_tags": [
+        "gut brain axis",
+        "gut microbes",
+        "microbiome",
+        "metabolites",
+        "human body science",
+        "neuroscience",
+        "brain science",
+        "science shorts",
+        "MindToNebula",
+        "biology explained"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Original Procedural Motion",
+        "Pixabay Video (#197482)",
+        "Pixabay Video (#250975)",
+        "Pixabay Video (#321183)",
+        "Pixabay Video (#329197)",
+        "Pixabay Video (#359786)",
+        "Pixabay Video (#37422)",
+        "Pixabay Video (#389860)",
+        "Pixabay Video (#391306)",
+        "Pixabay Video (#85063)",
+        "Pixabay Video (#94792)"
+      ],
+      "used_media_uids": [
+        "pixabay:321183",
+        "pixabay:94792",
+        "pixabay:250975",
+        "pixabay:391306",
+        "pixabay:197482",
+        "pixabay:85063",
+        "pixabay:389860",
+        "pixabay:37422",
+        "pixabay:329197",
+        "pixabay:359786"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 27659470,
+        "duration_sec": 53.0,
+        "resolution": "1080x1920",
+        "scene_count": 11,
+        "unique_stock_clips": 10,
+        "mean_volume_db": -14.9,
+        "cta_start_sec": 46.81,
+        "cta_duration_sec": 6.19,
+        "cta_verified": true
+      },
+      "status": "ready_for_upload",
+      "produced_at": "2026-12-15T23:15:11.083000+00:00"
     }
   ]
 }
