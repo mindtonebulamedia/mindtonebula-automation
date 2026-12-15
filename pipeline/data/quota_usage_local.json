@@ -131,6 +131,67 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:10:59.858486+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:11:00.157527+00:00",
+      "phase": "phase8_weekly_analytics",
+      "step": "youtube_channel_stats",
+      "model": "youtube_data_api_v3",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:11:01.890659+00:00",
+      "phase": "phase8_weekly_analytics",
+      "step": "yt_analytics_overview",
+      "model": "youtube_analytics_v2",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:11:02.509893+00:00",
+      "phase": "phase8_weekly_analytics",
+      "step": "yt_analytics_overview",
+      "model": "youtube_analytics_v2",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:11:02.926910+00:00",
+      "phase": "phase8_weekly_analytics",
+      "step": "yt_analytics_video",
+      "model": "youtube_analytics_v2",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:11:03.745889+00:00",
+      "phase": "phase8_weekly_analytics",
+      "step": "yt_analytics_country",
+      "model": "youtube_analytics_v2",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:11:11.786016+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }
