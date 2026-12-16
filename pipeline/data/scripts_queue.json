@@ -505,6 +505,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-16T16:54:38.614110+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-scores-choices-across-multiple-regions",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:33876728",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33876728/",
+      "source_institution": "eLife",
+      "youtube_title": "Your Brain Has No Single Decision Center",
+      "hook_1_to_3_sec": "Your brain has no single headquarters for making a choice.",
+      "setup_paradox": "Intuition says one command center weighs the pros and cons, since deciding feels unified. Yet recordings in rats, monkeys, and humans tell a different story.",
+      "mechanism_core": "To bias choices toward higher expected rewards, your brain encodes action values. Earlier studies spotted these signals in multiple areas, though serial correlations in neural activity might have inflated past estimates. In eLife, researchers ran permutation and surrogate statistical tests on recordings from the striatum, frontal cortex, and hippocampus. Strong evidence shows those action-value signals aren't just correlation artifacts. They're broadly distributed across these regions and intermixed with other decision signals.",
+      "payoff": "So when you weigh two options, there's no lone decision button. Value signals spread across multiple regions, quietly nudging your next move.",
+      "cta_narration": "What simple choice took you too long today? Comment below and follow MindToNebula.",
+      "cta_visual_cue": "Animated MindToNebula end-badge in cyan and amber with on-screen prompt: 'What simple choice took you too long today?'",
+      "full_narration": "Your brain has no single headquarters for making a choice. Intuition says one command center weighs the pros and cons, since deciding feels unified. Yet recordings in rats, monkeys, and humans tell a different story. To bias choices toward higher expected rewards, your brain encodes action values. Earlier studies spotted these signals in multiple areas, though serial correlations in neural activity might have inflated past estimates. In eLife, researchers ran permutation and surrogate statistical tests on recordings from the striatum, frontal cortex, and hippocampus. Strong evidence shows those action-value signals aren't just correlation artifacts. They're broadly distributed across these regions and intermixed with other decision signals. So when you weigh two options, there's no lone decision button. Value signals spread across multiple regions, quietly nudging your next move. What simple choice took you too long today? Comment below and follow MindToNebula.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 3,
+          "narration_segment": "Your brain has no single headquarters for making a choice.",
+          "caption_text": "NO SINGLE DECISION HEADQUARTERS",
+          "visual_prompt": "9:16 vertical stylized motion graphic on a deep #0A0F1E navy background. A translucent 3D brain faces two glowing choice icons floating in the foreground while a single targeting ring over one spot fades away, accented in #38BDF8 cyan and #F59E0B amber.",
+          "citation_badge": "Source: eLife"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3,
+          "end_sec": 12,
+          "narration_segment": "Intuition says one command center weighs the pros and cons, since deciding feels unified. Yet recordings in rats, monkeys, and humans tell a different story.",
+          "caption_text": "MANY REGIONS, NOT ONE",
+          "visual_prompt": "9:16 vertical editorial science animation on a #0A0F1E background. A lone glowing command-center dial dissolves into clean comparative diagrams of rat, monkey, and human brains showing subtle #38BDF8 cyan neural activity across multiple areas.",
+          "citation_badge": "Source: eLife"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12,
+          "end_sec": 27,
+          "narration_segment": "To bias choices toward higher expected rewards, your brain encodes action values. Earlier studies spotted these signals in multiple areas, though serial correlations in neural activity might have inflated past estimates.",
+          "caption_text": "ACTION VALUES VS. CORRELATION NOISE",
+          "visual_prompt": "9:16 vertical motion graphic on a #0A0F1E background. Rising #F59E0B amber expected-reward bars appear beside two choice icons as #38BDF8 cyan signal waveforms travel across brain zones, overlaid with a fine interference grid representing serial correlations.",
+          "citation_badge": "Source: eLife"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 27,
+          "end_sec": 42,
+          "narration_segment": "In eLife, researchers ran permutation and surrogate statistical tests on recordings from the striatum, frontal cortex, and hippocampus. Strong evidence shows those action-value signals aren't just correlation artifacts. They're broadly distributed across these regions and intermixed with other decision signals.",
+          "caption_text": "DISTRIBUTED ACROSS THREE REGIONS",
+          "visual_prompt": "9:16 vertical stylized 3D brain diagram on a #0A0F1E background highlighting the striatum, frontal cortex, and hippocampus in #38BDF8 cyan. Clean statistical permutation shuffle graphics resolve into clear #F59E0B amber action-value spikes intermixed with multi-layered decision signal waveforms.",
+          "citation_badge": "Source: eLife"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 42,
+          "end_sec": 52,
+          "narration_segment": "So when you weigh two options, there's no lone decision button. Value signals spread across multiple regions, quietly nudging your next move.",
+          "caption_text": "BROADLY DISTRIBUTED VALUE SIGNALS",
+          "visual_prompt": "9:16 vertical editorial animation on a #0A0F1E background. Broadly distributed #38BDF8 cyan and #F59E0B amber bursts illuminate the frontal cortex, striatum, and hippocampus as rising reward bars tip the choice toward one glowing option icon.",
+          "citation_badge": "Source: eLife"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 52,
+          "end_sec": 57,
+          "narration_segment": "What simple choice took you too long today? Comment below and follow MindToNebula.",
+          "caption_text": "FOLLOW MINDTONEBULA",
+          "visual_prompt": "9:16 vertical end-card on a #0A0F1E background with drifting #38BDF8 cyan particles, the MindToNebula badge in #38BDF8 cyan and #F59E0B amber, and crisp overlay text asking viewers what simple choice took too long today.",
+          "citation_badge": "Source: eLife"
+        }
+      ],
+      "youtube_description": "When you choose between two options, there isn't a single decision button inside your head. Using permutation and surrogate statistical tests, researchers found strong evidence that action-value signals are broadly distributed across the striatum, frontal cortex, and hippocampus and intermixed with other decision variables.\n\nSource: eLife (PMID: 33876728) - https://pubmed.ncbi.nlm.nih.gov/33876728/\n\nSubscribe to MindToNebula for more real science explained clearly.\n\n#neuroscience #brainscience #decisionmaking #psychology #MindToNebula",
+      "youtube_tags": [
+        "neuroscience",
+        "brain science",
+        "decision making",
+        "how the brain works",
+        "action value",
+        "frontal cortex",
+        "striatum",
+        "hippocampus",
+        "cognitive science",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 141,
+        "estimated_duration_sec": 54.6,
+        "qa_score": 91,
+        "scores_breakdown": {
+          "hook_strength": 18,
+          "scientific_accuracy": 19,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 18,
+          "cta_quality": 18
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-16T22:38:17.395967+00:00"
     }
   ]
 }

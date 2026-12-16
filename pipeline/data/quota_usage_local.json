@@ -443,6 +443,58 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-16T22:36:58.886367+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1456,
+      "output_tokens": 1404,
+      "total_tokens": 2860
+    },
+    {
+      "timestamp_utc": "2026-12-16T22:37:41.878083+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 970,
+      "output_tokens": 431,
+      "total_tokens": 3488
+    },
+    {
+      "timestamp_utc": "2026-12-16T22:38:13.849758+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_revision",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1848,
+      "output_tokens": 1758,
+      "total_tokens": 9300
+    },
+    {
+      "timestamp_utc": "2026-12-16T22:38:17.393889+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1015,
+      "output_tokens": 136,
+      "total_tokens": 1928
+    },
+    {
+      "timestamp_utc": "2026-12-16T22:40:46.522706+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-16T22:40:50.229320+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

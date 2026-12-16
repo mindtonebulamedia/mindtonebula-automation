@@ -303,6 +303,69 @@
       },
       "status": "ready_for_upload",
       "produced_at": "2026-12-16T16:57:18.740802+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-scores-choices-across-multiple-regions",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:33876728",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33876728/",
+      "video_path": "output/videos/how-your-brain-scores-choices-across-multiple-regions.mp4",
+      "youtube_title": "Your Brain Has No Single Decision Center",
+      "youtube_description": "When you choose between two options, there isn't a single decision button inside your head. Using permutation and surrogate statistical tests, researchers found strong evidence that action-value signals are broadly distributed across the striatum, frontal cortex, and hippocampus and intermixed with other decision variables.\n\nSource: eLife (PMID: 33876728) - https://pubmed.ncbi.nlm.nih.gov/33876728/\n\nSubscribe to MindToNebula for more real science explained clearly.\n\n#neuroscience #brainscience #decisionmaking #psychology #MindToNebula",
+      "youtube_tags": [
+        "neuroscience",
+        "brain science",
+        "decision making",
+        "how the brain works",
+        "action value",
+        "frontal cortex",
+        "striatum",
+        "hippocampus",
+        "cognitive science",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Pixabay Video (#120848)",
+        "Pixabay Video (#171885)",
+        "Pixabay Video (#172156)",
+        "Pixabay Video (#176794)",
+        "Pixabay Video (#2151)",
+        "Pixabay Video (#21617)",
+        "Pixabay Video (#257739)",
+        "Pixabay Video (#349622)",
+        "Pixabay Video (#366698)",
+        "Pixabay Video (#39521)",
+        "Pixabay Video (#49809)",
+        "Pixabay Video (#6266)"
+      ],
+      "used_media_uids": [
+        "pixabay:120848",
+        "pixabay:257739",
+        "pixabay:176794",
+        "pixabay:171885",
+        "pixabay:49809",
+        "pixabay:2151",
+        "pixabay:39521",
+        "pixabay:349622",
+        "pixabay:366698",
+        "pixabay:21617",
+        "pixabay:6266",
+        "pixabay:172156"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 24778953,
+        "duration_sec": 55.7,
+        "resolution": "1080x1920",
+        "scene_count": 12,
+        "unique_stock_clips": 12,
+        "mean_volume_db": -14.7,
+        "cta_start_sec": 50.45,
+        "cta_duration_sec": 5.25,
+        "cta_verified": true
+      },
+      "status": "ready_for_upload",
+      "produced_at": "2026-12-16T22:40:43.665884+00:00"
     }
   ]
 }
