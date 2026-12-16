@@ -405,6 +405,106 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-15T23:12:49.596507+00:00"
+    },
+    {
+      "topic_slug": "how-webb-spotted-air-on-a-distant-rocky-world",
+      "pillar_id": "space_universe",
+      "source_id": "DOI:10.1038/d41586-024-01332-w",
+      "source_url": "https://doi.org/10.1038/d41586-024-01332-w",
+      "source_institution": "Nature",
+      "youtube_title": "How Webb Detected Air on a Distant Rocky World",
+      "hook_1_to_3_sec": "Detecting gas on a distant rocky world should be impossible.",
+      "setup_paradox": "These planets are tiny, heavily outshone by their host stars, and usually look like blank, dead stones through standard telescopes. Our intuition suggests we could never sniff an atmosphere across light-years.",
+      "mechanism_core": "Yet, a study published in Nature reveals how astronomers solved this using the James Webb Space Telescope. By leveraging extreme infrared sensitivity, researchers separated the planet's faint light from its blinding host star. This ingenious trick allowed them to distinguish a bare, airless rock from a world wrapped in gases, charting planetary envelopes purely through infrared signatures.",
+      "payoff": "It is a breakthrough in revealing alien atmospheres, though it leaves habitability entirely open.",
+      "cta_narration": "What kind of skies shroud these distant worlds? Follow MindToNebula for more real space science.",
+      "cta_visual_cue": "Animated MindToNebula end-badge + text overlay: 'What skies exist beyond?'",
+      "full_narration": "Detecting gas on a distant rocky world should be impossible. These planets are tiny, heavily outshone by their host stars, and usually look like blank, dead stones through standard telescopes. Our intuition suggests we could never sniff an atmosphere across light-years. Yet, a study published in Nature reveals how astronomers solved this using the James Webb Space Telescope. By leveraging extreme infrared sensitivity, researchers separated the planet's faint light from its blinding host star. This ingenious trick allowed them to distinguish a bare, airless rock from a world wrapped in gases, charting planetary envelopes purely through infrared signatures. It is a breakthrough in revealing alien atmospheres, though it leaves habitability entirely open. What kind of skies shroud these distant worlds? Follow MindToNebula for more real space science.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0.0,
+          "end_sec": 5.0,
+          "narration_segment": "Detecting gas on a distant rocky world should be impossible. These planets are tiny, heavily outshone by their host stars,",
+          "caption_text": "Gas on a rocky world?",
+          "visual_prompt": "9:16 vertical animation in MindToNebula style (#0A0F1E background). A tiny glowing rocky exoplanet orbiting a massive, brilliant star.",
+          "citation_badge": "Source: Nature"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 5.0,
+          "end_sec": 14.0,
+          "narration_segment": "and usually look like blank, dead stones through standard telescopes. Our intuition suggests we could never sniff an atmosphere across light-years.",
+          "caption_text": "Blank dead stones",
+          "visual_prompt": "Stylized graphic showing a telescope struggling to see a faint planet lost in stellar glare.",
+          "citation_badge": "Source: Nature"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 14.0,
+          "end_sec": 30.0,
+          "narration_segment": "Yet, a study published in Nature reveals how astronomers solved this using the James Webb Space Telescope. By leveraging extreme infrared sensitivity,",
+          "caption_text": "James Webb Space Telescope",
+          "visual_prompt": "Zoom into Webb's golden honeycomb mirrors unfolding in space, capturing crisp infrared light bands.",
+          "citation_badge": "DOI:10.1038/d41586-024-01332-w"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 30.0,
+          "end_sec": 42.0,
+          "narration_segment": "researchers separated the planet's faint light from its blinding host star. This ingenious trick allowed them to distinguish a bare, airless rock from a world wrapped in gases,",
+          "caption_text": "Separating faint starlight",
+          "visual_prompt": "Infrared view splitting light into a clean spectral bar, revealing a glowing atmospheric rim around the exoplanet.",
+          "citation_badge": "Source: Nature"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 42.0,
+          "end_sec": 50.0,
+          "narration_segment": "charting planetary envelopes purely through infrared signatures. It is a breakthrough in revealing alien atmospheres, though it leaves habitability entirely open.",
+          "caption_text": "Revealing planetary envelopes",
+          "visual_prompt": "Cinematic pan across a starry exoplanet system with glowing atmospheric boundaries highlighted in amber (#F59E0B) and blue (#38BDF8).",
+          "citation_badge": "Source: Nature"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 50.0,
+          "end_sec": 57.0,
+          "narration_segment": "What kind of skies shroud these distant worlds? Follow MindToNebula for more real space science.",
+          "caption_text": "Follow MindToNebula",
+          "visual_prompt": "Clean minimalist end-screen animation featuring the MindToNebula logo and community question overlay.",
+          "citation_badge": "Source: Nature"
+        }
+      ],
+      "youtube_description": "Astronomers used the James Webb Space Telescope to detect an atmosphere on a distant rocky exoplanet by separating its infrared signal from its host star. Discover how real science unlocks the secrets of distant worlds. Source: Nature (https://doi.org/10.1038/d41586-024-01332-w). Subscribe to MindToNebula for more fascinating science every day. #JamesWebb #Exoplanets #SpaceScience #Astronomy #MindToNebula",
+      "youtube_tags": [
+        "James Webb Space Telescope",
+        "exoplanets",
+        "astronomy news",
+        "space science",
+        "Nature journal",
+        "alien atmospheres",
+        "infrared astronomy",
+        "universe",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 127,
+        "estimated_duration_sec": 49.2,
+        "qa_score": 88,
+        "scores_breakdown": {
+          "hook_strength": 17,
+          "scientific_accuracy": 18,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 17,
+          "cta_quality": 18
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-16T16:54:38.614110+00:00"
     }
   ]
 }

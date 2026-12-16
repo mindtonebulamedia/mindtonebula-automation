@@ -245,6 +245,64 @@
       },
       "status": "ready_for_upload",
       "produced_at": "2026-12-15T23:15:11.083000+00:00"
+    },
+    {
+      "topic_slug": "how-webb-spotted-air-on-a-distant-rocky-world",
+      "pillar_id": "space_universe",
+      "source_id": "DOI:10.1038/d41586-024-01332-w",
+      "source_url": "https://doi.org/10.1038/d41586-024-01332-w",
+      "video_path": "output/videos/how-webb-spotted-air-on-a-distant-rocky-world.mp4",
+      "youtube_title": "How Webb Detected Air on a Distant Rocky World",
+      "youtube_description": "Astronomers used the James Webb Space Telescope to detect an atmosphere on a distant rocky exoplanet by separating its infrared signal from its host star. Discover how real science unlocks the secrets of distant worlds. Source: Nature (https://doi.org/10.1038/d41586-024-01332-w). Subscribe to MindToNebula for more fascinating science every day. #JamesWebb #Exoplanets #SpaceScience #Astronomy #MindToNebula",
+      "youtube_tags": [
+        "James Webb Space Telescope",
+        "exoplanets",
+        "astronomy news",
+        "space science",
+        "Nature journal",
+        "alien atmospheres",
+        "infrared astronomy",
+        "universe",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Pixabay Video (#10339)",
+        "Pixabay Video (#13)",
+        "Pixabay Video (#142189)",
+        "Pixabay Video (#18741)",
+        "Pixabay Video (#19641)",
+        "Pixabay Video (#213484)",
+        "Pixabay Video (#220514)",
+        "Pixabay Video (#25168)",
+        "Pixabay Video (#2611)",
+        "Pixabay Video (#312999)"
+      ],
+      "used_media_uids": [
+        "pixabay:25168",
+        "pixabay:312999",
+        "pixabay:19641",
+        "pixabay:10339",
+        "pixabay:220514",
+        "pixabay:2611",
+        "pixabay:142189",
+        "pixabay:213484",
+        "pixabay:13",
+        "pixabay:18741"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 21029315,
+        "duration_sec": 48.8,
+        "resolution": "1080x1920",
+        "scene_count": 10,
+        "unique_stock_clips": 10,
+        "mean_volume_db": -14.8,
+        "cta_start_sec": 42.5,
+        "cta_duration_sec": 6.3,
+        "cta_verified": true
+      },
+      "status": "ready_for_upload",
+      "produced_at": "2026-12-16T16:57:18.740802+00:00"
     }
   ]
 }
