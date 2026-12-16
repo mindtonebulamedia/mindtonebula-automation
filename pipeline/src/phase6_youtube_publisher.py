@@ -149,13 +149,20 @@ def pick_next_schedule_slots(existing_scheduled: set[str], count: int) -> list[s
     return slots
 
 
+def resolve_video_path(video_entry: dict[str, Any]) -> Path:
+    rel = str(video_entry.get("video_path", "")).strip().replace("\\", "/")
+    if rel:
+        video_entry["video_path"] = rel
+    return (ROOT_DIR / rel).resolve()
+
+
 def upload_short(
     youtube: Any,
     video_entry: dict[str, Any],
     privacy: str,
     publish_at_utc: str | None,
 ) -> dict[str, Any]:
-    mp4_path = (ROOT_DIR / video_entry["video_path"]).resolve()
+    mp4_path = resolve_video_path(video_entry)
     if not mp4_path.exists():
         raise FileNotFoundError(f"Video MP4 not found at {mp4_path}")
 
@@ -217,15 +224,30 @@ def run_phase6_publish(limit: int, privacy: str, use_schedule: bool, target_slug
     videos_ready = load_json(VIDEOS_READY_PATH, {"videos": []})
     pub_ledger = load_json(PUBLISHED_LEDGER_PATH, {"schema_version": "1.0", "brand": "MindToNebula", "published": []})
 
-    candidates = [
-        v for v in videos_ready.get("videos", [])
-        if v.get("status") == "ready_for_upload" and (not target_slug or v.get("topic_slug") == target_slug)
-    ]
-    if not candidates:
-        print("No videos marked 'ready_for_upload' in videos_ready.json.")
-        return 0
+    uploadable: list[dict[str, Any]] = []
+    stale_marked = False
+    for v in videos_ready.get("videos", []):
+        if v.get("status") != "ready_for_upload":
+            continue
+        if target_slug and v.get("topic_slug") != target_slug:
+            continue
+        mp4_path = resolve_video_path(v)
+        if not mp4_path.exists():
+            v["status"] = "missing_local_mp4"
+            v["missing_note"] = f"MP4 not found on current machine ({mp4_path.name}); skipped so newer renders can upload."
+            stale_marked = True
+            print(f"  ~ Skipping {v.get('topic_slug')}: MP4 not found locally ({mp4_path}); marked 'missing_local_mp4'.")
+            continue
+        uploadable.append(v)
 
-    selected = candidates[:limit]
+    if stale_marked:
+        save_json(VIDEOS_READY_PATH, videos_ready)
+
+    if not uploadable:
+        print("No uploadable Shorts with an existing local MP4 found in videos_ready.json.")
+        return 1 if (target_slug or stale_marked) else 0
+
+    selected = uploadable[:limit]
     creds = get_youtube_credentials()
     youtube = build("youtube", "v3", credentials=creds)
     channel = verify_mindtonebula_channel(youtube)

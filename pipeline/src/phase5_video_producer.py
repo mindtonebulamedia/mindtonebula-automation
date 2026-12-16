@@ -1462,7 +1462,7 @@ def run_phase5(limit: int, target_slug: str | None, skip_stock: bool, force: boo
                     "pillar_id": script["pillar_id"],
                     "source_id": script["source_id"],
                     "source_url": script["source_url"],
-                    "video_path": str(final_mp4.relative_to(ROOT_DIR)),
+                    "video_path": final_mp4.relative_to(ROOT_DIR).as_posix(),
                     "youtube_title": script["youtube_title"],
                     "youtube_description": script["youtube_description"],
                     "youtube_tags": script["youtube_tags"],
