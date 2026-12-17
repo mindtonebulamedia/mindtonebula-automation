@@ -495,6 +495,33 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-17T16:41:38.721703+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1770,
+      "output_tokens": 1765,
+      "total_tokens": 7621
+    },
+    {
+      "timestamp_utc": "2026-12-17T16:46:22.917179+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1252,
+      "output_tokens": 138,
+      "total_tokens": 1390
+    },
+    {
+      "timestamp_utc": "2026-12-17T17:02:43.411446+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

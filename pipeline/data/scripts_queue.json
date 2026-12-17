@@ -606,6 +606,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-16T22:38:17.395967+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-changes-its-mind-after-you-decide",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:31607959",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31607959/",
+      "source_institution": "Frontiers in psychiatry",
+      "youtube_title": "How Your Brain Rewrites Confidence After You Decide",
+      "hook_1_to_3_sec": "Watch how fragile your brain's confidence becomes when new evidence arrives.",
+      "setup_paradox": "You might think once you decide, your certainty is locked in. Yet through metacognition, your brain reflects on its choices, and certainty can swing fast.",
+      "mechanism_core": "In a Frontiers in Psychiatry study, researchers tested 416 people on dot-counting tasks, asking which square held more dots. First, participants rated confidence immediately. Next, they saw extra evidence pointing the same way before rating again. People with more depressive symptoms shifted their confidence more drastically after seeing new evidence. Yet their ability to tell right from wrong choices showed no link to those symptoms, while higher self-esteem strongly predicted higher overall confidence.",
+      "payoff": "It shows certainty isn't permanent. Your mind actively recalculates it even after you decide.",
+      "cta_narration": "How easily does new information shift your confidence? Share your thoughts below, and subscribe to MindToNebula.",
+      "cta_visual_cue": "Animated MindToNebula end-badge in #0A0F1E with glowing #38BDF8 orbital ring and on-screen prompt: 'How easily does new evidence shift your confidence?'",
+      "full_narration": "Watch how fragile your brain's confidence becomes when new evidence arrives. You might think once you decide, your certainty is locked in. Yet through metacognition, your brain reflects on its choices, and certainty can swing fast. In a Frontiers in Psychiatry study, researchers tested 416 people on dot-counting tasks, asking which square held more dots. First, participants rated confidence immediately. Next, they saw extra evidence pointing the same way before rating again. People with more depressive symptoms shifted their confidence more drastically after seeing new evidence. Yet their ability to tell right from wrong choices showed no link to those symptoms, while higher self-esteem strongly predicted higher overall confidence. It shows certainty isn't permanent. Your mind actively recalculates it even after you decide. How easily does new information shift your confidence? Share your thoughts below, and subscribe to MindToNebula.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 3,
+          "narration_segment": "Watch how fragile your brain's confidence becomes when new evidence arrives.",
+          "caption_text": "Confidence is more fragile than you think",
+          "visual_prompt": "9:16 vertical motion graphic on deep #0A0F1E background: a sleek digital balance scale tilts sharply as a glowing #F59E0B dot drops onto one side, causing a vertical #38BDF8 slider labeled 'Confidence' to swing dramatically.",
+          "citation_badge": "MindToNebula | Brain & Psychology"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3,
+          "end_sec": 12,
+          "narration_segment": "You might think once you decide, your certainty is locked in. Yet through metacognition, your brain reflects on its choices, and certainty can swing fast.",
+          "caption_text": "Metacognition re-evaluates your choices",
+          "visual_prompt": "9:16 vertical editorial animation on #0A0F1E canvas: minimalist geometric brain outline in #38BDF8 with glowing neural feedback loops pulsing around a locked padlock icon that cracks open into moving gauge needles in #F59E0B.",
+          "citation_badge": "Concept: Metacognition"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12,
+          "end_sec": 26,
+          "narration_segment": "In a Frontiers in Psychiatry study, researchers tested 416 people on dot-counting tasks, asking which square held more dots. First, participants rated confidence immediately. Next, they saw extra evidence pointing the same way before rating again.",
+          "caption_text": "416 participants tested in dot tasks",
+          "visual_prompt": "9:16 vertical clean data diagram on #0A0F1E: two glowing #38BDF8 squares filled with scattered #F59E0B dots appear side by side, followed by a split timeline showing 'Task 1: Immediate Rating' and 'Task 2: Extra Evidence Then Rating'.",
+          "citation_badge": "Source: Frontiers in psychiatry"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 26,
+          "end_sec": 42,
+          "narration_segment": "People with more depressive symptoms shifted their confidence more drastically after seeing new evidence. Yet their ability to tell right from wrong choices showed no link to those symptoms, while higher self-esteem strongly predicted higher overall confidence.",
+          "caption_text": "Post-decision certainty shifts sharply",
+          "visual_prompt": "9:16 vertical stylized motion graphic on #0A0F1E: the confidence slider labeled 'Confidence' swings widely in #F59E0B as incoming dots land on the scale, contrasted with a steady #38BDF8 meter labeled 'Decision Accuracy' and an elevated baseline bar for 'Self-Esteem'.",
+          "citation_badge": "Source: Frontiers in psychiatry"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 42,
+          "end_sec": 51,
+          "narration_segment": "It shows certainty isn't permanent. Your mind actively recalculates it even after you decide.",
+          "caption_text": "Your brain recalculates certainty live",
+          "visual_prompt": "9:16 vertical animation on #0A0F1E: glowing #38BDF8 waveform morphs into a balanced, gently oscillating scale with #F59E0B light particles flowing smoothly across a clean brain silhouette.",
+          "citation_badge": "Source: Frontiers in psychiatry"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 51,
+          "end_sec": 56,
+          "narration_segment": "How easily does new information shift your confidence? Share your thoughts below, and subscribe to MindToNebula.",
+          "caption_text": "Subscribe to MindToNebula",
+          "visual_prompt": "9:16 vertical end-card on #0A0F1E featuring the MindToNebula logo badge in #38BDF8 and #F59E0B accents with clean animated text asking 'How easily does new information shift your confidence?'",
+          "citation_badge": "MindToNebula"
+        }
+      ],
+      "youtube_description": "Even after you make a decision, your brain keeps evaluating how sure you feel through metacognition. Research published in Frontiers in Psychiatry reveals that people experiencing depressive symptoms adjust their confidence much more drastically when new post-decision evidence appears, while self-esteem strongly predicts overall confidence.\n\nSource: Frontiers in psychiatry (PMID:31607959) — https://pubmed.ncbi.nlm.nih.gov/31607959/\n\nSubscribe to MindToNebula for real science about your mind, body, and universe.\n\n#Psychology #Neuroscience #Metacognition #BrainScience #MindToNebula",
+      "youtube_tags": [
+        "metacognition",
+        "brain science",
+        "psychology facts",
+        "confidence psychology",
+        "decision making",
+        "cognitive science",
+        "frontiers in psychiatry",
+        "how the brain works",
+        "science shorts",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 139,
+        "estimated_duration_sec": 53.8,
+        "qa_score": 94,
+        "scores_breakdown": {
+          "hook_strength": 18,
+          "scientific_accuracy": 20,
+          "storytelling_clarity": 19,
+          "pacing_and_visual_fit": 18,
+          "cta_quality": 19
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "ready_for_video_production",
+      "created_at": "2026-12-17T16:46:22.917248+00:00"
     }
   ]
 }
