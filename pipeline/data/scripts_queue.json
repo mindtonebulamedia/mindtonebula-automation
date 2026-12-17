@@ -705,7 +705,7 @@
         "cta_verified": true,
         "fact_verified": true
       },
-      "status": "ready_for_video_production",
+      "status": "video_ready",
       "created_at": "2026-12-17T16:46:22.917248+00:00"
     }
   ]

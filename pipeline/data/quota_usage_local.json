@@ -522,6 +522,40 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-17T22:32:18.176408+00:00",
+      "phase": "phase5_video_producer",
+      "step": "plan_scene_queries",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 582,
+      "output_tokens": 277,
+      "total_tokens": 2320
+    },
+    {
+      "timestamp_utc": "2026-12-17T22:32:50.053085+00:00",
+      "phase": "phase5_video_producer",
+      "step": "rerank_scene_clips",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 4958,
+      "output_tokens": 92,
+      "total_tokens": 8457
+    },
+    {
+      "timestamp_utc": "2026-12-17T22:34:38.041004+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-17T22:34:41.242182+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

@@ -366,6 +366,62 @@
       },
       "status": "ready_for_upload",
       "produced_at": "2026-12-16T22:40:43.665884+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-changes-its-mind-after-you-decide",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:31607959",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31607959/",
+      "video_path": "output/videos/how-your-brain-changes-its-mind-after-you-decide.mp4",
+      "youtube_title": "How Your Brain Rewrites Confidence After You Decide",
+      "youtube_description": "Even after you make a decision, your brain keeps evaluating how sure you feel through metacognition. Research published in Frontiers in Psychiatry reveals that people experiencing depressive symptoms adjust their confidence much more drastically when new post-decision evidence appears, while self-esteem strongly predicts overall confidence.\n\nSource: Frontiers in psychiatry (PMID:31607959) — https://pubmed.ncbi.nlm.nih.gov/31607959/\n\nSubscribe to MindToNebula for real science about your mind, body, and universe.\n\n#Psychology #Neuroscience #Metacognition #BrainScience #MindToNebula",
+      "youtube_tags": [
+        "metacognition",
+        "brain science",
+        "psychology facts",
+        "confidence psychology",
+        "decision making",
+        "cognitive science",
+        "frontiers in psychiatry",
+        "how the brain works",
+        "science shorts",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Original Procedural Motion",
+        "Pixabay Video (#106087)",
+        "Pixabay Video (#119670)",
+        "Pixabay Video (#143600)",
+        "Pixabay Video (#170464)",
+        "Pixabay Video (#202070)",
+        "Pixabay Video (#209409)",
+        "Pixabay Video (#262187)",
+        "Pixabay Video (#6840)"
+      ],
+      "used_media_uids": [
+        "pixabay:143600",
+        "pixabay:119670",
+        "pixabay:6840",
+        "pixabay:262187",
+        "pixabay:170464",
+        "pixabay:106087",
+        "pixabay:209409",
+        "pixabay:202070"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 23069978,
+        "duration_sec": 53.8,
+        "resolution": "1080x1920",
+        "scene_count": 11,
+        "unique_stock_clips": 8,
+        "mean_volume_db": -15.1,
+        "cta_start_sec": 47.18,
+        "cta_duration_sec": 6.62,
+        "cta_verified": true
+      },
+      "status": "ready_for_upload",
+      "produced_at": "2026-12-17T22:34:35.218570+00:00"
     }
   ]
 }
