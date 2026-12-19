@@ -71,7 +71,7 @@
       "pillar_id": "space_universe",
       "source_id": "DOI:10.1088/1538-3873/acb293",
       "source_url": "https://doi.org/10.1088/1538-3873/acb293",
-      "video_path": "output\\videos\\why-the-webb-telescope-beat-its-own-predictions.mp4",
+      "video_path": "output/videos/why-the-webb-telescope-beat-its-own-predictions.mp4",
       "youtube_title": "Why the Webb Telescope Beat Its Own Predictions",
       "youtube_description": "During its six-month commissioning period, the James Webb Space Telescope didn't just meet its design goals—its science performance beat pre-launch expectations almost across the board. By demonstrating the sensitivity, stability, image quality, and spectral range needed to go deeper and faster, Webb can observe everything from near-Earth asteroids to the most distant galaxies.\n\nSource: Publications of the Astronomical Society of the Pacific (https://doi.org/10.1088/1538-3873/acb293)\n\nSubscribe to MindToNebula for real science about space, your body, and your mind.\n\n#JWST #JamesWebbSpaceTelescope #SpaceScience #Astronomy #MindToNebula",
       "youtube_tags": [
@@ -122,8 +122,9 @@
         "cta_duration_sec": 8.91,
         "cta_verified": true
       },
-      "status": "ready_for_upload",
-      "produced_at": "2026-12-14T08:34:09.804872+00:00"
+      "status": "missing_local_mp4",
+      "produced_at": "2026-12-14T08:34:09.804872+00:00",
+      "missing_note": "MP4 not found on current machine (why-the-webb-telescope-beat-its-own-predictions.mp4); skipped so newer renders can upload."
     },
     {
       "topic_slug": "how-your-brain-separates-accuracy-from-confidence",
@@ -183,8 +184,9 @@
         "cta_duration_sec": 7.16,
         "cta_verified": true
       },
-      "status": "ready_for_upload",
-      "produced_at": "2026-12-15T06:14:36.968804+00:00"
+      "status": "missing_local_mp4",
+      "produced_at": "2026-12-15T06:14:36.968804+00:00",
+      "missing_note": "MP4 not found on current machine (how-your-brain-separates-accuracy-from-confidence.mp4); skipped so newer renders can upload."
     },
     {
       "topic_slug": "how-gut-microbes-send-chemical-signals-to-your-brain",
@@ -243,8 +245,9 @@
         "cta_duration_sec": 6.19,
         "cta_verified": true
       },
-      "status": "ready_for_upload",
-      "produced_at": "2026-12-15T23:15:11.083000+00:00"
+      "status": "missing_local_mp4",
+      "produced_at": "2026-12-15T23:15:11.083000+00:00",
+      "missing_note": "MP4 not found on current machine (how-gut-microbes-send-chemical-signals-to-your-brain.mp4); skipped so newer renders can upload."
     },
     {
       "topic_slug": "how-webb-spotted-air-on-a-distant-rocky-world",
@@ -301,8 +304,9 @@
         "cta_duration_sec": 6.3,
         "cta_verified": true
       },
-      "status": "ready_for_upload",
-      "produced_at": "2026-12-16T16:57:18.740802+00:00"
+      "status": "missing_local_mp4",
+      "produced_at": "2026-12-16T16:57:18.740802+00:00",
+      "missing_note": "MP4 not found on current machine (how-webb-spotted-air-on-a-distant-rocky-world.mp4); skipped so newer renders can upload."
     },
     {
       "topic_slug": "how-your-brain-scores-choices-across-multiple-regions",
@@ -364,8 +368,9 @@
         "cta_duration_sec": 5.25,
         "cta_verified": true
       },
-      "status": "ready_for_upload",
-      "produced_at": "2026-12-16T22:40:43.665884+00:00"
+      "status": "missing_local_mp4",
+      "produced_at": "2026-12-16T22:40:43.665884+00:00",
+      "missing_note": "MP4 not found on current machine (how-your-brain-scores-choices-across-multiple-regions.mp4); skipped so newer renders can upload."
     },
     {
       "topic_slug": "how-your-brain-changes-its-mind-after-you-decide",
@@ -420,8 +425,9 @@
         "cta_duration_sec": 6.62,
         "cta_verified": true
       },
-      "status": "ready_for_upload",
-      "produced_at": "2026-12-17T22:34:35.218570+00:00"
+      "status": "missing_local_mp4",
+      "produced_at": "2026-12-17T22:34:35.218570+00:00",
+      "missing_note": "MP4 not found on current machine (how-your-brain-changes-its-mind-after-you-decide.mp4); skipped so newer renders can upload."
     }
   ]
 }
