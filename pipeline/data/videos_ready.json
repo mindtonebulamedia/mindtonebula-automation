@@ -428,6 +428,70 @@
       "status": "missing_local_mp4",
       "produced_at": "2026-12-17T22:34:35.218570+00:00",
       "missing_note": "MP4 not found on current machine (how-your-brain-changes-its-mind-after-you-decide.mp4); skipped so newer renders can upload."
+    },
+    {
+      "topic_slug": "why-your-brain-loves-being-right",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:35404234",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35404234/",
+      "video_path": "output/videos/why-your-brain-loves-being-right.mp4",
+      "youtube_title": "Why Your Brain Traps You in Bad Decisions",
+      "youtube_description": "Discover how active information sampling and high confidence trap human decision-making in confirmation bias. Based on research published in eLife (https://pubmed.ncbi.nlm.nih.gov/35404234/). Subscribe to MindToNebula for more real science that makes you think. #BrainScience #Psychology #ConfirmationBias #Neuroscience #MindToNebula",
+      "youtube_tags": [
+        "brain psychology",
+        "confirmation bias",
+        "decision making",
+        "neuroscience facts",
+        "eLife study",
+        "cognitive bias",
+        "how the brain works",
+        "science education",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Pixabay Video (#126687)",
+        "Pixabay Video (#12716)",
+        "Pixabay Video (#138962)",
+        "Pixabay Video (#15522)",
+        "Pixabay Video (#171851)",
+        "Pixabay Video (#212818)",
+        "Pixabay Video (#2420)",
+        "Pixabay Video (#324831)",
+        "Pixabay Video (#37720)",
+        "Pixabay Video (#729)",
+        "Pixabay Video (#91698)"
+      ],
+      "used_media_uids": [
+        "pixabay:15522",
+        "pixabay:324831",
+        "pixabay:138962",
+        "pixabay:91698",
+        "pixabay:2420",
+        "pixabay:171851",
+        "pixabay:729",
+        "pixabay:126687",
+        "pixabay:12716",
+        "pixabay:37720",
+        "pixabay:212818"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 24398462,
+        "duration_sec": 52.5,
+        "resolution": "1080x1920",
+        "scene_count": 11,
+        "unique_stock_clips": 11,
+        "mean_volume_db": -15.0,
+        "cta_start_sec": 46.62,
+        "cta_duration_sec": 5.88,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-19T22:35:50.413033+00:00",
+      "youtube_video_id": "ddcuaJnM7G4",
+      "youtube_url": "https://www.youtube.com/shorts/ddcuaJnM7G4",
+      "scheduled_publish_at_utc": "2026-12-19T23:30:00Z",
+      "uploaded_at_utc": "2026-12-19T22:35:55.687233+00:00"
     }
   ]
 }

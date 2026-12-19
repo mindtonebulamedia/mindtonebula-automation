@@ -14,6 +14,19 @@
       "scheduled_publish_at_utc": null,
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-14T12:40:45.347163+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-loves-being-right",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:35404234",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35404234/",
+      "youtube_video_id": "ddcuaJnM7G4",
+      "youtube_url": "https://www.youtube.com/shorts/ddcuaJnM7G4",
+      "youtube_title": "Why Your Brain Traps You in Bad Decisions",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-19T23:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-19T22:35:55.687233+00:00"
     }
   ]
 }

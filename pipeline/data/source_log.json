@@ -141,6 +141,16 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/31607959/",
       "publication_date": "2019",
       "verified_at": "2026-12-15T17:21:15.415891+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-loves-being-right",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:35404234",
+      "source_type": "NIH PubMed",
+      "source_institution": "eLife",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35404234/",
+      "publication_date": "2022",
+      "verified_at": "2026-12-19T22:25:48.849136+00:00"
     }
   ]
 }

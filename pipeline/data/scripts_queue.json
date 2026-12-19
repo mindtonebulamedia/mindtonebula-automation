@@ -707,6 +707,106 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-17T16:46:22.917248+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-loves-being-right",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:35404234",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35404234/",
+      "source_institution": "eLife",
+      "youtube_title": "Why Your Brain Traps You in Bad Decisions",
+      "hook_1_to_3_sec": "You aren't just ignoring facts. Your brain actively hunts for proof.",
+      "setup_paradox": "No one likes to be wrong. But a study in eLife reveals that the moment we make a choice, our search for information gets completely rigged.",
+      "mechanism_core": "Researchers tested how humans gather clues after making a decision. They discovered we selectively sample far more evidence from the exact option we already chose. The higher our initial confidence, the stronger this biased hunting becomes. Because we actively seek out confirming clues while ignoring alternatives, we end up trapped in our original beliefs, even when they are entirely incorrect. Critically, when experimenters controlled the evidence instead of letting participants choose, the bias vanished. Our own agency drives the trap.",
+      "payoff": "By actively chasing proof that we are right, our own minds lock us into past mistakes.",
+      "cta_narration": "How easily does your confidence trap you? Share your thoughts below, and subscribe to MindToNebula.",
+      "cta_visual_cue": "Animated MindToNebula end-badge + text overlay: 'How easily does your confidence trap you?'",
+      "full_narration": "You aren't just ignoring facts. Your brain actively hunts for proof. No one likes to be wrong. But a study in eLife reveals that the moment we make a choice, our search for information gets completely rigged. Researchers tested how humans gather clues after making a decision. They discovered we selectively sample far more evidence from the exact option we already chose. The higher our initial confidence, the stronger this biased hunting becomes. Because we actively seek out confirming clues while ignoring alternatives, we end up trapped in our original beliefs, even when they are entirely incorrect. Critically, when experimenters controlled the evidence instead of letting participants choose, the bias vanished. Our own agency drives the trap. By actively chasing proof that we are right, our own minds lock us into past mistakes. How easily does your confidence trap you? Share your thoughts below, and subscribe to MindToNebula.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0.0,
+          "end_sec": 4.0,
+          "narration_segment": "You aren't just ignoring facts. Your brain actively hunts for proof.",
+          "caption_text": "Your brain hunts for proof",
+          "visual_prompt": "9:16 vertical motion graphic with deep navy background #0A0F1E. A glowing electric blue #38BDF8 magnifying glass sweeps across a dark field, highlighting matching puzzle pieces while blurring out contrasting ones.",
+          "citation_badge": "Source: eLife"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 4.0,
+          "end_sec": 12.0,
+          "narration_segment": "No one likes to be wrong. But a study in eLife reveals that the moment we make a choice, our search for information gets completely rigged.",
+          "caption_text": "Your search gets rigged",
+          "visual_prompt": "9:16 vertical split-screen animation showing a decision node branching out, with amber #F59E0B warning indicators flashing on unchosen pathways.",
+          "citation_badge": "Source: eLife"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12.0,
+          "end_sec": 28.0,
+          "narration_segment": "Researchers tested how humans gather clues after making a decision. They discovered we selectively sample far more evidence from the exact option we already chose. The higher our initial confidence, the stronger this biased hunting becomes.",
+          "caption_text": "Higher confidence means stronger bias",
+          "visual_prompt": "9:16 minimalist data visualization showing glowing blue nodes clustering tightly around a single primary choice while pushing away dissenting data points.",
+          "citation_badge": "Source: eLife"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 28.0,
+          "end_sec": 42.0,
+          "narration_segment": "Because we actively seek out confirming clues while ignoring alternatives, we end up trapped in our original beliefs, even when they are entirely incorrect. Critically, when experimenters controlled the evidence instead of letting participants choose, the bias vanished. Our own agency drives the trap.",
+          "caption_text": "Your own agency drives the trap",
+          "visual_prompt": "9:16 animation showing a hand icon steering an active data stream toward a favored outcome, contrasting with a neutral automated stream where the bias disappears.",
+          "citation_badge": "Source: eLife"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 42.0,
+          "end_sec": 52.0,
+          "narration_segment": "By actively chasing proof that we are right, our own minds lock us into past mistakes.",
+          "caption_text": "Locked into past mistakes",
+          "visual_prompt": "9:16 abstract visual of neural pathways closing loops around a bright central conviction, fading outward into a dark cosmos aesthetic.",
+          "citation_badge": "Source: eLife"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 52.0,
+          "end_sec": 58.0,
+          "narration_segment": "How easily does your confidence trap you? Share your thoughts below, and subscribe to MindToNebula.",
+          "caption_text": "Subscribe to MindToNebula",
+          "visual_prompt": "9:16 clean modern end-screen graphic featuring the MindToNebula logo badge against a deep space backdrop, accompanied by a subtle text prompt overlay.",
+          "citation_badge": "Source: eLife"
+        }
+      ],
+      "youtube_description": "Discover how active information sampling and high confidence trap human decision-making in confirmation bias. Based on research published in eLife (https://pubmed.ncbi.nlm.nih.gov/35404234/). Subscribe to MindToNebula for more real science that makes you think. #BrainScience #Psychology #ConfirmationBias #Neuroscience #MindToNebula",
+      "youtube_tags": [
+        "brain psychology",
+        "confirmation bias",
+        "decision making",
+        "neuroscience facts",
+        "eLife study",
+        "cognitive bias",
+        "how the brain works",
+        "science education",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 148,
+        "estimated_duration_sec": 57.3,
+        "qa_score": 95,
+        "scores_breakdown": {
+          "hook_strength": 19,
+          "scientific_accuracy": 20,
+          "storytelling_clarity": 19,
+          "pacing_and_visual_fit": 18,
+          "cta_quality": 19
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-19T22:32:50.407019+00:00"
     }
   ]
 }
