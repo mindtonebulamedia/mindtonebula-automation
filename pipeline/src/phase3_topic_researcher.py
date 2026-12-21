@@ -111,7 +111,7 @@ def check_duplicate(
 # Free Reputable Source Harvesters
 # ---------------------------------------------------------------------------
 
-def fetch_pubmed_candidates(query: str, max_results: int = 6) -> list[dict[str, Any]]:
+def fetch_pubmed_candidates(query: str, max_results: int = 12, retstart: int = 0) -> list[dict[str, Any]]:
     """Fetch peer-reviewed papers with full abstracts via NIH PubMed E-utilities (esearch + efetch XML)."""
     headers = {"User-Agent": USER_AGENT}
     esearch_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
@@ -119,6 +119,7 @@ def fetch_pubmed_candidates(query: str, max_results: int = 6) -> list[dict[str, 
         "db": "pubmed",
         "term": f"({query}) AND hasabstract[text] AND English[lang] NOT review[pt]",
         "retmax": max_results,
+        "retstart": retstart,
         "sort": "relevance",
         "retmode": "json",
     }
@@ -184,7 +185,7 @@ def fetch_pubmed_candidates(query: str, max_results: int = 6) -> list[dict[str, 
     return candidates
 
 
-def fetch_crossref_candidates(query: str, max_results: int = 5) -> list[dict[str, Any]]:
+def fetch_crossref_candidates(query: str, max_results: int = 10, offset: int = 0) -> list[dict[str, Any]]:
     """Fallback peer-reviewed harvester using Crossref API (100% free, no key needed)."""
     headers = {"User-Agent": USER_AGENT}
     url = "https://api.crossref.org/works"
@@ -192,6 +193,7 @@ def fetch_crossref_candidates(query: str, max_results: int = 5) -> list[dict[str
         "query": query,
         "filter": "from-pub-date:2019-01-01,type:journal-article",
         "rows": max_results,
+        "offset": offset,
         "select": "DOI,title,container-title,published,is-referenced-by-count",
     }
     resp = requests.get(url, params=params, headers=headers, timeout=HTTP_TIMEOUT)
@@ -234,7 +236,7 @@ def _reconstruct_openalex_abstract(inv_index: dict[str, list[int]] | None) -> st
     return " ".join(words_by_pos[i] for i in sorted(words_by_pos))[:1500]
 
 
-def fetch_openalex_candidates(query: str, max_results: int = 5) -> list[dict[str, Any]]:
+def fetch_openalex_candidates(query: str, max_results: int = 10, page: int = 1) -> list[dict[str, Any]]:
     """Fetch high-citation peer-reviewed research from OpenAlex (compact select projection)."""
     headers = {"User-Agent": USER_AGENT}
     url = "https://api.openalex.org/works"
@@ -243,6 +245,7 @@ def fetch_openalex_candidates(query: str, max_results: int = 5) -> list[dict[str
         "filter": "has_doi:true,has_abstract:true,is_retracted:false,from_publication_date:2019-01-01",
         "sort": "cited_by_count:desc",
         "per-page": max_results,
+        "page": page,
         "select": "id,doi,title,publication_year,cited_by_count,primary_location,abstract_inverted_index",
     }
     resp = requests.get(url, params=params, headers=headers, timeout=HTTP_TIMEOUT)
@@ -412,8 +415,12 @@ Return JSON with these exact keys:
     raise RuntimeError(f"All free-tier Gemini models temporarily unavailable: {last_error}")
 
 
-def select_target_pillars(config: dict[str, Any], count: int) -> list[dict[str, Any]]:
-    """Round-robin pillar selection weighted cleanly toward 35/30/20/15 distribution."""
+def select_target_pillars(
+    config: dict[str, Any],
+    count: int,
+    existing_topics: list[dict[str, Any]] | None = None,
+) -> list[dict[str, Any]]:
+    """Round-robin pillar selection weighted toward 35/30/20/15 distribution across runs."""
     pillars_by_id = {p["id"]: p for p in config["pillars"]}
     weighted_cycle = [
         "brain_psychology",
@@ -427,41 +434,74 @@ def select_target_pillars(config: dict[str, Any], count: int) -> list[dict[str, 
         "space_universe",
         "brain_psychology",
     ]
-    return [pillars_by_id[weighted_cycle[i % len(weighted_cycle)]] for i in range(count)]
+    start_offset = len(existing_topics or [])
+    return [
+        pillars_by_id[weighted_cycle[(start_offset + i) % len(weighted_cycle)]]
+        for i in range(count)
+    ]
 
 
-def _safe_openalex_with_crossref_fallback(query: str, max_results: int) -> list[dict[str, Any]]:
+def _safe_openalex_with_crossref_fallback(
+    query: str,
+    max_results: int,
+    page: int = 1,
+) -> list[dict[str, Any]]:
     try:
-        items = fetch_openalex_candidates(query, max_results=max_results)
+        items = fetch_openalex_candidates(query, max_results=max_results, page=page)
         if items:
             return items
     except Exception as exc:
         print(f"  ! OpenAlex warning ({exc}); falling back to Crossref...")
     try:
-        return fetch_crossref_candidates(query, max_results=max_results)
+        offset = max(0, (page - 1) * max_results)
+        return fetch_crossref_candidates(query, max_results=max_results, offset=offset)
     except Exception as exc:
         print(f"  ! Crossref fallback warning: {exc}")
         return []
 
 
-def gather_candidates_for_pillar(pillar: dict[str, Any], slot_index: int = 0) -> list[dict[str, Any]]:
+def gather_candidates_for_pillar(
+    pillar: dict[str, Any],
+    slot_index: int = 0,
+    existing_source_ids: set[str] | None = None,
+    max_pool: int = 10,
+) -> list[dict[str, Any]]:
+    """Rotate across all pillar queries and paginate past already-used source IDs."""
     provider = pillar["source_provider"]
     queries = pillar["search_queries"]
-    query = queries[slot_index % len(queries)]
+    used_ids = existing_source_ids or set()
+    fresh: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
 
-    if provider == "pubmed":
-        return fetch_pubmed_candidates(query, max_results=4)
+    def _collect(batch: list[dict[str, Any]]) -> None:
+        for item in batch:
+            sid = item.get("source_id", "")
+            if not sid or sid in seen_ids or sid in used_ids:
+                continue
+            seen_ids.add(sid)
+            fresh.append(item)
 
     if provider == "nasa_and_openalex":
-        results: list[dict[str, Any]] = []
         try:
-            results.extend(fetch_nasa_candidates(max_results=3))
+            _collect(fetch_nasa_candidates(max_results=10))
         except Exception as exc:
             print(f"  ! NASA RSS warning: {exc}")
-        results.extend(_safe_openalex_with_crossref_fallback(query, max_results=3))
-        return results
 
-    return _safe_openalex_with_crossref_fallback(query, max_results=4)
+    for page_idx in range(3):
+        for q_offset in range(len(queries)):
+            if len(fresh) >= max_pool:
+                return fresh[:max_pool]
+            query = queries[(slot_index + q_offset) % len(queries)]
+            try:
+                if provider == "pubmed":
+                    batch = fetch_pubmed_candidates(query, max_results=12, retstart=page_idx * 12)
+                else:
+                    batch = _safe_openalex_with_crossref_fallback(query, max_results=10, page=page_idx + 1)
+                _collect(batch)
+            except Exception as exc:
+                print(f"  ! Source fetch warning ({provider} | '{query[:32]}' | p{page_idx + 1}): {exc}")
+
+    return fresh[:max_pool]
 
 
 def run_phase3(limit: int, sources_only: bool, model_name: str) -> int:
@@ -472,13 +512,19 @@ def run_phase3(limit: int, sources_only: bool, model_name: str) -> int:
 
     approved_domains = config["approved_source_domains"]
     existing_topics = ledger["topics"]
-    target_pillars = select_target_pillars(config, limit)
+    target_pillars = select_target_pillars(config, limit, existing_topics=existing_topics)
 
     added_count = 0
     for idx, pillar in enumerate(target_pillars, start=1):
-        print(f"\n[{idx}/{limit}] Harvesting pillar: {pillar['name']}...")
+        pillar_history_count = sum(1 for t in existing_topics if t.get("pillar_id") == pillar["id"])
+        existing_source_ids = {t.get("source_id", "") for t in existing_topics if t.get("source_id")}
+        print(f"\n[{idx}/{limit}] Harvesting pillar: {pillar['name']} (query_offset={pillar_history_count})...")
         try:
-            candidates = gather_candidates_for_pillar(pillar, slot_index=idx - 1)
+            candidates = gather_candidates_for_pillar(
+                pillar,
+                slot_index=pillar_history_count,
+                existing_source_ids=existing_source_ids,
+            )
         except Exception as exc:
             print(f"  ! Source fetch error for {pillar['id']}: {exc}")
             continue
