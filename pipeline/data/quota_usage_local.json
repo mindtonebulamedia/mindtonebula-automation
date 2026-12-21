@@ -744,6 +744,69 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-21T22:36:29.847788+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 867,
+      "output_tokens": 129,
+      "total_tokens": 1285
+    },
+    {
+      "timestamp_utc": "2026-12-21T22:36:52.899978+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 830,
+      "output_tokens": 145,
+      "total_tokens": 1718
+    },
+    {
+      "timestamp_utc": "2026-12-21T22:36:59.796959+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 861,
+      "output_tokens": 254,
+      "total_tokens": 2038
+    },
+    {
+      "timestamp_utc": "2026-12-21T22:37:20.523480+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1649,
+      "output_tokens": 1793,
+      "total_tokens": 6663
+    },
+    {
+      "timestamp_utc": "2026-12-21T22:37:29.002861+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1112,
+      "output_tokens": 136,
+      "total_tokens": 2881
+    },
+    {
+      "timestamp_utc": "2026-12-21T22:38:27.733762+00:00",
+      "phase": "phase5_video_producer",
+      "step": "plan_scene_queries",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 569,
+      "output_tokens": 298,
+      "total_tokens": 2991
+    },
+    {
+      "timestamp_utc": "2026-12-21T22:40:57.045640+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

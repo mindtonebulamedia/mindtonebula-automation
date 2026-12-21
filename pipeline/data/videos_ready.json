@@ -492,6 +492,67 @@
       "youtube_url": "https://www.youtube.com/shorts/ddcuaJnM7G4",
       "scheduled_publish_at_utc": "2026-12-19T23:30:00Z",
       "uploaded_at_utc": "2026-12-19T22:35:55.687233+00:00"
+    },
+    {
+      "topic_slug": "how-quantum-spin-lets-living-cells-sense-magnetic-fields",
+      "pillar_id": "strange_science",
+      "source_id": "DOI:10.1098/rsif.2022.0325",
+      "source_url": "https://doi.org/10.1098/rsif.2022.0325",
+      "video_path": "output/videos/how-quantum-spin-lets-living-cells-sense-magnetic-fields.mp4",
+      "youtube_title": "How Quantum Spin Lets Cells Sense Magnetism",
+      "youtube_description": "Earth's magnetic field carries far less energy than the heat inside your cells, yet biological systems can still respond to it. A scientific review explains how the radical pair mechanism lets quantum electron and nuclear spins steer chemical reactions inside living organisms.\n\nSource: Journal of The Royal Society Interface — https://doi.org/10.1098/rsif.2022.0325\n\nSubscribe to MindToNebula for daily science stories that reveal what is really happening inside your mind, body, and universe.\n\n#QuantumBiology #ScienceShorts #CellBiology #Physics #MindToNebula",
+      "youtube_tags": [
+        "quantum biology",
+        "radical pair mechanism",
+        "magnetic fields biology",
+        "quantum spin",
+        "magnetoreception",
+        "royal society interface",
+        "cell biology",
+        "strange science",
+        "circadian clock",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Pixabay Video (#1210)",
+        "Pixabay Video (#17794)",
+        "Pixabay Video (#234416)",
+        "Pixabay Video (#239825)",
+        "Pixabay Video (#239829)",
+        "Pixabay Video (#269452)",
+        "Pixabay Video (#283533)",
+        "Pixabay Video (#32267)",
+        "Pixabay Video (#53946)",
+        "Pixabay Video (#6973)",
+        "Pixabay Video (#90877)"
+      ],
+      "used_media_uids": [
+        "pixabay:239829",
+        "pixabay:17794",
+        "pixabay:1210",
+        "pixabay:6973",
+        "pixabay:234416",
+        "pixabay:269452",
+        "pixabay:283533",
+        "pixabay:53946",
+        "pixabay:239825",
+        "pixabay:32267",
+        "pixabay:90877"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 20544436,
+        "duration_sec": 52.4,
+        "resolution": "1080x1920",
+        "scene_count": 11,
+        "unique_stock_clips": 11,
+        "mean_volume_db": -14.8,
+        "cta_start_sec": 46.79,
+        "cta_duration_sec": 5.61,
+        "cta_verified": true
+      },
+      "status": "ready_for_upload",
+      "produced_at": "2026-12-21T22:40:51.296835+00:00"
     }
   ]
 }

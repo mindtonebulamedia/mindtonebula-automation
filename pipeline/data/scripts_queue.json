@@ -807,6 +807,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-19T22:32:50.407019+00:00"
+    },
+    {
+      "topic_slug": "how-quantum-spin-lets-living-cells-sense-magnetic-fields",
+      "pillar_id": "strange_science",
+      "source_id": "DOI:10.1098/rsif.2022.0325",
+      "source_url": "https://doi.org/10.1098/rsif.2022.0325",
+      "source_institution": "Journal of The Royal Society Interface",
+      "youtube_title": "How Quantum Spin Lets Cells Sense Magnetism",
+      "hook_1_to_3_sec": "Earth's magnetic field shouldn't move your molecules, yet cells feel it.",
+      "setup_paradox": "Inside warm living tissue, constant thermal jiggling completely overwhelms weak magnetic forces. By classic rules, a faint magnetic wave shouldn't nudge biology.",
+      "mechanism_core": "A review in the Journal of The Royal Society Interface points to the radical pair mechanism. When certain biological molecules briefly split into twin radicals, their electrons and nuclei carry quantum spins. Even though weak magnetic fields have far less energy than surrounding heat, they can gently tilt those spins. Shifting spin states changes how fast the reaction finishes, steering chemistry down different pathways.",
+      "payoff": "Scientists propose this quantum sensitivity goes far beyond bird navigation, potentially influencing circadian clocks, neurogenesis, and even how xenon anesthesia works.",
+      "cta_narration": "What other hidden quantum tricks do you think cells use? Share below, and follow MindToNebula.",
+      "cta_visual_cue": "Animated MindToNebula end-badge in electric cyan (#38BDF8) and amber (#F59E0B) over deep navy (#0A0F1E), paired with a clean floating prompt overlay: 'What else is quantum biology running?'",
+      "full_narration": "Earth's magnetic field shouldn't move your molecules, yet cells feel it. Inside warm living tissue, constant thermal jiggling completely overwhelms weak magnetic forces. By classic rules, a faint magnetic wave shouldn't nudge biology. A review in the Journal of The Royal Society Interface points to the radical pair mechanism. When certain biological molecules briefly split into twin radicals, their electrons and nuclei carry quantum spins. Even though weak magnetic fields have far less energy than surrounding heat, they can gently tilt those spins. Shifting spin states changes how fast the reaction finishes, steering chemistry down different pathways. Scientists propose this quantum sensitivity goes far beyond bird navigation, potentially influencing circadian clocks, neurogenesis, and even how xenon anesthesia works. What other hidden quantum tricks do you think cells use? Share below, and follow MindToNebula.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 4,
+          "narration_segment": "Earth's magnetic field shouldn't move your molecules, yet cells feel it.",
+          "caption_text": "Cells feel weak magnetic fields",
+          "visual_prompt": "9:16 vertical stylized scientific motion graphic on a deep navy (#0A0F1E) background: faint electric cyan (#38BDF8) planetary magnetic field lines sweep softly across a glowing translucent biological cell membrane, pulsing subtly as the wave passes.",
+          "citation_badge": "Source: Journal of The Royal Society Interface"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 4,
+          "end_sec": 12,
+          "narration_segment": "Inside warm living tissue, constant thermal jiggling completely overwhelms weak magnetic forces. By classic rules, a faint magnetic wave shouldn't nudge biology.",
+          "caption_text": "Thermal chaos drowns weak magnetism",
+          "visual_prompt": "9:16 vertical editorial 3D diagram on #0A0F1E: chaotic, rapidly vibrating warm amber (#F59E0B) atoms collide wildly to represent overwhelming thermal energy, visually drowning out a delicate, thin electric cyan (#38BDF8) magnetic wave passing underneath.",
+          "citation_badge": "Source: Journal of The Royal Society Interface"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12,
+          "end_sec": 26,
+          "narration_segment": "A review in the Journal of The Royal Society Interface points to the radical pair mechanism. When certain biological molecules briefly split into twin radicals, their electrons and nuclei carry quantum spins.",
+          "caption_text": "Twin radicals carry quantum spins",
+          "visual_prompt": "9:16 vertical macro zoom animation on #0A0F1E: camera dives past the vibrating amber atoms straight into a single geometric molecule that cleanly splits into two luminous fragments, revealing twin spinning electric cyan (#38BDF8) electron arrows labeled as a radical pair.",
+          "citation_badge": "Source: Journal of The Royal Society Interface (2022)"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 26,
+          "end_sec": 40,
+          "narration_segment": "Even though weak magnetic fields have far less energy than surrounding heat, they can gently tilt those spins. Shifting spin states changes how fast the reaction finishes, steering chemistry down different pathways.",
+          "caption_text": "Tilted spins steer chemical pathways",
+          "visual_prompt": "9:16 vertical split-pathway diagram on #0A0F1E: the faint cyan (#38BDF8) magnetic wave gently tilts the two glowing spinning electron arrows in sync, switching a branching molecular junction so glowing reaction particles flow down a bright amber (#F59E0B) pathway instead of a dimmed cyan route.",
+          "citation_badge": "Source: Journal of The Royal Society Interface"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 40,
+          "end_sec": 50,
+          "narration_segment": "Scientists propose this quantum sensitivity goes far beyond bird navigation, potentially influencing circadian clocks, neurogenesis, and even how xenon anesthesia works.",
+          "caption_text": "From bird navigation to clocks",
+          "visual_prompt": "9:16 vertical clean editorial icon-constellation on #0A0F1E: minimalist cyan (#38BDF8) and amber (#F59E0B) vector-style silhouettes of a migrating bird compass, a circular circadian clock dial, and glowing neural branches connected by a subtle spinning radical-pair motif.",
+          "citation_badge": "Source: DOI:10.1098/rsif.2022.0325"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 50,
+          "end_sec": 55,
+          "narration_segment": "What other hidden quantum tricks do you think cells use? Share below, and follow MindToNebula.",
+          "caption_text": "Follow MindToNebula for quantum biology",
+          "visual_prompt": "9:16 vertical MindToNebula outro slate on #0A0F1E: clean animated MindToNebula logo lockup in electric cyan (#38BDF8) and warm amber (#F59E0B) with orbiting electron spin rings and subtle text overlay asking viewers about hidden quantum biology.",
+          "citation_badge": "MindToNebula | Real Science"
+        }
+      ],
+      "youtube_description": "Earth's magnetic field carries far less energy than the heat inside your cells, yet biological systems can still respond to it. A scientific review explains how the radical pair mechanism lets quantum electron and nuclear spins steer chemical reactions inside living organisms.\n\nSource: Journal of The Royal Society Interface — https://doi.org/10.1098/rsif.2022.0325\n\nSubscribe to MindToNebula for daily science stories that reveal what is really happening inside your mind, body, and universe.\n\n#QuantumBiology #ScienceShorts #CellBiology #Physics #MindToNebula",
+      "youtube_tags": [
+        "quantum biology",
+        "radical pair mechanism",
+        "magnetic fields biology",
+        "quantum spin",
+        "magnetoreception",
+        "royal society interface",
+        "cell biology",
+        "strange science",
+        "circadian clock",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 133,
+        "estimated_duration_sec": 51.5,
+        "qa_score": 88,
+        "scores_breakdown": {
+          "hook_strength": 18,
+          "scientific_accuracy": 17,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 17,
+          "cta_quality": 18
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-21T22:37:29.004836+00:00"
     }
   ]
 }
