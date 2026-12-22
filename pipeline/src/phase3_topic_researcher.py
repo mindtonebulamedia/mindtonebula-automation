@@ -370,16 +370,19 @@ Return JSON with these exact keys:
 
     from google.genai.errors import APIError
 
-    models_to_try = [model_name]
-    if model_name != "gemini-3.5-flash-lite":
-        models_to_try.append("gemini-3.5-flash-lite")
+    env_fallbacks = [m.strip() for m in os.getenv("GEMINI_FALLBACK_MODELS", "").split(",") if m.strip()]
+    defaults = env_fallbacks or ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+    models_to_try = list(dict.fromkeys([model_name, *defaults]))
+    unavailable_models: set[str] = set()
 
     last_error: Exception | None = None
-    for active_model in models_to_try:
-        for attempt, delay_sec in enumerate((0, 5, 12), start=1):
-            if delay_sec:
-                print(f"  ~ Gemini busy ({active_model}); retrying in {delay_sec}s (attempt {attempt}/3)...")
-                time.sleep(delay_sec)
+    for round_idx, round_delay in enumerate((0, 15, 30), start=1):
+        if round_delay:
+            print(f"  ~ All Gemini models busy; waiting {round_delay}s before retry round {round_idx}/3...")
+            time.sleep(round_delay)
+        for active_model in models_to_try:
+            if active_model in unavailable_models:
+                continue
             try:
                 response = client.models.generate_content(
                     model=active_model,
@@ -408,7 +411,12 @@ Return JSON with these exact keys:
             except APIError as exc:
                 last_error = exc
                 status = getattr(exc, "code", None)
+                if status == 404:
+                    unavailable_models.add(active_model)
+                    print(f"  ~ Model '{active_model}' unavailable (404); skipping.")
+                    continue
                 if status in (429, 500, 503, 504):
+                    print(f"  ~ Gemini busy ({active_model}, {status}); trying next free-tier model...")
                     continue
                 raise
 
