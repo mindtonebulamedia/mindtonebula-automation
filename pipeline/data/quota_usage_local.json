@@ -943,6 +943,92 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-22T22:37:59.326759+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 744,
+      "output_tokens": 271,
+      "total_tokens": 2039
+    },
+    {
+      "timestamp_utc": "2026-12-22T22:44:10.995859+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-3.8-flash",
+      "prompt_tokens": 1404,
+      "output_tokens": 1741,
+      "total_tokens": 6454
+    },
+    {
+      "timestamp_utc": "2026-12-22T22:49:09.133543+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 923,
+      "output_tokens": 138,
+      "total_tokens": 1681
+    },
+    {
+      "timestamp_utc": "2026-12-22T22:50:06.219845+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_revision",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1525,
+      "output_tokens": 1863,
+      "total_tokens": 9705
+    },
+    {
+      "timestamp_utc": "2026-12-22T22:50:20.441634+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1127,
+      "output_tokens": 306,
+      "total_tokens": 4236
+    },
+    {
+      "timestamp_utc": "2026-12-22T22:51:01.994037+00:00",
+      "phase": "phase5_video_producer",
+      "step": "plan_scene_queries",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 586,
+      "output_tokens": 406,
+      "total_tokens": 2328
+    },
+    {
+      "timestamp_utc": "2026-12-22T22:51:13.330795+00:00",
+      "phase": "phase5_video_producer",
+      "step": "rerank_scene_clips",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 5008,
+      "output_tokens": 92,
+      "total_tokens": 7384
+    },
+    {
+      "timestamp_utc": "2026-12-22T22:52:22.816470+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-22T22:52:25.145649+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded how-nasa-finds-hidden-planets-from-their-shadow -> SPD_yJ0AyQQ"
+    },
+    {
+      "timestamp_utc": "2026-12-22T22:52:28.913670+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

@@ -53,6 +53,19 @@
       "scheduled_publish_at_utc": "2026-12-22T23:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-22T16:50:57.194795+00:00"
+    },
+    {
+      "topic_slug": "how-nasa-finds-hidden-planets-from-their-shadow",
+      "pillar_id": "space_universe",
+      "source_id": "DOI:10.3847/1538-4365/abefe1",
+      "source_url": "https://doi.org/10.3847/1538-4365/abefe1",
+      "youtube_video_id": "SPD_yJ0AyQQ",
+      "youtube_url": "https://www.youtube.com/shorts/SPD_yJ0AyQQ",
+      "youtube_title": "How NASA Finds Hidden Planets From Their Shadow",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-23T17:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-22T22:52:25.146823+00:00"
     }
   ]
 }

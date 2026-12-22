@@ -684,6 +684,53 @@
       "youtube_url": "https://www.youtube.com/shorts/Y4XKbAzsOPI",
       "scheduled_publish_at_utc": "2026-12-22T23:30:00Z",
       "uploaded_at_utc": "2026-12-22T16:50:57.194795+00:00"
+    },
+    {
+      "topic_slug": "how-nasa-finds-hidden-planets-from-their-shadow",
+      "pillar_id": "space_universe",
+      "source_id": "DOI:10.3847/1538-4365/abefe1",
+      "source_url": "https://doi.org/10.3847/1538-4365/abefe1",
+      "video_path": "output/videos/how-nasa-finds-hidden-planets-from-their-shadow.mp4",
+      "youtube_title": "How NASA Finds Hidden Planets From Their Shadow",
+      "youtube_description": "NASA's TESS space telescope uncovers hidden worlds not by photographing them directly, but by measuring the tiny dip in starlight when a planet passes in front of its star. During its two-year Prime Mission, this transit method helped scientists catalog 2,241 exoplanet candidates, including many small worlds around nearby bright stars.\n\nSource: Guerrero et al., The Astrophysical Journal Supplement Series (TESS Objects of Interest Catalog) — https://doi.org/10.3847/1538-4365/abefe1\n\nSubscribe to MindToNebula for clear, science-backed explorations of space, your body, and your mind.\n\n#NASA #Exoplanets #TESS #SpaceScience #MindToNebula",
+      "youtube_tags": [
+        "NASA TESS",
+        "exoplanets",
+        "transit method",
+        "hidden planets",
+        "space science",
+        "astronomy",
+        "astrophysics",
+        "light curve",
+        "TESS objects of interest",
+        "MindToNebula",
+        "planet hunting"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Original Procedural Motion",
+        "Pixabay Video (#223366)"
+      ],
+      "used_media_uids": [
+        "pixabay:223366"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 5290296,
+        "duration_sec": 54.63,
+        "resolution": "1080x1920",
+        "scene_count": 11,
+        "unique_stock_clips": 1,
+        "mean_volume_db": -14.8,
+        "cta_start_sec": 48.97,
+        "cta_duration_sec": 5.66,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-22T22:52:20.111448+00:00",
+      "youtube_video_id": "SPD_yJ0AyQQ",
+      "youtube_url": "https://www.youtube.com/shorts/SPD_yJ0AyQQ",
+      "scheduled_publish_at_utc": "2026-12-23T17:30:00Z",
+      "uploaded_at_utc": "2026-12-22T22:52:25.146823+00:00"
     }
   ]
 }
