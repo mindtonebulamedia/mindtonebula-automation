@@ -551,8 +551,76 @@
         "cta_duration_sec": 5.61,
         "cta_verified": true
       },
-      "status": "ready_for_upload",
-      "produced_at": "2026-12-21T22:40:51.296835+00:00"
+      "status": "missing_local_mp4",
+      "produced_at": "2026-12-21T22:40:51.296835+00:00",
+      "missing_note": "MP4 not found on current machine (how-quantum-spin-lets-living-cells-sense-magnetic-fields.mp4); skipped so newer renders can upload."
+    },
+    {
+      "topic_slug": "why-your-brain-recognizes-non-alarm-screams-faster",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:33848299",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33848299/",
+      "video_path": "output/videos/why-your-brain-recognizes-non-alarm-screams-faster.mp4",
+      "youtube_title": "Why Your Brain Recognizes Non-Alarm Screams Faster",
+      "youtube_description": "You might assume a fearful scream hijacks your brain the fastest, but human scream communication is far more diverse than pure threat alerts. Experiments show our brains process non-alarm and positive screams more efficiently, while alarm screams trigger surprisingly minimal neural signaling and connectivity.\n\nSource: PLoS biology (PMID:33848299) - https://pubmed.ncbi.nlm.nih.gov/33848299/\n\nSubscribe to MindToNebula for real science that reveals something extraordinary about your world, your body, or your mind.\n\n#BrainScience #Neuroscience #Psychology #MindToNebula #ScienceShorts",
+      "youtube_tags": [
+        "brain science",
+        "neuroscience",
+        "psychology facts",
+        "human screams",
+        "auditory processing",
+        "plos biology",
+        "brain perception",
+        "science shorts",
+        "MindToNebula",
+        "cognitive science"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Pixabay Video (#111083)",
+        "Pixabay Video (#117804)",
+        "Pixabay Video (#165202)",
+        "Pixabay Video (#180514)",
+        "Pixabay Video (#200882)",
+        "Pixabay Video (#279080)",
+        "Pixabay Video (#314346)",
+        "Pixabay Video (#352460)",
+        "Pixabay Video (#363590)",
+        "Pixabay Video (#6436)",
+        "Pixabay Video (#6583)",
+        "Pixabay Video (#94744)"
+      ],
+      "used_media_uids": [
+        "pixabay:94744",
+        "pixabay:314346",
+        "pixabay:111083",
+        "pixabay:352460",
+        "pixabay:117804",
+        "pixabay:279080",
+        "pixabay:200882",
+        "pixabay:6436",
+        "pixabay:363590",
+        "pixabay:6583",
+        "pixabay:165202",
+        "pixabay:180514"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 32225260,
+        "duration_sec": 56.87,
+        "resolution": "1080x1920",
+        "scene_count": 12,
+        "unique_stock_clips": 12,
+        "mean_volume_db": -14.7,
+        "cta_start_sec": 50.52,
+        "cta_duration_sec": 6.35,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-22T05:21:00.275763+00:00",
+      "youtube_video_id": "SkLY-Co1avM",
+      "youtube_url": "https://www.youtube.com/shorts/SkLY-Co1avM",
+      "scheduled_publish_at_utc": "2026-12-22T17:30:00Z",
+      "uploaded_at_utc": "2026-12-22T05:21:04.934267+00:00"
     }
   ]
 }

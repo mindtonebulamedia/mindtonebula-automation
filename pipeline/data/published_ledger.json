@@ -27,6 +27,19 @@
       "scheduled_publish_at_utc": "2026-12-19T23:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-19T22:35:55.687233+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-recognizes-non-alarm-screams-faster",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:33848299",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33848299/",
+      "youtube_video_id": "SkLY-Co1avM",
+      "youtube_url": "https://www.youtube.com/shorts/SkLY-Co1avM",
+      "youtube_title": "Why Your Brain Recognizes Non-Alarm Screams Faster",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-22T17:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-22T05:21:04.934267+00:00"
     }
   ]
 }

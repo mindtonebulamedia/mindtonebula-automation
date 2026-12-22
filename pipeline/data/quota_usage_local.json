@@ -807,6 +807,74 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-22T05:11:20.377392+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 755,
+      "output_tokens": 276,
+      "total_tokens": 2360
+    },
+    {
+      "timestamp_utc": "2026-12-22T05:17:30.230034+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-3.8-flash",
+      "prompt_tokens": 1591,
+      "output_tokens": 1633,
+      "total_tokens": 7152
+    },
+    {
+      "timestamp_utc": "2026-12-22T05:17:38.556329+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1144,
+      "output_tokens": 404,
+      "total_tokens": 3231
+    },
+    {
+      "timestamp_utc": "2026-12-22T05:18:02.858200+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_revision",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1960,
+      "output_tokens": 1732,
+      "total_tokens": 8257
+    },
+    {
+      "timestamp_utc": "2026-12-22T05:18:07.253679+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1198,
+      "output_tokens": 136,
+      "total_tokens": 2274
+    },
+    {
+      "timestamp_utc": "2026-12-22T05:21:02.548084+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-22T05:21:04.933540+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded why-your-brain-recognizes-non-alarm-screams-faster -> SkLY-Co1avM"
+    },
+    {
+      "timestamp_utc": "2026-12-22T05:21:07.267001+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

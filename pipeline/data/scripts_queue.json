@@ -908,6 +908,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-21T22:37:29.004836+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-recognizes-non-alarm-screams-faster",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:33848299",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33848299/",
+      "source_institution": "PLoS biology",
+      "youtube_title": "Why Your Brain Recognizes Non-Alarm Screams Faster",
+      "hook_1_to_3_sec": "You would expect a fearful scream to hijack your brain fastest.",
+      "setup_paradox": "We usually assume screams only signal fear or aggression, triggering instant threat detection. Yet experiments revealed the exact opposite.",
+      "mechanism_core": "In a study published in PLoS Biology, researchers ran four psychoacoustic, perceptual, and neuroimaging experiments. They identified at least six distinct types of alarming and non-alarming screams, including positive ones. Surprisingly, with some exceptions, alarm screams were overall discriminated the worst, responded to the slowest, and showed lower perceptual sensitivity. Brain scans also revealed that alarm screams triggered minimal neural signaling and connectivity compared with non-alarm screams.",
+      "payoff": "Instead of a simple threat bias, human screams carry far more diverse signals, and your brain processes non-alarm and positive screams more efficiently.",
+      "cta_narration": "When did you last hear a scream with zero danger? Follow MindToNebula for more surprising brain science.",
+      "cta_visual_cue": "Animated MindToNebula end-badge over #0A0F1E backdrop with glowing #38BDF8 waveform icon and on-screen prompt: 'Last non-alarm scream you heard?'",
+      "full_narration": "You would expect a fearful scream to hijack your brain fastest. We usually assume screams only signal fear or aggression, triggering instant threat detection. Yet experiments revealed the exact opposite. In a study published in PLoS Biology, researchers ran four psychoacoustic, perceptual, and neuroimaging experiments. They identified at least six distinct types of alarming and non-alarming screams, including positive ones. Surprisingly, with some exceptions, alarm screams were overall discriminated the worst, responded to the slowest, and showed lower perceptual sensitivity. Brain scans also revealed that alarm screams triggered minimal neural signaling and connectivity compared with non-alarm screams. Instead of a simple threat bias, human screams carry far more diverse signals, and your brain processes non-alarm and positive screams more efficiently. When did you last hear a scream with zero danger? Follow MindToNebula for more surprising brain science.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 3,
+          "narration_segment": "You would expect a fearful scream to hijack your brain fastest.",
+          "caption_text": "Fearful screams fastest?",
+          "visual_prompt": "9:16 vertical editorial motion graphics on #0A0F1E deep navy background; a jagged glowing #F59E0B amber audio waveform rushes toward a sleek translucent #38BDF8 cyan 3D wireframe brain.",
+          "citation_badge": "MindToNebula Brain Science"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3,
+          "end_sec": 11,
+          "narration_segment": "We usually assume screams only signal fear or aggression, triggering instant threat detection. Yet experiments revealed the exact opposite.",
+          "caption_text": "Actually, the exact opposite.",
+          "visual_prompt": "9:16 vertical split-screen animation on #0A0F1E background; left side shows a warning triangle icon over an amber #F59E0B waveform that flips and dims as a bright #38BDF8 cyan counter-signal overtakes it.",
+          "citation_badge": "Source: PLoS biology"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 11,
+          "end_sec": 23,
+          "narration_segment": "In a study published in PLoS Biology, researchers ran four psychoacoustic, perceptual, and neuroimaging experiments. They identified at least six distinct types of alarming and non-alarming screams, including positive ones.",
+          "caption_text": "At least 6 scream types.",
+          "visual_prompt": "9:16 vertical diagram on #0A0F1E canvas; six distinct glowing audio waveforms fan out neatly and sort into two labeled tracks: 'Alarm' in #F59E0B amber and 'Non-Alarm / Positive' in #38BDF8 cyan.",
+          "citation_badge": "Source: PLoS biology"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 23,
+          "end_sec": 36,
+          "narration_segment": "Surprisingly, with some exceptions, alarm screams were overall discriminated the worst, responded to the slowest, and showed lower perceptual sensitivity.",
+          "caption_text": "Alarm screams were slowest.",
+          "visual_prompt": "9:16 vertical reaction-time race graphic on #0A0F1E; two horizontal progress bars animate downward from top tracks—the #38BDF8 cyan non-alarm bar fills rapidly while the #F59E0B amber alarm bar lags behind with lower sensitivity markers.",
+          "citation_badge": "Source: PLoS biology"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 36,
+          "end_sec": 51,
+          "narration_segment": "Brain scans also revealed that alarm screams triggered minimal neural signaling and connectivity compared with non-alarm screams. Instead of a simple threat bias, human screams carry far more diverse signals, and your brain processes non-alarm and positive screams more efficiently.",
+          "caption_text": "Non-alarm lights up faster.",
+          "visual_prompt": "9:16 vertical split comparison of two transparent 3D brain models on #0A0F1E; the #F59E0B alarm brain shows faint minimal sparks, while the #38BDF8 non-alarm brain illuminates bright branching neural connectivity networks.",
+          "citation_badge": "Source: PLoS biology"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 51,
+          "end_sec": 56,
+          "narration_segment": "When did you last hear a scream with zero danger? Follow MindToNebula for more surprising brain science.",
+          "caption_text": "Follow MindToNebula.",
+          "visual_prompt": "9:16 vertical clean editorial end-card on #0A0F1E; glowing #38BDF8 MindToNebula logo badge centers above crisp white text 'Last non-alarm scream you heard?' framed by subtle #F59E0B waveform accents.",
+          "citation_badge": "MindToNebula"
+        }
+      ],
+      "youtube_description": "You might assume a fearful scream hijacks your brain the fastest, but human scream communication is far more diverse than pure threat alerts. Experiments show our brains process non-alarm and positive screams more efficiently, while alarm screams trigger surprisingly minimal neural signaling and connectivity.\n\nSource: PLoS biology (PMID:33848299) - https://pubmed.ncbi.nlm.nih.gov/33848299/\n\nSubscribe to MindToNebula for real science that reveals something extraordinary about your world, your body, or your mind.\n\n#BrainScience #Neuroscience #Psychology #MindToNebula #ScienceShorts",
+      "youtube_tags": [
+        "brain science",
+        "neuroscience",
+        "psychology facts",
+        "human screams",
+        "auditory processing",
+        "plos biology",
+        "brain perception",
+        "science shorts",
+        "MindToNebula",
+        "cognitive science"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 137,
+        "estimated_duration_sec": 53.0,
+        "qa_score": 91,
+        "scores_breakdown": {
+          "hook_strength": 18,
+          "scientific_accuracy": 19,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 18,
+          "cta_quality": 18
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-22T05:18:07.255032+00:00"
     }
   ]
 }
