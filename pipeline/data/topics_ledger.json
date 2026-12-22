@@ -799,8 +799,47 @@
         "wake",
         "wire"
       ],
-      "status": "approved_for_scripting",
+      "status": "script_approved",
       "created_at": "2026-12-22T05:11:10.283504+00:00"
+    },
+    {
+      "topic_slug": "how-nasa-finds-hidden-planets-from-their-shadow",
+      "pillar_id": "space_universe",
+      "title_working": "How NASA Finds Hidden Planets From Their Shadow",
+      "hook_1_to_3_sec": "Staring at a constant star can reveal a whole invisible world orbiting it.",
+      "central_concept": "NASA's TESS telescope detects exoplanets using the transit method, measuring the tiny dip in starlight when a planet crosses in front of its host star.",
+      "visual_metaphor": "An animation of a bright glowing star with a small dark circle crossing its face, paired with a line graph underneath showing the dip in brightness.",
+      "cta_angle": "Would you want to live on one of these newly discovered worlds? Let us know below.",
+      "source_id": "DOI:10.3847/1538-4365/abefe1",
+      "source_url": "https://doi.org/10.3847/1538-4365/abefe1",
+      "source_institution": "The Astrophysical Journal Supplement Series",
+      "concept_tokens": [
+        "crosses",
+        "detects",
+        "dip",
+        "exoplanets",
+        "finds",
+        "front",
+        "hidden",
+        "host",
+        "its",
+        "measuring",
+        "method",
+        "nasa",
+        "planet",
+        "planets",
+        "shadow",
+        "star",
+        "starlight",
+        "telescope",
+        "tess",
+        "their",
+        "tiny",
+        "transit",
+        "using"
+      ],
+      "status": "approved_for_scripting",
+      "created_at": "2026-12-22T16:44:16.805159+00:00"
     }
   ]
 }

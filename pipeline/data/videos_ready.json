@@ -621,6 +621,69 @@
       "youtube_url": "https://www.youtube.com/shorts/SkLY-Co1avM",
       "scheduled_publish_at_utc": "2026-12-22T17:30:00Z",
       "uploaded_at_utc": "2026-12-22T05:21:04.934267+00:00"
+    },
+    {
+      "topic_slug": "how-heart-trouble-cuts-your-brain-s-sleep-wire",
+      "pillar_id": "human_body",
+      "source_id": "PMID:37471539",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37471539/",
+      "video_path": "output/videos/how-heart-trouble-cuts-your-brain-s-sleep-wire.mp4",
+      "youtube_title": "How Heart Disease Attacks Your Brain's Sleep Wire",
+      "youtube_description": "Researchers discovered that heart disease triggers inflammatory immune cells in the neck that destroy pineal gland nerves, directly disrupting melatonin production. This reveals a physical neural link connecting heart health to sleep breakdown.\n\nSource: Science (https://pubmed.ncbi.nlm.nih.gov/37471539/)\n\nSubscribe to MindToNebula for real science explained daily!\n\n#Neuroscience #HeartHealth #SleepScience #MindToNebula #ImmuneSystem",
+      "youtube_tags": [
+        "heart disease",
+        "sleep science",
+        "melatonin",
+        "pineal gland",
+        "superior cervical ganglia",
+        "macrophages",
+        "neuroscience",
+        "mindtonebula",
+        "human body science",
+        "immune response"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Pixabay Video (#1208)",
+        "Pixabay Video (#141412)",
+        "Pixabay Video (#144023)",
+        "Pixabay Video (#189681)",
+        "Pixabay Video (#200609)",
+        "Pixabay Video (#288012)",
+        "Pixabay Video (#33267)",
+        "Pixabay Video (#5456)",
+        "Pixabay Video (#85064)",
+        "Pixabay Video (#94745)"
+      ],
+      "used_media_uids": [
+        "pixabay:33267",
+        "pixabay:200609",
+        "pixabay:85064",
+        "pixabay:189681",
+        "pixabay:94745",
+        "pixabay:144023",
+        "pixabay:1208",
+        "pixabay:141412",
+        "pixabay:5456",
+        "pixabay:288012"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 16764012,
+        "duration_sec": 47.9,
+        "resolution": "1080x1920",
+        "scene_count": 10,
+        "unique_stock_clips": 10,
+        "mean_volume_db": -14.9,
+        "cta_start_sec": 40.48,
+        "cta_duration_sec": 7.42,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-22T16:50:52.300898+00:00",
+      "youtube_video_id": "Y4XKbAzsOPI",
+      "youtube_url": "https://www.youtube.com/shorts/Y4XKbAzsOPI",
+      "scheduled_publish_at_utc": "2026-12-22T23:30:00Z",
+      "uploaded_at_utc": "2026-12-22T16:50:57.194795+00:00"
     }
   ]
 }

@@ -1009,6 +1009,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-22T05:18:07.255032+00:00"
+    },
+    {
+      "topic_slug": "how-heart-trouble-cuts-your-brain-s-sleep-wire",
+      "pillar_id": "human_body",
+      "source_id": "PMID:37471539",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37471539/",
+      "source_institution": "Science (New York, N.Y.)",
+      "youtube_title": "How Heart Disease Attacks Your Brain's Sleep Wire",
+      "hook_1_to_3_sec": "Heart disease can physically sever your brain's sleep connection.",
+      "setup_paradox": "If you struggle to sleep with a heart condition, it isn't just stress.",
+      "mechanism_core": "A study in the journal Science revealed a hidden immune chain reaction. When cardiac disease strikes, inflammatory immune cells called macrophages flood a nerve hub in your neck called the superior cervical ganglia. This immune surge causes fibrotic scarring that destroys the specific neurons wiring directly into your pineal gland. Deprived of those signals, your pineal gland stops releasing normal melatonin levels, causing your natural sleep-wake cycle to collapse.",
+      "payoff": "Your heart and sleep cycle are physically wired together, showing how deeply your cardiovascular and nervous systems interact.",
+      "cta_narration": "Which surprising body connection should we explain next? Tell us below, and subscribe to MindToNebula for daily science.",
+      "cta_visual_cue": "Animated MindToNebula end-badge in cyan (#38BDF8) with question overlay: 'Which organ connection next?'",
+      "full_narration": "Heart disease can physically sever your brain's sleep connection. If you struggle to sleep with a heart condition, it isn't just stress. A study in the journal Science revealed a hidden immune chain reaction. When cardiac disease strikes, inflammatory immune cells called macrophages flood a nerve hub in your neck called the superior cervical ganglia. This immune surge causes fibrotic scarring that destroys the specific neurons wiring directly into your pineal gland. Deprived of those signals, your pineal gland stops releasing normal melatonin levels, causing your natural sleep-wake cycle to collapse. Your heart and sleep cycle are physically wired together, showing how deeply your cardiovascular and nervous systems interact. Which surprising body connection should we explain next? Tell us below, and subscribe to MindToNebula for daily science.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 4,
+          "narration_segment": "Heart disease can physically sever your brain's sleep connection.",
+          "caption_text": "Heart disease severs brain's sleep connection",
+          "visual_prompt": "A vertical 9:16 translucent anatomical silhouette set against a dark navy background (#0A0F1E). Golden electric nerve lines flow upward from a pulsating heart in the chest, through the neck, toward the brain, before suddenly snapping with electric sparks.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 4,
+          "end_sec": 9,
+          "narration_segment": "If you struggle to sleep with a heart condition, it isn't just stress.",
+          "caption_text": "It isn't just stress",
+          "visual_prompt": "Camera zooms in on the neck region of the vertical silhouette. Deep red inflammatory pulses radiate upward from the chest toward a glowing cyan nerve junction in the neck.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 9,
+          "end_sec": 24,
+          "narration_segment": "A study in the journal Science revealed a hidden immune chain reaction. When cardiac disease strikes, inflammatory immune cells called macrophages flood a nerve hub in your neck called the superior cervical ganglia.",
+          "caption_text": "Macrophages flood neck nerve hub",
+          "visual_prompt": "Microscopic view inside the superior cervical ganglia (neck nerve hub). Swarms of stylized red inflammatory macrophage cells crowd the cyan nerve tissue (#38BDF8), clogging the neural pathway.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 24,
+          "end_sec": 42,
+          "narration_segment": "This immune surge causes fibrotic scarring that destroys the specific neurons wiring directly into your pineal gland. Deprived of those signals, your pineal gland stops releasing normal melatonin levels, causing your natural sleep-wake cycle to collapse.",
+          "caption_text": "Scar tissue snips pineal gland nerves",
+          "visual_prompt": "Dark grey fibrotic scar tissue wraps around the golden nerve fibers, severing the connection. At the top of the silhouette, the amber pineal gland (#F59E0B) loses its bright glow and dims to dark shadow as melatonin droplets vanish.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 42,
+          "end_sec": 51,
+          "narration_segment": "Your heart and sleep cycle are physically wired together, showing how deeply your cardiovascular and nervous systems interact.",
+          "caption_text": "Heart and sleep are physically linked",
+          "visual_prompt": "Full 9:16 silhouette view pulling back, highlighting the complete anatomical axis from heart to neck ganglia to pineal gland, rendering the intricate cross-system neural map.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 51,
+          "end_sec": 57,
+          "narration_segment": "Which surprising body connection should we explain next? Tell us below, and subscribe to MindToNebula for daily science.",
+          "caption_text": "Subscribe to MindToNebula for real science",
+          "visual_prompt": "Sleek animated MindToNebula logo badge glowing in electric cyan (#38BDF8) over dark space background (#0A0F1E), featuring the onscreen prompt: 'Which body connection next?' alongside a subscribe prompt.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        }
+      ],
+      "youtube_description": "Researchers discovered that heart disease triggers inflammatory immune cells in the neck that destroy pineal gland nerves, directly disrupting melatonin production. This reveals a physical neural link connecting heart health to sleep breakdown.\n\nSource: Science (https://pubmed.ncbi.nlm.nih.gov/37471539/)\n\nSubscribe to MindToNebula for real science explained daily!\n\n#Neuroscience #HeartHealth #SleepScience #MindToNebula #ImmuneSystem",
+      "youtube_tags": [
+        "heart disease",
+        "sleep science",
+        "melatonin",
+        "pineal gland",
+        "superior cervical ganglia",
+        "macrophages",
+        "neuroscience",
+        "mindtonebula",
+        "human body science",
+        "immune response"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 127,
+        "estimated_duration_sec": 49.2,
+        "qa_score": 94,
+        "scores_breakdown": {
+          "hook_strength": 19,
+          "scientific_accuracy": 20,
+          "storytelling_clarity": 19,
+          "pacing_and_visual_fit": 18,
+          "cta_quality": 18
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-22T16:48:12.995586+00:00"
     }
   ]
 }

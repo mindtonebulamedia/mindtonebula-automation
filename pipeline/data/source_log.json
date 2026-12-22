@@ -181,6 +181,16 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/37471539/",
       "publication_date": "2023",
       "verified_at": "2026-12-22T05:11:10.283504+00:00"
+    },
+    {
+      "topic_slug": "how-nasa-finds-hidden-planets-from-their-shadow",
+      "pillar_id": "space_universe",
+      "source_id": "DOI:10.3847/1538-4365/abefe1",
+      "source_type": "OpenAlex Peer-Reviewed",
+      "source_institution": "The Astrophysical Journal Supplement Series",
+      "source_url": "https://doi.org/10.3847/1538-4365/abefe1",
+      "publication_date": "2021",
+      "verified_at": "2026-12-22T16:44:16.805159+00:00"
     }
   ]
 }

@@ -875,6 +875,74 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-22T16:44:22.992308+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 807,
+      "output_tokens": 145,
+      "total_tokens": 1939
+    },
+    {
+      "timestamp_utc": "2026-12-22T16:44:27.249331+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 847,
+      "output_tokens": 135,
+      "total_tokens": 1498
+    },
+    {
+      "timestamp_utc": "2026-12-22T16:44:38.043960+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 684,
+      "output_tokens": 183,
+      "total_tokens": 867
+    },
+    {
+      "timestamp_utc": "2026-12-22T16:47:42.018595+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 1458,
+      "output_tokens": 1588,
+      "total_tokens": 7315
+    },
+    {
+      "timestamp_utc": "2026-12-22T16:48:12.995520+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 869,
+      "output_tokens": 138,
+      "total_tokens": 1007
+    },
+    {
+      "timestamp_utc": "2026-12-22T16:50:54.997165+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-22T16:50:57.193870+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded how-heart-trouble-cuts-your-brain-s-sleep-wire -> Y4XKbAzsOPI"
+    },
+    {
+      "timestamp_utc": "2026-12-22T16:51:00.287968+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }
