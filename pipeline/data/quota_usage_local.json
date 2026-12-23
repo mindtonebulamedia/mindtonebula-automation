@@ -1029,6 +1029,56 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-23T16:45:38.494716+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 665,
+      "output_tokens": 235,
+      "total_tokens": 1717
+    },
+    {
+      "timestamp_utc": "2026-12-23T16:45:56.261314+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1548,
+      "output_tokens": 1752,
+      "total_tokens": 6011
+    },
+    {
+      "timestamp_utc": "2026-12-23T16:47:00.662895+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 925,
+      "output_tokens": 138,
+      "total_tokens": 1849
+    },
+    {
+      "timestamp_utc": "2026-12-23T16:49:08.824412+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-23T16:49:11.808048+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded can-a-scent-during-deep-sleep-lock-in-memories -> D44pw9PP4mE"
+    },
+    {
+      "timestamp_utc": "2026-12-23T16:49:15.164386+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

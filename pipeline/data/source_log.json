@@ -201,6 +201,16 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/17347444/",
       "publication_date": "2007",
       "verified_at": "2026-12-22T22:36:29.428635+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-uses-sound-to-fake-what-you-see",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:16556505",
+      "source_type": "NIH PubMed",
+      "source_institution": "NeuroImage",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16556505/",
+      "publication_date": "2006",
+      "verified_at": "2026-12-23T16:44:22.879604+00:00"
     }
   ]
 }

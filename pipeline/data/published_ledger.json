@@ -66,6 +66,19 @@
       "scheduled_publish_at_utc": "2026-12-23T17:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-22T22:52:25.146823+00:00"
+    },
+    {
+      "topic_slug": "can-a-scent-during-deep-sleep-lock-in-memories",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:17347444",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17347444/",
+      "youtube_video_id": "D44pw9PP4mE",
+      "youtube_url": "https://www.youtube.com/shorts/D44pw9PP4mE",
+      "youtube_title": "Can a Scent During Sleep Lock In Memories?",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-23T23:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-23T16:49:11.808955+00:00"
     }
   ]
 }

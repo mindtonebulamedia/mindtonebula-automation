@@ -1212,6 +1212,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-22T22:50:20.443481+00:00"
+    },
+    {
+      "topic_slug": "can-a-scent-during-deep-sleep-lock-in-memories",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:17347444",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17347444/",
+      "source_institution": "Science (New York, N.Y.)",
+      "youtube_title": "Can a Scent During Sleep Lock In Memories?",
+      "hook_1_to_3_sec": "A familiar scent during deep sleep can physically reactivate your memories.",
+      "setup_paradox": "You might think your brain simply powers down at night. Instead, it actively replays what you learned during the day, and a subtle smell can steer that replay.",
+      "mechanism_core": "Researchers writing in the journal Science discovered this by pairing a distinct odor with a learning task. Later, during slow-wave sleep, they released that exact scent again. Brain scans revealed it activated the hippocampus, boosting retention for fact-based declarative memories. Remarkably, it did not improve procedural memories, and the cue failed during REM sleep, while awake, or when no odor was present during learning.",
+      "payoff": "Your brain binds sensory context to new facts, using quiet nighttime cues to lock those memories in place.",
+      "cta_narration": "What scent would you pair with tonight's study session? Share below, and follow MindToNebula for more real mind science.",
+      "cta_visual_cue": "Animated MindToNebula #0A0F1E end-badge with glowing #38BDF8 neural ring and #F59E0B text overlay: 'Which scent would you use tonight?'",
+      "full_narration": "A familiar scent during deep sleep can physically reactivate your memories. You might think your brain simply powers down at night. Instead, it actively replays what you learned during the day, and a subtle smell can steer that replay. Researchers writing in the journal Science discovered this by pairing a distinct odor with a learning task. Later, during slow-wave sleep, they released that exact scent again. Brain scans revealed it activated the hippocampus, boosting retention for fact-based declarative memories. Remarkably, it did not improve procedural memories, and the cue failed during REM sleep, while awake, or when no odor was present during learning. Your brain binds sensory context to new facts, using quiet nighttime cues to lock those memories in place. What scent would you pair with tonight's study session? Share below, and follow MindToNebula for more real mind science.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 3,
+          "narration_segment": "A familiar scent during deep sleep can physically reactivate your memories.",
+          "caption_text": "Scent reactivates sleeping memories",
+          "visual_prompt": "9:16 vertical motion graphic on deep navy #0A0F1E background showing glowing #F59E0B amber scent particles drifting upward into a stylized translucent 3D brain silhouette, sparking #38BDF8 cyan neural nodes.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3,
+          "end_sec": 12,
+          "narration_segment": "You might think your brain simply powers down at night. Instead, it actively replays what you learned during the day, and a subtle smell can steer that replay.",
+          "caption_text": "Nighttime brains actively replay",
+          "visual_prompt": "9:16 vertical editorial animation on #0A0F1E background; a stylized brain transitions from dim stillness to rhythmic #38BDF8 cyan waves pulsing along pathways tagged with #F59E0B amber scent markers.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12,
+          "end_sec": 24,
+          "narration_segment": "Researchers writing in the journal Science discovered this by pairing a distinct odor with a learning task. Later, during slow-wave sleep, they released that exact scent again.",
+          "caption_text": "Odor cued slow-wave sleep",
+          "visual_prompt": "9:16 vertical split-timeline diagram in #0A0F1E; top panel shows #F59E0B scent particles tagging study icons in #38BDF8, smoothly morphing into rolling slow-wave sleep oscillations below as the same amber particles re-enter.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 24,
+          "end_sec": 42,
+          "narration_segment": "Brain scans revealed it activated the hippocampus, boosting retention for fact-based declarative memories. Remarkably, it did not improve procedural memories, and the cue failed during REM sleep, while awake, or when no odor was present during learning.",
+          "caption_text": "Hippocampus locks declarative facts",
+          "visual_prompt": "9:16 vertical stylized fMRI-inspired 3D brain cross-section on #0A0F1E; the hippocampus illuminates brightly like a #F59E0B and #38BDF8 glowing switchboard locking declarative fact nodes together, while separate procedural skill, REM, and awake icons stay dimmed.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 42,
+          "end_sec": 50,
+          "narration_segment": "Your brain binds sensory context to new facts, using quiet nighttime cues to lock those memories in place.",
+          "caption_text": "Sensory cues cement memories",
+          "visual_prompt": "9:16 vertical animation on #0A0F1E showing #F59E0B scent particles snapping into place along glowing #38BDF8 hippocampal synapses, forming a stable, illuminated memory network.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 50,
+          "end_sec": 56,
+          "narration_segment": "What scent would you pair with tonight's study session? Share below, and follow MindToNebula for more real mind science.",
+          "caption_text": "Follow MindToNebula for more",
+          "visual_prompt": "9:16 vertical MindToNebula end card on #0A0F1E background featuring a minimalist #38BDF8 nebula-to-neuron emblem, #F59E0B accent ring, and clean prompt text asking viewers which scent they would choose.",
+          "citation_badge": "Source: Science (New York, N.Y.)"
+        }
+      ],
+      "youtube_description": "When an odor is present while you learn new facts, re-exposing you to that same scent during slow-wave sleep activates your hippocampus and strengthens declarative memory consolidation. Remarkably, this sensory cue does not boost procedural skills or work during REM sleep or wakefulness.\n\nSource: Science (New York, N.Y.) — https://pubmed.ncbi.nlm.nih.gov/17347444/\n\nSubscribe to MindToNebula for more real science about your mind, body, and universe.\n\n#Neuroscience #SleepScience #Memory #BrainFacts #MindToNebula",
+      "youtube_tags": [
+        "sleep memory",
+        "slow wave sleep",
+        "hippocampus",
+        "scent and memory",
+        "memory consolidation",
+        "brain science",
+        "neuroscience",
+        "declarative memory",
+        "study science",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 140,
+        "estimated_duration_sec": 54.2,
+        "qa_score": 94,
+        "scores_breakdown": {
+          "hook_strength": 18,
+          "scientific_accuracy": 20,
+          "storytelling_clarity": 19,
+          "pacing_and_visual_fit": 18,
+          "cta_quality": 19
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-23T16:47:00.662968+00:00"
     }
   ]
 }

@@ -731,6 +731,69 @@
       "youtube_url": "https://www.youtube.com/shorts/SPD_yJ0AyQQ",
       "scheduled_publish_at_utc": "2026-12-23T17:30:00Z",
       "uploaded_at_utc": "2026-12-22T22:52:25.146823+00:00"
+    },
+    {
+      "topic_slug": "can-a-scent-during-deep-sleep-lock-in-memories",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:17347444",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17347444/",
+      "video_path": "output/videos/can-a-scent-during-deep-sleep-lock-in-memories.mp4",
+      "youtube_title": "Can a Scent During Sleep Lock In Memories?",
+      "youtube_description": "When an odor is present while you learn new facts, re-exposing you to that same scent during slow-wave sleep activates your hippocampus and strengthens declarative memory consolidation. Remarkably, this sensory cue does not boost procedural skills or work during REM sleep or wakefulness.\n\nSource: Science (New York, N.Y.) — https://pubmed.ncbi.nlm.nih.gov/17347444/\n\nSubscribe to MindToNebula for more real science about your mind, body, and universe.\n\n#Neuroscience #SleepScience #Memory #BrainFacts #MindToNebula",
+      "youtube_tags": [
+        "sleep memory",
+        "slow wave sleep",
+        "hippocampus",
+        "scent and memory",
+        "memory consolidation",
+        "brain science",
+        "neuroscience",
+        "declarative memory",
+        "study science",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Pixabay Video (#120483)",
+        "Pixabay Video (#12866)",
+        "Pixabay Video (#129921)",
+        "Pixabay Video (#192292)",
+        "Pixabay Video (#199582)",
+        "Pixabay Video (#257748)",
+        "Pixabay Video (#30222)",
+        "Pixabay Video (#346444)",
+        "Pixabay Video (#39350)",
+        "Pixabay Video (#6851)"
+      ],
+      "used_media_uids": [
+        "pixabay:192292",
+        "pixabay:257748",
+        "pixabay:346444",
+        "pixabay:6851",
+        "pixabay:30222",
+        "pixabay:39350",
+        "pixabay:120483",
+        "pixabay:12866",
+        "pixabay:199582",
+        "pixabay:129921"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 29593005,
+        "duration_sec": 50.63,
+        "resolution": "1080x1920",
+        "scene_count": 10,
+        "unique_stock_clips": 10,
+        "mean_volume_db": -14.8,
+        "cta_start_sec": 43.48,
+        "cta_duration_sec": 7.15,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-23T16:49:05.518125+00:00",
+      "youtube_video_id": "D44pw9PP4mE",
+      "youtube_url": "https://www.youtube.com/shorts/D44pw9PP4mE",
+      "scheduled_publish_at_utc": "2026-12-23T23:30:00Z",
+      "uploaded_at_utc": "2026-12-23T16:49:11.808955+00:00"
     }
   ]
 }
