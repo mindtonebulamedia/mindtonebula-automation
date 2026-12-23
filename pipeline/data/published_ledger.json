@@ -79,6 +79,19 @@
       "scheduled_publish_at_utc": "2026-12-23T23:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-23T16:49:11.808955+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-uses-sound-to-fake-what-you-see",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:16556505",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16556505/",
+      "youtube_video_id": "fy-8OuQWMnA",
+      "youtube_url": "https://www.youtube.com/shorts/fy-8OuQWMnA",
+      "youtube_title": "How Sound Can Trick Your Brain to See Flashes",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-24T17:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-23T22:42:47.521913+00:00"
     }
   ]
 }

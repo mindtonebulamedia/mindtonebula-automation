@@ -794,6 +794,60 @@
       "youtube_url": "https://www.youtube.com/shorts/D44pw9PP4mE",
       "scheduled_publish_at_utc": "2026-12-23T23:30:00Z",
       "uploaded_at_utc": "2026-12-23T16:49:11.808955+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-uses-sound-to-fake-what-you-see",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:16556505",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16556505/",
+      "video_path": "output/videos/how-your-brain-uses-sound-to-fake-what-you-see.mp4",
+      "youtube_title": "How Sound Can Trick Your Brain to See Flashes",
+      "youtube_description": "When two quick beeps accompany a single visual flash, people frequently perceive a phantom second flash. High-field fMRI research in NeuroImage reveals this multisensory illusion enhances activity in visual area V1 alongside the superior temporal sulcus and superior colliculus, proving your brain's visual center reflects subjective perception over physical reality.\n\nSource: NeuroImage (PMID: 16556505) - https://pubmed.ncbi.nlm.nih.gov/16556505/\n\nFollow MindToNebula for daily science uncovering the hidden mechanics of your mind and universe.\n\n#BrainScience #Neuroscience #MindToNebula #Perception #Psychology",
+      "youtube_tags": [
+        "brain illusion",
+        "neuroscience",
+        "visual cortex",
+        "fMRI",
+        "sensory perception",
+        "mindtonebula",
+        "science shorts",
+        "psychology",
+        "sound illusion",
+        "V1 cortex"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Original Procedural Motion",
+        "Pixabay Video (#119850)",
+        "Pixabay Video (#201906)",
+        "Pixabay Video (#208501)",
+        "Pixabay Video (#318329)",
+        "Pixabay Video (#98923)"
+      ],
+      "used_media_uids": [
+        "pixabay:119850",
+        "pixabay:318329",
+        "pixabay:201906",
+        "pixabay:98923",
+        "pixabay:208501"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 10987271,
+        "duration_sec": 50.33,
+        "resolution": "1080x1920",
+        "scene_count": 10,
+        "unique_stock_clips": 5,
+        "mean_volume_db": -14.8,
+        "cta_start_sec": 43.3,
+        "cta_duration_sec": 7.03,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-23T22:42:42.107848+00:00",
+      "youtube_video_id": "fy-8OuQWMnA",
+      "youtube_url": "https://www.youtube.com/shorts/fy-8OuQWMnA",
+      "scheduled_publish_at_utc": "2026-12-24T17:30:00Z",
+      "uploaded_at_utc": "2026-12-23T22:42:47.521913+00:00"
     }
   ]
 }

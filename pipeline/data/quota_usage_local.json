@@ -1079,6 +1079,83 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-23T22:36:22.141438+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 836,
+      "output_tokens": 277,
+      "total_tokens": 1843
+    },
+    {
+      "timestamp_utc": "2026-12-23T22:37:33.439818+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-3.8-flash",
+      "prompt_tokens": 1431,
+      "output_tokens": 1655,
+      "total_tokens": 6213
+    },
+    {
+      "timestamp_utc": "2026-12-23T22:37:43.842132+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1009,
+      "output_tokens": 439,
+      "total_tokens": 3277
+    },
+    {
+      "timestamp_utc": "2026-12-23T22:39:42.997105+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_revision",
+      "model": "gemini-3.8-flash",
+      "prompt_tokens": 1738,
+      "output_tokens": 1713,
+      "total_tokens": 7489
+    },
+    {
+      "timestamp_utc": "2026-12-23T22:39:52.529634+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1026,
+      "output_tokens": 136,
+      "total_tokens": 3166
+    },
+    {
+      "timestamp_utc": "2026-12-23T22:41:43.520076+00:00",
+      "phase": "phase5_video_producer",
+      "step": "rerank_scene_clips",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 4294,
+      "output_tokens": 61,
+      "total_tokens": 5893
+    },
+    {
+      "timestamp_utc": "2026-12-23T22:42:45.017608+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-23T22:42:47.518512+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded how-your-brain-uses-sound-to-fake-what-you-see -> fy-8OuQWMnA"
+    },
+    {
+      "timestamp_utc": "2026-12-23T22:42:51.017733+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

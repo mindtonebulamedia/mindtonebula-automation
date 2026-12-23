@@ -1313,6 +1313,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-23T16:47:00.662968+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-uses-sound-to-fake-what-you-see",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:16556505",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16556505/",
+      "source_institution": "NeuroImage",
+      "youtube_title": "How Sound Can Trick Your Brain to See Flashes",
+      "hook_1_to_3_sec": "Two quick beeps can trick your eyes into seeing double.",
+      "setup_paradox": "Even when only one burst of light actually occurs, people frequently perceive a second phantom flash. Your ears seem to dictate what your vision experiences.",
+      "mechanism_core": "To uncover why, a study in the journal NeuroImage monitored human brains using high field fMRI. When this multisensory illusion took place, researchers recorded enhanced activity in primary visual cortex, area V1. This surge occurred alongside activation in the right superior temporal sulcus and superior colliculus, showing that visual cortex activity reflects your subjective perception rather than the physical light.",
+      "payoff": "Your reality is not a passive camera feed. It is a multisensory construction shaped by interconnected brain regions.",
+      "cta_narration": "Have you ever experienced this sensory illusion? Tell us below, and follow MindToNebula for more real brain science.",
+      "cta_visual_cue": "Animated MindToNebula cyan glowing logo resolves over a minimalist brain graphic with interactive viewer prompt overlay: 'Ever heard a sound and sworn you saw something?'",
+      "full_narration": "Two quick beeps can trick your eyes into seeing double. Even when only one burst of light actually occurs, people frequently perceive a second phantom flash. Your ears seem to dictate what your vision experiences. To uncover why, a study in the journal NeuroImage monitored human brains using high field fMRI. When this multisensory illusion took place, researchers recorded enhanced activity in primary visual cortex, area V1. This surge occurred alongside activation in the right superior temporal sulcus and superior colliculus, showing that visual cortex activity reflects your subjective perception rather than the physical light. Your reality is not a passive camera feed. It is a multisensory construction shaped by interconnected brain regions. Have you ever experienced this sensory illusion? Tell us below, and follow MindToNebula for more real brain science.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "narration_segment": "Two quick beeps can trick your eyes into seeing double.",
+          "caption_text": "Tricking your eyes into seeing double",
+          "visual_prompt": "Vertical 9:16 macro minimalist studio shot on deep navy #0A0F1E background. A single brilliant cyan light dot pulses once, accompanied by two expanding amber audio rings. Kinetic typographic motion graphics emphasize the sensory clash.",
+          "citation_badge": "NeuroImage (PMID: 16556505)"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3.5,
+          "end_sec": 12.0,
+          "narration_segment": "Even when only one burst of light actually occurs, people frequently perceive a second phantom flash. Your ears seem to dictate what your vision experiences.",
+          "caption_text": "A second phantom flash appears",
+          "visual_prompt": "Stylized split-screen motion graphic: Left side shows objective reality with a single physical strobe flash. Right side shows subjective perception spawning a ghostly cyan duplicate flash as two amber acoustic waves ripple past an abstract eye icon.",
+          "citation_badge": "NeuroImage (PMID: 16556505)"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12.0,
+          "end_sec": 28.0,
+          "narration_segment": "To uncover why, a study in the journal NeuroImage monitored human brains using high field fMRI. When this multisensory illusion took place, researchers recorded enhanced activity in primary visual cortex, area V1.",
+          "caption_text": "Enhanced activity in primary visual cortex",
+          "visual_prompt": "Semisheer 3D holographic human brain floating in 9:16 frame. High-field fMRI cross-section glows cyan at the posterior pole, highlighting the primary visual cortex (labeled 'Area V1') pulsing with heightened hemodynamic activity.",
+          "citation_badge": "NeuroImage (PMID: 16556505)"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 28.0,
+          "end_sec": 42.0,
+          "narration_segment": "This surge occurred alongside activation in the right superior temporal sulcus and superior colliculus, showing that visual cortex activity reflects your subjective perception rather than the physical light.",
+          "caption_text": "Multisensory networks shape subjective perception",
+          "visual_prompt": "Detailed 3D neural connectivity pathways lighting up in synchronized amber and cyan, connecting the right superior temporal sulcus, superior colliculus, and area V1. Glowing neural track overlays show multisensory integration hubs.",
+          "citation_badge": "NeuroImage (PMID: 16556505)"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 42.0,
+          "end_sec": 51.0,
+          "narration_segment": "Your reality is not a passive camera feed. It is a multisensory construction shaped by interconnected brain regions.",
+          "caption_text": "Reality is an active multisensory construction",
+          "visual_prompt": "Conceptual cinematic visual: an abstract human silhouette looking forward as fragmented light rays and acoustic sound waves weave together into a unified, glowing perceptual sphere against a deep space dark background.",
+          "citation_badge": "NeuroImage (PMID: 16556505)"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 51.0,
+          "end_sec": 56.0,
+          "narration_segment": "Have you ever experienced this sensory illusion? Tell us below, and follow MindToNebula for more real brain science.",
+          "caption_text": "Follow MindToNebula for real brain science",
+          "visual_prompt": "Clean, modern MindToNebula branding lockup with cyan (#38BDF8) and amber (#F59E0B) neon accents on deep space navy. An interactive text box poses the closing question above a sleek subscription callout.",
+          "citation_badge": "NeuroImage (PMID: 16556505)"
+        }
+      ],
+      "youtube_description": "When two quick beeps accompany a single visual flash, people frequently perceive a phantom second flash. High-field fMRI research in NeuroImage reveals this multisensory illusion enhances activity in visual area V1 alongside the superior temporal sulcus and superior colliculus, proving your brain's visual center reflects subjective perception over physical reality.\n\nSource: NeuroImage (PMID: 16556505) - https://pubmed.ncbi.nlm.nih.gov/16556505/\n\nFollow MindToNebula for daily science uncovering the hidden mechanics of your mind and universe.\n\n#BrainScience #Neuroscience #MindToNebula #Perception #Psychology",
+      "youtube_tags": [
+        "brain illusion",
+        "neuroscience",
+        "visual cortex",
+        "fMRI",
+        "sensory perception",
+        "mindtonebula",
+        "science shorts",
+        "psychology",
+        "sound illusion",
+        "V1 cortex"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 131,
+        "estimated_duration_sec": 50.7,
+        "qa_score": 89,
+        "scores_breakdown": {
+          "hook_strength": 18,
+          "scientific_accuracy": 19,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 17,
+          "cta_quality": 17
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-23T22:39:52.531449+00:00"
     }
   ]
 }

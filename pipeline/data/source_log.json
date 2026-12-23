@@ -211,6 +211,16 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/16556505/",
       "publication_date": "2006",
       "verified_at": "2026-12-23T16:44:22.879604+00:00"
+    },
+    {
+      "topic_slug": "how-peaceful-gut-cells-turn-against-the-brain",
+      "pillar_id": "human_body",
+      "source_id": "PMID:34875227",
+      "source_type": "NIH PubMed",
+      "source_institution": "Cell",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34875227/",
+      "publication_date": "2021",
+      "verified_at": "2026-12-23T22:36:10.931718+00:00"
     }
   ]
 }
