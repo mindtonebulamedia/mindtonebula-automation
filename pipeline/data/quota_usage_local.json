@@ -1156,6 +1156,56 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:42:42.445835+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 911,
+      "output_tokens": 283,
+      "total_tokens": 2363
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:43:19.428493+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1641,
+      "output_tokens": 1795,
+      "total_tokens": 7101
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:43:28.851034+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1110,
+      "output_tokens": 136,
+      "total_tokens": 3385
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:45:50.731861+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:45:53.849072+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded how-peaceful-gut-cells-turn-against-the-brain -> 5B3v1zb_H88"
+    },
+    {
+      "timestamp_utc": "2026-12-24T16:45:58.640880+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

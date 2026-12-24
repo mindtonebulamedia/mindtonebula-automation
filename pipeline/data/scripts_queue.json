@@ -1414,6 +1414,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-23T22:39:52.531449+00:00"
+    },
+    {
+      "topic_slug": "how-peaceful-gut-cells-turn-against-the-brain",
+      "pillar_id": "human_body",
+      "source_id": "PMID:34875227",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34875227/",
+      "source_institution": "Cell",
+      "youtube_title": "How Peaceful Gut Cells Turn Against the Brain",
+      "hook_1_to_3_sec": "Peacekeeper cells inside your gut can suddenly target your brain.",
+      "setup_paradox": "Normally, immune players called Th17 cells keep your intestinal lining balanced and healthy. So how could gut guardians end up tied to autoimmune inflammation in your central nervous system?",
+      "mechanism_core": "To find out, scientists publishing in the journal Cell profiled over 84,000 Th17 cells. They uncovered a stem-like population that travels to the intestine, where your gut microbes help maintain it as a calm, steady reservoir. Normally, it stays peaceful. But when an inflammatory signal called IL-23 arrives, it drives that stem-like reservoir to generate aggressive effector T cells that can migrate toward the brain and spinal cord.",
+      "payoff": "It means what happens inside your gut rarely stays there. Quiet tissue peacekeepers can rapidly shift into nervous system attackers.",
+      "cta_narration": "Follow MindToNebula to explore more hidden biological systems shaping your body.",
+      "cta_visual_cue": "Animated MindToNebula circular end-badge in #38BDF8 and #F59E0B over a #0A0F1E backdrop, paired with an overlay prompt: 'What hidden body system should we decode next?'",
+      "full_narration": "Peacekeeper cells inside your gut can suddenly target your brain. Normally, immune players called Th17 cells keep your intestinal lining balanced and healthy. So how could gut guardians end up tied to autoimmune inflammation in your central nervous system? To find out, scientists publishing in the journal Cell profiled over 84,000 Th17 cells. They uncovered a stem-like population that travels to the intestine, where your gut microbes help maintain it as a calm, steady reservoir. Normally, it stays peaceful. But when an inflammatory signal called IL-23 arrives, it drives that stem-like reservoir to generate aggressive effector T cells that can migrate toward the brain and spinal cord. It means what happens inside your gut rarely stays there. Quiet tissue peacekeepers can rapidly shift into nervous system attackers. Follow MindToNebula to explore more hidden biological systems shaping your body.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 3,
+          "narration_segment": "Peacekeeper cells inside your gut can suddenly target your brain.",
+          "caption_text": "Gut cells targeting your brain?",
+          "visual_prompt": "Vertical 9:16 editorial motion graphic on a deep navy #0A0F1E background showing glowing cyan #38BDF8 immune cells in a stylized intestinal fold pulsing briefly with an amber #F59E0B flash as a subtle upward pathway illuminates toward a translucent silhouette of a human brain.",
+          "citation_badge": "Source: Cell"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3,
+          "end_sec": 12,
+          "narration_segment": "Normally, immune players called Th17 cells keep your intestinal lining balanced and healthy. So how could gut guardians end up tied to autoimmune inflammation in your central nervous system?",
+          "caption_text": "From gut balance to inflammation",
+          "visual_prompt": "Vertical 9:16 stylized anatomical diagram on #0A0F1E showing calm, rounded #38BDF8 Th17 cells stabilizing a glowing intestinal barrier, then panning smoothly upward along a luminous vessel highway toward a wireframe central nervous system highlighted with #F59E0B warning ripples.",
+          "citation_badge": "Source: Cell"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12,
+          "end_sec": 26,
+          "narration_segment": "To find out, scientists publishing in the journal Cell profiled over 84,000 Th17 cells. They uncovered a stem-like population that travels to the intestine, where your gut microbes help maintain it as a calm, steady reservoir.",
+          "caption_text": "84,000 Th17 cells profiled",
+          "visual_prompt": "Vertical 9:16 data-driven editorial animation on #0A0F1E displaying an abstract single-cell cluster map labeled '84,000+ Th17 Cells', zooming into calm glowing #38BDF8 stem-like cells nestled along the intestinal wall surrounded by gentle, floating microbial shapes.",
+          "citation_badge": "Source: Cell"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 26,
+          "end_sec": 42,
+          "narration_segment": "Normally, it stays peaceful. But when an inflammatory signal called IL-23 arrives, it drives that stem-like reservoir to generate aggressive effector T cells that can migrate toward the brain and spinal cord.",
+          "caption_text": "IL-23 flips the switch",
+          "visual_prompt": "Vertical 9:16 motion graphic on #0A0F1E as an amber-red #F59E0B wave labeled 'IL-23' sweeps across the #38BDF8 stem-like reservoir, causing cells to divide and morph into sharp-edged #F59E0B effector T cells shooting upward through glowing vessels toward a brain and spinal cord silhouette.",
+          "citation_badge": "Source: Cell"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 42,
+          "end_sec": 52,
+          "narration_segment": "It means what happens inside your gut rarely stays there. Quiet tissue peacekeepers can rapidly shift into nervous system attackers.",
+          "caption_text": "Peacekeepers turn into attackers",
+          "visual_prompt": "Vertical 9:16 split-scale editorial visual on #0A0F1E linking the illuminated gut reservoir at the bottom to the brain and spinal cord at the top with a crisp #38BDF8-to-#F59E0B gradient stream showing the cellular transformation.",
+          "citation_badge": "Source: Cell"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 52,
+          "end_sec": 57,
+          "narration_segment": "Follow MindToNebula to explore more hidden biological systems shaping your body.",
+          "caption_text": "Follow MindToNebula for more",
+          "visual_prompt": "Vertical 9:16 sleek end-card on #0A0F1E featuring the glowing #38BDF8 and #F59E0B MindToNebula emblem above a clean human silhouette network, with minimalist subscribe prompt typography.",
+          "citation_badge": "Source: Cell"
+        }
+      ],
+      "youtube_description": "Scientists discovered that calm, stem-like immune cells maintained by gut microbes can act as a hidden reservoir for autoimmune inflammation. When triggered by an IL-23 signal, these intestinal cells can generate aggressive effector T cells capable of migrating toward the central nervous system.\n\nSource: Cell (PMID: 34875227) — https://pubmed.ncbi.nlm.nih.gov/34875227/\n\nSubscribe to MindToNebula for real science about your body, mind, and universe.\n\n#MindToNebula #GutBrainAxis #Immunology #HumanBody #ScienceShorts",
+      "youtube_tags": [
+        "MindToNebula",
+        "gut brain connection",
+        "Th17 cells",
+        "immune system",
+        "microbiome science",
+        "IL-23",
+        "autoimmune science",
+        "human body facts",
+        "cell biology",
+        "science shorts"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 139,
+        "estimated_duration_sec": 53.8,
+        "qa_score": 87,
+        "scores_breakdown": {
+          "hook_strength": 18,
+          "scientific_accuracy": 18,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 17,
+          "cta_quality": 16
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-24T16:43:28.852898+00:00"
     }
   ]
 }

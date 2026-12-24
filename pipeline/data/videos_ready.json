@@ -848,6 +848,71 @@
       "youtube_url": "https://www.youtube.com/shorts/fy-8OuQWMnA",
       "scheduled_publish_at_utc": "2026-12-24T17:30:00Z",
       "uploaded_at_utc": "2026-12-23T22:42:47.521913+00:00"
+    },
+    {
+      "topic_slug": "how-peaceful-gut-cells-turn-against-the-brain",
+      "pillar_id": "human_body",
+      "source_id": "PMID:34875227",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34875227/",
+      "video_path": "output/videos/how-peaceful-gut-cells-turn-against-the-brain.mp4",
+      "youtube_title": "How Peaceful Gut Cells Turn Against the Brain",
+      "youtube_description": "Scientists discovered that calm, stem-like immune cells maintained by gut microbes can act as a hidden reservoir for autoimmune inflammation. When triggered by an IL-23 signal, these intestinal cells can generate aggressive effector T cells capable of migrating toward the central nervous system.\n\nSource: Cell (PMID: 34875227) — https://pubmed.ncbi.nlm.nih.gov/34875227/\n\nSubscribe to MindToNebula for real science about your body, mind, and universe.\n\n#MindToNebula #GutBrainAxis #Immunology #HumanBody #ScienceShorts",
+      "youtube_tags": [
+        "MindToNebula",
+        "gut brain connection",
+        "Th17 cells",
+        "immune system",
+        "microbiome science",
+        "IL-23",
+        "autoimmune science",
+        "human body facts",
+        "cell biology",
+        "science shorts"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "Pixabay Video (#131701)",
+        "Pixabay Video (#174944)",
+        "Pixabay Video (#197931)",
+        "Pixabay Video (#22829)",
+        "Pixabay Video (#320732)",
+        "Pixabay Video (#33131)",
+        "Pixabay Video (#33578)",
+        "Pixabay Video (#35461)",
+        "Pixabay Video (#382554)",
+        "Pixabay Video (#4169)",
+        "Pixabay Video (#99392)"
+      ],
+      "used_media_uids": [
+        "pixabay:33578",
+        "pixabay:4169",
+        "pixabay:131701",
+        "pixabay:35461",
+        "pixabay:320732",
+        "pixabay:197931",
+        "pixabay:99392",
+        "pixabay:174944",
+        "pixabay:33131",
+        "pixabay:22829",
+        "pixabay:382554"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 27390140,
+        "duration_sec": 53.0,
+        "resolution": "1080x1920",
+        "scene_count": 11,
+        "unique_stock_clips": 11,
+        "mean_volume_db": -15.1,
+        "cta_start_sec": 47.61,
+        "cta_duration_sec": 5.39,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-24T16:45:47.658853+00:00",
+      "youtube_video_id": "5B3v1zb_H88",
+      "youtube_url": "https://www.youtube.com/shorts/5B3v1zb_H88",
+      "scheduled_publish_at_utc": "2026-12-24T23:30:00Z",
+      "uploaded_at_utc": "2026-12-24T16:45:53.850067+00:00"
     }
   ]
 }

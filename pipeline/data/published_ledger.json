@@ -92,6 +92,19 @@
       "scheduled_publish_at_utc": "2026-12-24T17:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-23T22:42:47.521913+00:00"
+    },
+    {
+      "topic_slug": "how-peaceful-gut-cells-turn-against-the-brain",
+      "pillar_id": "human_body",
+      "source_id": "PMID:34875227",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34875227/",
+      "youtube_video_id": "5B3v1zb_H88",
+      "youtube_url": "https://www.youtube.com/shorts/5B3v1zb_H88",
+      "youtube_title": "How Peaceful Gut Cells Turn Against the Brain",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-24T23:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-24T16:45:53.850067+00:00"
     }
   ]
 }
