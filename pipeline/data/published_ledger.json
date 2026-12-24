@@ -105,6 +105,19 @@
       "scheduled_publish_at_utc": "2026-12-24T23:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-24T16:45:53.850067+00:00"
+    },
+    {
+      "topic_slug": "stress-changes-brain-immune-cells-differently-by-sex",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:29194444",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/29194444/",
+      "youtube_video_id": "-zeXeWOXq5g",
+      "youtube_url": "https://www.youtube.com/shorts/-zeXeWOXq5g",
+      "youtube_title": "How Stress Hits Brain Immune Cells Differently by Sex",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-25T17:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-24T22:38:52.442447+00:00"
     }
   ]
 }

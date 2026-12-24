@@ -1515,6 +1515,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-24T16:43:28.852898+00:00"
+    },
+    {
+      "topic_slug": "stress-changes-brain-immune-cells-differently-by-sex",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:29194444",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/29194444/",
+      "source_institution": "PloS one",
+      "youtube_title": "How Stress Hits Brain Immune Cells Differently by Sex",
+      "hook_1_to_3_sec": "Stress activates your brain's immune cells differently depending on sex.",
+      "setup_paradox": "We usually picture stress as a simple hormone surge. Yet women are more susceptible to stress-linked disorders tied to emotion circuits, pushing scientists to look deeper.",
+      "mechanism_core": "Inside, resident immune cells called microglia help remodel synapses. In a PloS one study, researchers exposed male and female rats to acute or ten-day chronic stress. Even unstressed rats had baseline sex differences in neuroimmune genes. Under chronic stress, females upregulated a wider variety of immune factors in the orbitofrontal cortex and broader shifts in the basolateral amygdala. Meanwhile, males showed increased immune signals in the dorsal hippocampus and activation linked to remodeling neuron branches.",
+      "payoff": "Stress isn't one universal reaction. It shapes emotion and cognitive circuits through distinct immune pathways.",
+      "cta_narration": "Surprised your brain's immune cells respond differently? Subscribe to MindToNebula for science that makes you think.",
+      "cta_visual_cue": "Animated MindToNebula glowing orbital badge with topic question overlay: 'Surprised by brain immune sex differences?' and clean Subscribe prompt.",
+      "full_narration": "Stress activates your brain's immune cells differently depending on sex. We usually picture stress as a simple hormone surge. Yet women are more susceptible to stress-linked disorders tied to emotion circuits, pushing scientists to look deeper. Inside, resident immune cells called microglia help remodel synapses. In a PloS one study, researchers exposed male and female rats to acute or ten-day chronic stress. Even unstressed rats had baseline sex differences in neuroimmune genes. Under chronic stress, females upregulated a wider variety of immune factors in the orbitofrontal cortex and broader shifts in the basolateral amygdala. Meanwhile, males showed increased immune signals in the dorsal hippocampus and activation linked to remodeling neuron branches. Stress isn't one universal reaction. It shapes emotion and cognitive circuits through distinct immune pathways. Surprised your brain's immune cells respond differently? Subscribe to MindToNebula for science that makes you think.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 3.5,
+          "narration_segment": "Stress activates your brain's immune cells differently depending on sex.",
+          "caption_text": "BRAIN IMMUNE CELLS REACT DIFFERENTLY",
+          "visual_prompt": "9:16 vertical 3D medical motion graphic on deep midnight navy (#0A0F1E) background; glowing cyan (#38BDF8) translucent brain silhouette pulsing with amber (#F59E0B) stress waves splitting into two distinct pathways.",
+          "citation_badge": "Source: PloS one"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3.5,
+          "end_sec": 12.5,
+          "narration_segment": "We usually picture stress as a simple hormone surge. Yet women are more susceptible to stress-linked disorders tied to emotion circuits, pushing scientists to look deeper.",
+          "caption_text": "BEYOND HORMONES: EMOTION CIRCUITS",
+          "visual_prompt": "9:16 vertical editorial animation on #0A0F1E background; camera zooms into a glowing #38BDF8 3D corticolimbic brain network highlighting emotion-regulating regions with subtle #F59E0B neural tension pulses.",
+          "citation_badge": "Source: PloS one"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12.5,
+          "end_sec": 23.5,
+          "narration_segment": "Inside, resident immune cells called microglia help remodel synapses. In a PloS one study, researchers exposed male and female rats to acute or ten-day chronic stress.",
+          "caption_text": "MICROGLIA REMODEL SYNAPSES",
+          "visual_prompt": "9:16 vertical macro scientific animation on #0A0F1E canvas; glowing #38BDF8 branch-like microglia cells patrolling and touching pulsing neural synapses, transitioning to clean stylized 1-day vs 10-day timeline markers in #F59E0B.",
+          "citation_badge": "Source: PloS one"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 23.5,
+          "end_sec": 39.5,
+          "narration_segment": "Even unstressed rats had baseline sex differences in neuroimmune genes. Under chronic stress, females upregulated a wider variety of immune factors in the orbitofrontal cortex and broader shifts in the basolateral amygdala.",
+          "caption_text": "WIDER FEMALE IMMUNE SIGNALS",
+          "visual_prompt": "9:16 vertical split-screen biological diagram on #0A0F1E background; side-by-side stylized corticolimbic circuits showing baseline #38BDF8 gene nodes, then a #F59E0B chronic stress wave lighting up a broader cascade of immune signals in the female orbitofrontal cortex and amygdala.",
+          "citation_badge": "Source: PloS one"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 39.5,
+          "end_sec": 51,
+          "narration_segment": "Meanwhile, males showed increased immune signals in the dorsal hippocampus and activation linked to remodeling neuron branches. Stress isn't one universal reaction. It shapes emotion and cognitive circuits through distinct immune pathways.",
+          "caption_text": "DISTINCT PATHWAYS BY SEX",
+          "visual_prompt": "9:16 vertical motion graphic on #0A0F1E background; highlighting the #38BDF8 dorsal hippocampus with microglial branches actively reshaping #F59E0B dendritic spines, zooming out to show two parallel glowing circuit maps.",
+          "citation_badge": "Source: PloS one"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 51,
+          "end_sec": 56.5,
+          "narration_segment": "Surprised your brain's immune cells respond differently? Subscribe to MindToNebula for science that makes you think.",
+          "caption_text": "SUBSCRIBE TO MINDTONEBULA",
+          "visual_prompt": "9:16 vertical minimalist end card on #0A0F1E background; sleek #38BDF8 and #F59E0B MindToNebula orbital brain-nebula emblem with clean topic question overlay and subtle subscribe animation.",
+          "citation_badge": "Source: PloS one"
+        }
+      ],
+      "youtube_description": "Your brain relies on resident immune cells called microglia to help remodel synapses across emotion and cognitive circuits. A study in PloS one revealed that chronic stress activates these neuroimmune pathways differently in male and female rats, shedding light on how stress shapes neural circuits.\n\nSource: PloS one (PMID: 29194444) — https://pubmed.ncbi.nlm.nih.gov/29194444/\n\nSubscribe to MindToNebula for more real science behind how your mind and body work.\n\n#Neuroscience #BrainScience #Microglia #StressScience #MindToNebula",
+      "youtube_tags": [
+        "neuroscience",
+        "microglia",
+        "brain immune system",
+        "chronic stress",
+        "corticolimbic circuits",
+        "sex differences",
+        "brain psychology",
+        "science shorts",
+        "MindToNebula",
+        "neurobiology"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 142,
+        "estimated_duration_sec": 55.0,
+        "qa_score": 81,
+        "scores_breakdown": {
+          "hook_strength": 16,
+          "scientific_accuracy": 15,
+          "storytelling_clarity": 17,
+          "pacing_and_visual_fit": 17,
+          "cta_quality": 16
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-24T22:36:03.332134+00:00"
     }
   ]
 }

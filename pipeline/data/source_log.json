@@ -231,6 +231,16 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/29194444/",
       "publication_date": "2017",
       "verified_at": "2026-12-24T16:42:33.168243+00:00"
+    },
+    {
+      "topic_slug": "how-scientists-catch-black-holes-rippling-spacetime",
+      "pillar_id": "space_universe",
+      "source_id": "DOI:10.1103/physrevx.9.031040",
+      "source_type": "OpenAlex Peer-Reviewed",
+      "source_institution": "Physical Review X",
+      "source_url": "https://doi.org/10.1103/physrevx.9.031040",
+      "publication_date": "2019",
+      "verified_at": "2026-12-24T22:34:49.487069+00:00"
     }
   ]
 }

@@ -1206,6 +1206,83 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-24T22:34:55.732461+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 718,
+      "output_tokens": 126,
+      "total_tokens": 1411
+    },
+    {
+      "timestamp_utc": "2026-12-24T22:35:03.008444+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1033,
+      "output_tokens": 272,
+      "total_tokens": 2226
+    },
+    {
+      "timestamp_utc": "2026-12-24T22:35:45.395811+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1826,
+      "output_tokens": 1769,
+      "total_tokens": 12419
+    },
+    {
+      "timestamp_utc": "2026-12-24T22:36:03.330231+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1288,
+      "output_tokens": 304,
+      "total_tokens": 5051
+    },
+    {
+      "timestamp_utc": "2026-12-24T22:36:33.502179+00:00",
+      "phase": "phase5_video_producer",
+      "step": "plan_scene_queries",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 601,
+      "output_tokens": 307,
+      "total_tokens": 2097
+    },
+    {
+      "timestamp_utc": "2026-12-24T22:36:50.925215+00:00",
+      "phase": "phase5_video_producer",
+      "step": "rerank_scene_clips",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 5235,
+      "output_tokens": 75,
+      "total_tokens": 8609
+    },
+    {
+      "timestamp_utc": "2026-12-24T22:38:49.205314+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-24T22:38:52.441212+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded stress-changes-brain-immune-cells-differently-by-sex -> -zeXeWOXq5g"
+    },
+    {
+      "timestamp_utc": "2026-12-24T22:38:55.349188+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }
