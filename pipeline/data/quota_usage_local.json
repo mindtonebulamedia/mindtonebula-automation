@@ -1292,6 +1292,24 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-25T22:37:52.657618+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-4-hydrogen",
+      "prompt_tokens": 1075,
+      "output_tokens": 293,
+      "total_tokens": 3272
+    },
+    {
+      "timestamp_utc": "2026-12-25T23:01:34.747828+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }
