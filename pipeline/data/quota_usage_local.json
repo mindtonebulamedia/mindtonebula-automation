@@ -1319,6 +1319,33 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-26T17:55:06.309858+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.8-flash",
+      "prompt_tokens": 749,
+      "output_tokens": 214,
+      "total_tokens": 1977
+    },
+    {
+      "timestamp_utc": "2026-12-26T17:56:22.776841+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 735,
+      "output_tokens": 229,
+      "total_tokens": 1631
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:01:40.436985+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

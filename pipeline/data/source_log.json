@@ -251,6 +251,16 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/33185112/",
       "publication_date": "2021",
       "verified_at": "2026-12-25T22:36:44.464072+00:00"
+    },
+    {
+      "topic_slug": "how-cosmic-radiation-shreds-human-dna-in-deep-space",
+      "pillar_id": "strange_science",
+      "source_id": "DOI:10.1007/978-3-031-18810-7_10",
+      "source_type": "OpenAlex Peer-Reviewed",
+      "source_institution": "Springer eBooks",
+      "source_url": "https://doi.org/10.1007/978-3-031-18810-7_10",
+      "publication_date": "2023",
+      "verified_at": "2026-12-26T17:54:42.390226+00:00"
     }
   ]
 }
