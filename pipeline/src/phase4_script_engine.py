@@ -97,7 +97,10 @@ def call_gemini_json(
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY is not set in pipeline/.env")
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(timeout=45_000),
+    )
     env_fallbacks = [m.strip() for m in os.getenv("GEMINI_FALLBACK_MODELS", "").split(",") if m.strip()]
     defaults = env_fallbacks or ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
     models_to_try = list(dict.fromkeys([model_name, *defaults]))

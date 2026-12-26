@@ -22,6 +22,8 @@ jobs:
   produce_and_publish:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env:
+      PYTHONUNBUFFERED: "1"
     defaults:
       run:
         working-directory: pipeline
@@ -43,6 +45,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run Free-Tier Quota & 60-Day Guard Check
+        timeout-minutes: 2
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -52,18 +55,21 @@ jobs:
         run: python src/phase6_quota_monitor.py --send-alerts --enforce-guard
 
       - name: Phase 3 — Topic Discovery & Verification
+        timeout-minutes: 4
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
         run: python src/phase3_topic_researcher.py --limit ${{ github.event.inputs.limit || '1' }}
 
       - name: Phase 4 — Scriptwriting & Ground-Truth Audit
+        timeout-minutes: 5
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
         run: python src/phase4_script_engine.py --limit ${{ github.event.inputs.limit || '1' }}
 
       - name: Phase 5 — Full-Bleed 9:16 Video Production
+        timeout-minutes: 10
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
@@ -74,6 +80,7 @@ jobs:
         run: python src/phase5_video_producer.py --limit ${{ github.event.inputs.limit || '1' }}
 
       - name: Phase 6 — Schedule/Upload Short to @MindToNebula
+        timeout-minutes: 4
         if: ${{ github.event.inputs.skip_upload != 'true' }}
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}

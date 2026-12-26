@@ -343,7 +343,10 @@ def distill_with_gemini(
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY is not set. Add it to pipeline/.env or use --sources-only.")
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(timeout=45_000),
+    )
     prompt = f"""
 Evaluate this verified scientific source for a 45-60 second MindToNebula YouTube Short.
 
@@ -419,6 +422,10 @@ Return JSON with these exact keys:
                     print(f"  ~ Gemini busy ({active_model}, {status}); trying next free-tier model...")
                     continue
                 raise
+            except Exception as exc:
+                last_error = exc
+                print(f"  ~ Gemini timeout/network error ({active_model}): {exc}; trying next model...", flush=True)
+                continue
 
     raise RuntimeError(f"All free-tier Gemini models temporarily unavailable: {last_error}")
 
