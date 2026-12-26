@@ -1450,6 +1450,101 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:29:19.290547+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 720,
+      "output_tokens": 219,
+      "total_tokens": 1682
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:29:43.027155+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 1982,
+      "output_tokens": 1593,
+      "total_tokens": 6098
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:29:54.361232+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 1396,
+      "output_tokens": 138,
+      "total_tokens": 2285
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:31:49.918712+00:00",
+      "phase": "phase5_video_producer",
+      "step": "plan_scene_queries",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 543,
+      "output_tokens": 737,
+      "total_tokens": 1280
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:32:14.318780+00:00",
+      "phase": "phase5_video_producer",
+      "step": "rerank_scene_clips",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 3531,
+      "output_tokens": 48,
+      "total_tokens": 6266
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:32:21.069230+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:32:26.301707+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:32:28.261169+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:34:15.525090+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:34:17.381324+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded why-your-nervous-system-spikes-the-morning-after-drinking -> oOSmuiNOEqk"
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:34:21.270375+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

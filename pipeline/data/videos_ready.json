@@ -1037,6 +1037,64 @@
       "youtube_url": "https://www.youtube.com/shorts/iT0aeX75CfY",
       "scheduled_publish_at_utc": "2026-12-26T23:30:00Z",
       "uploaded_at_utc": "2026-12-26T18:17:00.338708+00:00"
+    },
+    {
+      "topic_slug": "why-your-nervous-system-spikes-the-morning-after-drinking",
+      "pillar_id": "human_body",
+      "source_id": "PMID:33185112",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33185112/",
+      "video_path": "output/videos/why-your-nervous-system-spikes-the-morning-after-drinking.mp4",
+      "youtube_title": "Why Your Heart Surges the Morning After Drinking",
+      "youtube_description": "Evening binge drinking raises morning resting heart rate and disrupts REM sleep while hiding acute autonomic dysfunction that spikes during physical strain. Researchers found that physical exertion post-drinking triggers massive spikes in sympathetic nerve activity and blood pressure.\n\nStudy Source: American journal of physiology. Heart and circulatory physiology (https://pubmed.ncbi.nlm.nih.gov/33185112/)\n\nSubscribe to MindToNebula for real, verified science happening inside your mind and body!\n\n#HumanBody #NervousSystem #CardiovascularHealth #MindToNebula #ScienceExplained",
+      "youtube_tags": [
+        "MindToNebula",
+        "nervous system",
+        "alcohol effects",
+        "heart rate",
+        "blood pressure strain",
+        "sympathetic nerve activity",
+        "REM sleep",
+        "cardiovascular science",
+        "human body biology",
+        "autonomic nervous system"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "AI Science Visual (FLUX.1)",
+        "Pixabay Video (#143431)",
+        "Pixabay Video (#178599)",
+        "Pixabay Video (#352974)",
+        "Pixabay Video (#45975)",
+        "Pixabay Video (#5506)"
+      ],
+      "used_media_uids": [
+        "pixabay:178599",
+        "ai_cf:8ceb25612837",
+        "pixabay:45975",
+        "pixabay:5506",
+        "pixabay:143431",
+        "ai_cf:38cb2e95dd86",
+        "ai_cf:cc96574dab5f",
+        "pixabay:352974"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 16602482,
+        "duration_sec": 46.1,
+        "resolution": "1080x1920",
+        "scene_count": 8,
+        "unique_stock_clips": 8,
+        "ai_generated_scenes": 3,
+        "mean_volume_db": -14.9,
+        "cta_start_sec": 38.97,
+        "cta_duration_sec": 7.13,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-26T22:34:12.962376+00:00",
+      "youtube_video_id": "oOSmuiNOEqk",
+      "youtube_url": "https://www.youtube.com/shorts/oOSmuiNOEqk",
+      "scheduled_publish_at_utc": "2026-12-27T17:30:00Z",
+      "uploaded_at_utc": "2026-12-26T22:34:17.382932+00:00"
     }
   ]
 }

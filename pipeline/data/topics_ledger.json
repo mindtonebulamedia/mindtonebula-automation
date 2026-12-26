@@ -1167,7 +1167,7 @@
         "valsalva",
         "while"
       ],
-      "status": "approved_for_scripting",
+      "status": "script_approved",
       "created_at": "2026-12-25T22:36:44.464072+00:00"
     },
     {
@@ -1264,6 +1264,50 @@
       ],
       "status": "approved_for_scripting",
       "created_at": "2026-12-26T18:07:55.490204+00:00"
+    },
+    {
+      "topic_slug": "what-night-shifts-do-to-your-heart-s-rhythm",
+      "pillar_id": "human_body",
+      "title_working": "What Night Shifts Do to Your Heart's Rhythm",
+      "hook_1_to_3_sec": "Staying awake all night changes the hidden signals controlling your heart.",
+      "central_concept": "Your heart rate and heart rate variability are regulated by an internal circadian clock interacting with your sleep schedule and physical activity. Flipping your schedule during night work disrupts cardiac autonomic control, altering how your nervous system dynamically balances your heartbeat.",
+      "visual_metaphor": "A 9:16 split animation showing an internal circadian clock pulsing gentle nervous system signals to a heart during normal sleep, contrasted with erratic, overlapping signal waves hitting the heart when sleep is shifted to daytime.",
+      "cta_angle": "Have you ever felt the physical toll of a night shift or all-nighter? Share your experience below and subscribe to MindToNebula.",
+      "source_id": "PMID:30089765",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30089765/",
+      "source_institution": "Industrial health",
+      "concept_tokens": [
+        "activity",
+        "altering",
+        "autonomic",
+        "balances",
+        "cardiac",
+        "circadian",
+        "clock",
+        "control",
+        "disrupts",
+        "during",
+        "dynamically",
+        "flipping",
+        "heart",
+        "heartbeat",
+        "interacting",
+        "internal",
+        "nervous",
+        "night",
+        "physical",
+        "rate",
+        "regulated",
+        "rhythm",
+        "schedule",
+        "shifts",
+        "sleep",
+        "system",
+        "variability",
+        "work"
+      ],
+      "status": "approved_for_scripting",
+      "created_at": "2026-12-26T22:28:46.961370+00:00"
     }
   ]
 }

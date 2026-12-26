@@ -131,6 +131,19 @@
       "scheduled_publish_at_utc": "2026-12-26T23:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-26T18:17:00.338708+00:00"
+    },
+    {
+      "topic_slug": "why-your-nervous-system-spikes-the-morning-after-drinking",
+      "pillar_id": "human_body",
+      "source_id": "PMID:33185112",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33185112/",
+      "youtube_video_id": "oOSmuiNOEqk",
+      "youtube_url": "https://www.youtube.com/shorts/oOSmuiNOEqk",
+      "youtube_title": "Why Your Heart Surges the Morning After Drinking",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-27T17:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-26T22:34:17.382932+00:00"
     }
   ]
 }
