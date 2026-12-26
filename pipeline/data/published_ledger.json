@@ -118,6 +118,19 @@
       "scheduled_publish_at_utc": "2026-12-25T17:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-24T22:38:52.442447+00:00"
+    },
+    {
+      "topic_slug": "how-scientists-catch-black-holes-rippling-spacetime",
+      "pillar_id": "space_universe",
+      "source_id": "DOI:10.1103/physrevx.9.031040",
+      "source_url": "https://doi.org/10.1103/physrevx.9.031040",
+      "youtube_video_id": "iT0aeX75CfY",
+      "youtube_url": "https://www.youtube.com/shorts/iT0aeX75CfY",
+      "youtube_title": "How Detectors Catch Black Holes Rippling Spacetime",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-26T23:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-26T18:17:00.338708+00:00"
     }
   ]
 }

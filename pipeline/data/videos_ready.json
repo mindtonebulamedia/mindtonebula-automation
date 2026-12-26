@@ -977,6 +977,66 @@
       "youtube_url": "https://www.youtube.com/shorts/-zeXeWOXq5g",
       "scheduled_publish_at_utc": "2026-12-25T17:30:00Z",
       "uploaded_at_utc": "2026-12-24T22:38:52.442447+00:00"
+    },
+    {
+      "topic_slug": "how-scientists-catch-black-holes-rippling-spacetime",
+      "pillar_id": "space_universe",
+      "source_id": "DOI:10.1103/physrevx.9.031040",
+      "source_url": "https://doi.org/10.1103/physrevx.9.031040",
+      "video_path": "output/videos/how-scientists-catch-black-holes-rippling-spacetime.mp4",
+      "youtube_title": "How Detectors Catch Black Holes Rippling Spacetime",
+      "youtube_description": "Discover how scientists use advanced detectors to record gravitational waves from merging black holes and neutron stars across the universe. Based on findings published in Physical Review X (https://doi.org/10.1103/physrevx.9.031040). Subscribe to MindToNebula for more real space science. #BlackHoles #GravitationalWaves #SpaceScience #Physics #MindToNebula",
+      "youtube_tags": [
+        "black holes",
+        "gravitational waves",
+        "LIGO",
+        "Virgo",
+        "spacetime",
+        "astronomy",
+        "neutron stars",
+        "physics",
+        "space science",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "AI Science Visual (FLUX.1)",
+        "Pixabay Video (#140733)",
+        "Pixabay Video (#208281)",
+        "Pixabay Video (#215762)",
+        "Pixabay Video (#264597)",
+        "Pixabay Video (#5)",
+        "Pixabay Video (#6797)",
+        "Pixabay Video (#96737)"
+      ],
+      "used_media_uids": [
+        "pixabay:264597",
+        "ai_cf:9d8c3454feea",
+        "pixabay:96737",
+        "pixabay:140733",
+        "pixabay:208281",
+        "pixabay:5",
+        "pixabay:6797",
+        "pixabay:215762"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 21781380,
+        "duration_sec": 47.2,
+        "resolution": "1080x1920",
+        "scene_count": 8,
+        "unique_stock_clips": 8,
+        "ai_generated_scenes": 1,
+        "mean_volume_db": -14.8,
+        "cta_start_sec": 41.19,
+        "cta_duration_sec": 6.01,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-26T18:16:55.562191+00:00",
+      "youtube_video_id": "iT0aeX75CfY",
+      "youtube_url": "https://www.youtube.com/shorts/iT0aeX75CfY",
+      "scheduled_publish_at_utc": "2026-12-26T23:30:00Z",
+      "uploaded_at_utc": "2026-12-26T18:17:00.338708+00:00"
     }
   ]
 }

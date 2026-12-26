@@ -1616,6 +1616,98 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-24T22:36:03.332134+00:00"
+    },
+    {
+      "topic_slug": "how-scientists-catch-black-holes-rippling-spacetime",
+      "pillar_id": "space_universe",
+      "source_id": "DOI:10.1103/physrevx.9.031040",
+      "source_url": "https://doi.org/10.1103/physrevx.9.031040",
+      "source_institution": "Physical Review X",
+      "youtube_title": "How Detectors Catch Black Holes Rippling Spacetime",
+      "hook_1_to_3_sec": "Earth's detectors recorded massive cosmic collisions shaking spacetime roughly every fifteen days.",
+      "setup_paradox": "Catching invisible ripples traveling from billions of light-years away sounds impossible. Yet, advanced detectors made it happen.",
+      "mechanism_core": "Published in Physical Review X, researchers analyzing data from the first two observing runs of LIGO and Virgo recorded gravitational waves from ten merging pairs of black holes and one colliding pair of neutron stars. By analyzing these signals, scientists calculated total masses and cosmic distances ranging from three hundred twenty to two thousand eight hundred forty megaparsecs away.",
+      "payoff": "These detections let us map unseen cosmic cataclysms across the universe using pure gravitational whispers.",
+      "cta_narration": "What cosmic collision should detectors catch next? Let us know below, and follow MindToNebula.",
+      "cta_visual_cue": "Animated MindToNebula end-badge with a subtle cosmic grid and the question overlay on screen",
+      "full_narration": "Earth's detectors recorded massive cosmic collisions shaking spacetime roughly every fifteen days. Catching invisible ripples traveling from billions of light-years away sounds impossible. Yet, advanced detectors made it happen. Published in Physical Review X, researchers analyzing data from the first two observing runs of LIGO and Virgo recorded gravitational waves from ten merging pairs of black holes and one colliding pair of neutron stars. By analyzing these signals, scientists calculated total masses and cosmic distances ranging from three hundred twenty to two thousand eight hundred forty megaparsecs away. These detections let us map unseen cosmic cataclysms across the universe using pure gravitational whispers. What cosmic collision should detectors catch next? Let us know below, and follow MindToNebula.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0.0,
+          "end_sec": 5.0,
+          "narration_segment": "Earth's detectors recorded massive cosmic collisions shaking spacetime roughly every fifteen days.",
+          "caption_text": "Spacetime shaken every 15 days",
+          "visual_prompt": "9:16 vertical frame. Two dense black holes spiraling tightly together at the top, warping a glowing grid beneath them in #0A0F1E and #38BDF8.",
+          "citation_badge": "Source: Physical Review X"
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 5.0,
+          "end_sec": 12.0,
+          "narration_segment": "Catching invisible ripples traveling from billions of light-years away sounds impossible. Yet, advanced detectors made it happen.",
+          "caption_text": "Catching invisible space ripples",
+          "visual_prompt": "Concentric expanding waves travel downward across deep space #0A0F1E to subtly shift a stylized L-shaped detector on Earth.",
+          "citation_badge": "Source: Physical Review X"
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12.0,
+          "end_sec": 35.0,
+          "narration_segment": "Published in Physical Review X, researchers analyzing data from the first two observing runs of LIGO and Virgo recorded gravitational waves from ten merging pairs of black holes and one colliding pair of neutron stars. By analyzing these signals, scientists calculated total masses and cosmic distances ranging from three hundred twenty to two thousand eight hundred forty megaparsecs away.",
+          "caption_text": "10 black holes, 1 neutron star",
+          "visual_prompt": "Data readouts and glowing waveforms illuminating an L-shaped interferometer layout with crisp #F59E0B data callouts.",
+          "citation_badge": "Source: Physical Review X"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 35.0,
+          "end_sec": 48.0,
+          "narration_segment": "These detections let us map unseen cosmic cataclysms across the universe using pure gravitational whispers.",
+          "caption_text": "Mapping unseen cosmic cataclysms",
+          "visual_prompt": "Wide cosmic view of deep space scaling outward across megaparsec distances with subtle purple and blue gradient overlays.",
+          "citation_badge": "Source: Physical Review X"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 48.0,
+          "end_sec": 55.0,
+          "narration_segment": "What cosmic collision should detectors catch next? Let us know below, and follow MindToNebula.",
+          "caption_text": "What should detectors catch next?",
+          "visual_prompt": "Clean minimalist MindToNebula logo badge centered against a dark cosmic background with a question prompt overlay.",
+          "citation_badge": "Source: Physical Review X"
+        }
+      ],
+      "youtube_description": "Discover how scientists use advanced detectors to record gravitational waves from merging black holes and neutron stars across the universe. Based on findings published in Physical Review X (https://doi.org/10.1103/physrevx.9.031040). Subscribe to MindToNebula for more real space science. #BlackHoles #GravitationalWaves #SpaceScience #Physics #MindToNebula",
+      "youtube_tags": [
+        "black holes",
+        "gravitational waves",
+        "LIGO",
+        "Virgo",
+        "spacetime",
+        "astronomy",
+        "neutron stars",
+        "physics",
+        "space science",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 117,
+        "estimated_duration_sec": 45.3,
+        "qa_score": 92,
+        "scores_breakdown": {
+          "hook_strength": 18,
+          "scientific_accuracy": 20,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 18,
+          "cta_quality": 18
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-26T18:13:29.848663+00:00"
     }
   ]
 }

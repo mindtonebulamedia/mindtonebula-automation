@@ -1346,6 +1346,110 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:08:25.874030+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 765,
+      "output_tokens": 203,
+      "total_tokens": 1819
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:08:41.455468+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 730,
+      "output_tokens": 210,
+      "total_tokens": 2083
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:11:35.888074+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 756,
+      "output_tokens": 258,
+      "total_tokens": 2509
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:11:52.228643+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 759,
+      "output_tokens": 220,
+      "total_tokens": 1583
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:12:40.342934+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1780,
+      "output_tokens": 1305,
+      "total_tokens": 3085
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:13:29.848576+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1166,
+      "output_tokens": 138,
+      "total_tokens": 1304
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:14:25.290344+00:00",
+      "phase": "phase5_video_producer",
+      "step": "plan_scene_queries",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 542,
+      "output_tokens": 554,
+      "total_tokens": 3425
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:14:48.758271+00:00",
+      "phase": "phase5_video_producer",
+      "step": "rerank_scene_clips",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 3547,
+      "output_tokens": 48,
+      "total_tokens": 6343
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:14:50.958852+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:16:58.192663+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:17:00.337090+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded how-scientists-catch-black-holes-rippling-spacetime -> iT0aeX75CfY"
+    },
+    {
+      "timestamp_utc": "2026-12-26T18:17:03.532314+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

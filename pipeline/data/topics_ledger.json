@@ -1105,7 +1105,7 @@
         "virgo",
         "wave"
       ],
-      "status": "approved_for_scripting",
+      "status": "script_approved",
       "created_at": "2026-12-24T22:34:49.487069+00:00"
     },
     {
@@ -1219,6 +1219,51 @@
       ],
       "status": "approved_for_scripting",
       "created_at": "2026-12-26T17:54:42.390226+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-fears-the-unknown-more-than-danger",
+      "pillar_id": "brain_psychology",
+      "title_working": "Why Your Brain Fears the Unknown More Than Danger",
+      "hook_1_to_3_sec": "Waiting for a bad result is often more stressful than getting one.",
+      "central_concept": "When a threat is immediate and certain, the brain relies heavily on the extended amygdala to trigger fast defense mechanisms. But when a threat's timing is uncertain, frontocortical brain regions take over, maintaining a prolonged state of cognitive hyper-vigilance.",
+      "visual_metaphor": "A 3D transparent brain showing a red pulse firing in the extended amygdala during a sharp countdown, contrasting with a humming electric grid across the frontocortical surface when an open-ended question mark appears.",
+      "cta_angle": "Does your mind overthink uncertain situations? Subscribe to MindToNebula for more real brain science.",
+      "source_id": "PMID:32958570",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32958570/",
+      "source_institution": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "concept_tokens": [
+        "amygdala",
+        "but",
+        "certain",
+        "cognitive",
+        "danger",
+        "defense",
+        "extended",
+        "fast",
+        "fears",
+        "frontocortical",
+        "heavily",
+        "hyper",
+        "immediate",
+        "maintaining",
+        "mechanisms",
+        "more",
+        "over",
+        "prolonged",
+        "regions",
+        "relies",
+        "state",
+        "take",
+        "than",
+        "threat",
+        "timing",
+        "trigger",
+        "uncertain",
+        "unknown",
+        "vigilance"
+      ],
+      "status": "approved_for_scripting",
+      "created_at": "2026-12-26T18:07:55.490204+00:00"
     }
   ]
 }

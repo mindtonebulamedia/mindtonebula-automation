@@ -261,6 +261,16 @@
       "source_url": "https://doi.org/10.1007/978-3-031-18810-7_10",
       "publication_date": "2023",
       "verified_at": "2026-12-26T17:54:42.390226+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-fears-the-unknown-more-than-danger",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:32958570",
+      "source_type": "NIH PubMed",
+      "source_institution": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32958570/",
+      "publication_date": "2020",
+      "verified_at": "2026-12-26T18:07:55.490204+00:00"
     }
   ]
 }
