@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T06:28:32.563037+00:00",
+  "generated_at_utc": "2026-12-26T16:55:32.799582+00:00",
   "brand": "MindToNebula",
   "billing_policy": "STRICT_FREE_TIER_ONLY_NO_AUTO_BILLING",
   "overall_status": "HEALTHY_0_DOLLAR",
@@ -27,9 +27,9 @@
     "visibility": "public",
     "days_since_last_commit": 0.3,
     "disabled_workflows": [],
-    "monthly_runs_count": 46,
-    "estimated_monthly_minutes": 161.0,
-    "last_commit_utc": "2026-12-25T23:01:34Z"
+    "monthly_runs_count": 47,
+    "estimated_monthly_minutes": 164.5,
+    "last_commit_utc": "2026-12-26T10:30:00Z"
   },
   "active_alerts": []
 }
