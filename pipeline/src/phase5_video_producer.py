@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import base64
 import hashlib
 import io
 import json
@@ -37,6 +38,7 @@ import wave
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote
 
 import edge_tts
 import imageio_ffmpeg
@@ -95,6 +97,57 @@ def _record_gemini_quota(step_name: str, model_name: str, response: Any) -> None
         save_json(QUOTA_LOG_PATH, qlog)
     except Exception:
         pass
+
+
+def _call_gemini_json_with_fallback(prompt: str, step_name: str) -> Any | None:
+    """Round-robin 4-model free-tier Gemini JSON call resilient to 503 high-demand spikes."""
+    api_key = os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        return None
+    try:
+        from google import genai
+        from google.genai import types
+        from google.genai.errors import APIError
+    except Exception:
+        return None
+
+    client = genai.Client(api_key=api_key)
+    primary = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen").strip() or "gemini-4-hydrogen"
+    env_fallbacks = [m.strip() for m in os.getenv("GEMINI_FALLBACK_MODELS", "").split(",") if m.strip()]
+    defaults = env_fallbacks or ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+    models_to_try = list(dict.fromkeys([primary, *defaults]))
+    unavailable: set[str] = set()
+
+    for round_idx, round_delay in enumerate((0, 15, 30), start=1):
+        if round_delay:
+            print(f"  ~ Phase 5 Gemini ({step_name}) busy; retrying round {round_idx}/3 in {round_delay}s...")
+            time.sleep(round_delay)
+        for active_model in models_to_try:
+            if active_model in unavailable:
+                continue
+            try:
+                resp = client.models.generate_content(
+                    model=active_model,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(response_mime_type="application/json"),
+                )
+                _record_gemini_quota(step_name, active_model, resp)
+                return json.loads((resp.text or "{}").strip())
+            except APIError as exc:
+                status = getattr(exc, "code", None)
+                if status == 404:
+                    unavailable.add(active_model)
+                    print(f"  ~ Model '{active_model}' unavailable (404); skipping.")
+                    continue
+                if status in (429, 500, 503, 504):
+                    print(f"  ~ Phase 5 Gemini busy ({active_model}, {status}); trying next model...")
+                    continue
+                print(f"  ! Phase 5 Gemini error ({active_model}): {exc}")
+                return None
+            except Exception as exc:
+                print(f"  ~ Phase 5 Gemini parse/network retry ({active_model}): {exc}")
+                continue
+    return None
 
 
 def hex_to_rgb(hex_color: str) -> tuple[int, int, int]:
@@ -257,9 +310,9 @@ def probe_audio_duration(ffmpeg_exe: str, media_path: Path) -> float:
 def build_aligned_scene_beats(
     word_events: list[dict[str, Any]],
     cta_start_sec: float,
-    target_len: float = 4.0,
+    target_len: float = 5.0,
 ) -> list[dict[str, Any]]:
-    """Group WordBoundary tokens into ~3.5-4.5s spoken beats so every scene knows its exact spoken text."""
+    """Group WordBoundary tokens into ~5s spoken beats so every scene matches the narration."""
     pre_cta_words = [w for w in word_events if w["start"] < max(cta_start_sec - 0.05, 0.5)]
     if not pre_cta_words:
         pre_cta_words = list(word_events)
@@ -276,10 +329,10 @@ def build_aligned_scene_beats(
         is_last = idx == len(pre_cta_words) - 1
 
         should_cut = False
-        if not is_last and remaining_time >= 2.6:
-            if elapsed >= target_len + 0.4:
+        if not is_last and remaining_time >= 2.8:
+            if elapsed >= target_len + 0.5:
                 should_cut = True
-            elif elapsed >= max(2.8, target_len - 1.1) and ends_clause:
+            elif elapsed >= max(3.4, target_len - 1.2) and ends_clause:
                 should_cut = True
 
         if should_cut or is_last:
@@ -353,54 +406,50 @@ def plan_scene_timeline_and_queries(
     fallback_queries = default_pools.get(pillar, default_pools["space_universe"])
     planned_by_idx: dict[int, dict[str, str]] = {}
 
-    api_key = os.getenv("GEMINI_API_KEY")
-    if api_key:
-        try:
-            from google import genai
-            from google.genai import types
-
-            client = genai.Client(api_key=api_key)
-            beat_summary = [{"scene_idx": b["scene_idx"], "spoken": b["spoken_excerpt"]} for b in beats]
-            prompt = (
-                f"You are planning exact visual stock-video queries for each timestamped beat of a science Short.\n"
-                f"Pillar: {pillar} | Title: {script['youtube_title']}\n"
-                f"Beats JSON: {json.dumps(beat_summary, ensure_ascii=False)}\n\n"
-                f"STRICT RULES:\n"
-                f"1. Each beat MUST get a `primary_query` (2-3 concrete visual words) and `alt_query` (2 words) that "
-                f"LITERALLY match the `spoken` text of that exact beat.\n"
-                f"2. NEVER reuse the exact same query across multiple beats — vary visuals cleanly.\n"
-                f"3. NEVER include 'woman', 'man', 'person', 'holding', 'animation', 'cartoon', 'diagram', 'infographic', 'text', 'logo', 'suit', 'food', 'plate'.\n"
-                f"4. Keep ALL beats inside the `{pillar}` scientific domain (never put outer-space nebulas in human body/brain beats).\n"
-                + 'Return JSON array of objects: [{"scene_idx": 0, "primary_query": "...", "alt_query": "..."}, ...].'
-            )
-            active_m = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen")
-            resp = client.models.generate_content(
-                model=active_m,
-                contents=prompt,
-                config=types.GenerateContentConfig(response_mime_type="application/json"),
-            )
-            _record_gemini_quota("plan_scene_queries", active_m, resp)
-            parsed = json.loads((resp.text or "[]").strip())
-            banned_q = ("woman", "man", "person", "animation", "cartoon", "diagram", "infographic", "holding", "food", "plate")
-            if isinstance(parsed, list):
-                for row in parsed:
-                    if not isinstance(row, dict):
-                        continue
-                    sidx = row.get("scene_idx")
-                    pq = str(row.get("primary_query", "")).strip()
-                    aq = str(row.get("alt_query", "")).strip()
-                    if isinstance(sidx, int) and pq and not any(b in pq.lower() for b in banned_q):
-                        if any(b in aq.lower() for b in banned_q):
-                            aq = ""
-                        planned_by_idx[sidx] = {"primary": pq, "alt": aq}
-        except Exception:
-            pass
+    if os.getenv("GEMINI_API_KEY"):
+        beat_summary = [{"scene_idx": b["scene_idx"], "spoken": b["spoken_excerpt"]} for b in beats]
+        prompt = (
+            f"You are the Visual Director for a science YouTube Short (9:16 vertical, ~5 sec per scene).\n"
+            f"Pillar: {pillar} | Title: {script['youtube_title']}\n"
+            f"Beats JSON: {json.dumps(beat_summary, ensure_ascii=False)}\n\n"
+            f"STRICT RULES:\n"
+            f"1. Each beat MUST get:\n"
+            f"   - `primary_query`: 2-3 concrete stock-video keywords matching the EXACT `spoken` line.\n"
+            f"   - `alt_query`: 2 backup stock keywords.\n"
+            f"   - `ai_image_prompt`: a vivid 15-24 word visual prompt literally depicting that EXACT `spoken` line as a "
+            f"stylized scientific 3D editorial illustration on a dark navy (#0A0F1E) atmosphere with subtle cyan (#38BDF8) "
+            f"and warm amber (#F59E0B) rim lighting. NO text, NO labels, NO letters, NO watermarks, NO logos, NO cartoons, NO photorealistic faces.\n"
+            f"2. NEVER reuse the exact same query or visual across beats — vary every 5-second scene cleanly.\n"
+            f"3. NEVER include 'woman', 'man', 'person', 'holding', 'animation', 'cartoon', 'diagram', 'infographic', 'text', 'logo', 'suit', 'food', 'plate' in stock queries.\n"
+            f"4. Stay strictly inside the `{pillar}` scientific domain (never put galaxies in human body/brain beats).\n"
+            + 'Return JSON array: [{"scene_idx": 0, "primary_query": "...", "alt_query": "...", "ai_image_prompt": "..."}, ...].'
+        )
+        parsed = _call_gemini_json_with_fallback(prompt, "plan_scene_queries")
+        banned_q = ("woman", "man", "person", "animation", "cartoon", "diagram", "infographic", "holding", "food", "plate")
+        if isinstance(parsed, list):
+            for row in parsed:
+                if not isinstance(row, dict):
+                    continue
+                sidx = row.get("scene_idx")
+                pq = str(row.get("primary_query", "")).strip()
+                aq = str(row.get("alt_query", "")).strip()
+                aip = str(row.get("ai_image_prompt", "")).strip()
+                if isinstance(sidx, int) and pq and not any(b in pq.lower() for b in banned_q):
+                    if any(b in aq.lower() for b in banned_q):
+                        aq = ""
+                    planned_by_idx[sidx] = {"primary": pq, "alt": aq, "ai_prompt": aip}
 
     for i, beat in enumerate(beats):
         plan = planned_by_idx.get(i, {})
         fb = fallback_queries[i % len(fallback_queries)]
         beat["query"] = plan.get("primary") or fb
         beat["alt_query"] = plan.get("alt") or fallback_queries[(i + 3) % len(fallback_queries)]
+        default_ai = (
+            f"Stylized vertical 9:16 scientific 3D editorial illustration depicting {beat['spoken_excerpt'][:140]}, "
+            f"dark deep-navy background #0A0F1E, glowing cyan #38BDF8 and warm amber #F59E0B volumetric lighting, "
+            f"cinematic depth of field, ultra clean, zero text, no labels, no watermark, no logos"
+        )
+        beat["ai_image_prompt"] = plan.get("ai_prompt") or default_ai
 
     cta_queries = {
         "brain_psychology": ("neural network glowing", "brain synapse"),
@@ -417,6 +466,11 @@ def plan_scene_timeline_and_queries(
             "spoken_excerpt": script.get("cta_narration", "Follow MindToNebula"),
             "query": cq1,
             "alt_query": cq2,
+            "ai_image_prompt": (
+                f"Minimal vertical 9:16 cinematic cosmic science backdrop inspired by {cq1}, "
+                f"dark deep-navy #0A0F1E atmosphere, soft cyan #38BDF8 and warm amber #F59E0B particles, "
+                f"zero text, no letters, no watermark"
+            ),
             "is_cta": True,
         }
     )
@@ -653,57 +707,39 @@ def rerank_scene_candidates_with_gemini(
     candidates_by_scene: dict[int, list[dict[str, Any]]],
     pillar_id: str,
 ) -> dict[int, int]:
-    """Single batched Gemini judge verifying semantic script-to-clip match and zero duplicate selection."""
-    api_key = os.getenv("GEMINI_API_KEY")
-    if not api_key:
+    """Single batched Gemini judge verifying strict semantic script-to-clip match (returns -1 to trigger AI visual fallback)."""
+    payload = []
+    for sc in scenes:
+        sidx = sc["scene_idx"]
+        cands = candidates_by_scene.get(sidx, [])
+        if not cands:
+            continue
+        payload.append(
+            {
+                "scene_idx": sidx,
+                "spoken": sc.get("spoken_excerpt", sc["query"]),
+                "candidates": [
+                    {"cand_idx": ci, "media_uid": c["media_uid"], "tags_or_title": c["desc"]}
+                    for ci, c in enumerate(cands)
+                ],
+            }
+        )
+    if not payload:
         return {}
-    try:
-        from google import genai
-        from google.genai import types
 
-        payload = []
-        for sc in scenes:
-            sidx = sc["scene_idx"]
-            cands = candidates_by_scene.get(sidx, [])
-            if not cands:
-                continue
-            payload.append(
-                {
-                    "scene_idx": sidx,
-                    "spoken": sc.get("spoken_excerpt", sc["query"]),
-                    "candidates": [
-                        {"cand_idx": ci, "media_uid": c["media_uid"], "tags_or_title": c["desc"]}
-                        for ci, c in enumerate(cands)
-                    ],
-                }
-            )
-        if not payload:
-            return {}
-
-        client = genai.Client(api_key=api_key)
-        prompt = (
-            f"You are the Visual Director for a science YouTube Short (pillar: {pillar_id}).\n"
-            f"For each scene below, pick the ONE `cand_idx` whose `tags_or_title` BEST matches the exact `spoken` line.\n"
-            f"CRITICAL RULES:\n"
-            f"1. ZERO MISMATCHES: If all candidates are off-topic, bizarre (e.g. skull/poison, makeup, unrelated animals, people in suits, cropped cartoons), return -1.\n"
-            f"2. ZERO DUPLICATES: NEVER select the same `media_uid` twice across different scenes.\n"
-            + '3. Return JSON object mapping string scene_idx to integer cand_idx (or -1), e.g. {"0": 1, "1": 0, "2": -1}.\n\n'
-            + f"Scenes:\n{json.dumps(payload, ensure_ascii=False)}"
-        )
-        active_m = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen")
-        resp = client.models.generate_content(
-            model=active_m,
-            contents=prompt,
-            config=types.GenerateContentConfig(response_mime_type="application/json"),
-        )
-        _record_gemini_quota("rerank_scene_clips", active_m, resp)
-        parsed = json.loads((resp.text or "{}").strip())
-        if isinstance(parsed, dict):
-            return {int(k): int(v) for k, v in parsed.items() if str(k).isdigit() and isinstance(v, (int, float))}
-    except Exception:
-        pass
+    prompt = (
+        f"You are the strict Visual Director for a science YouTube Short (pillar: {pillar_id}).\n"
+        f"For each scene below, pick the ONE `cand_idx` whose `tags_or_title` CLEARLY matches the exact `spoken` line.\n"
+        f"CRITICAL RULES:\n"
+        f"1. STRICT MATCHING: We have a custom AI science image generator ready for any rejected scene — so if all stock candidates are only loosely related, generic, off-topic, bizarre (skull/poison, makeup, unrelated animals, people in suits, cartoons, text overlays), RETURN -1.\n"
+        f"2. ZERO DUPLICATES: NEVER select the same `media_uid` twice across different scenes.\n"
+        + '3. Return JSON object mapping string scene_idx to integer cand_idx (or -1), e.g. {"0": 1, "1": -1, "2": 0}.\n\n'
+        + f"Scenes:\n{json.dumps(payload, ensure_ascii=False)}"
+    )
+    parsed = _call_gemini_json_with_fallback(prompt, "rerank_scene_clips")
+    if isinstance(parsed, dict):
+        return {int(k): int(v) for k, v in parsed.items() if str(k).isdigit() and isinstance(v, (int, float))}
     return {}
-
 
 def download_candidate_asset(cand: dict[str, Any], cache_dir: Path) -> Path | None:
     cache_file = cache_dir / cand["cache_name"]
@@ -739,9 +775,77 @@ def download_candidate_asset(cand: dict[str, Any], cache_dir: Path) -> Path | No
     return cache_file
 
 
+def generate_ai_scene_image(
+    prompt: str,
+    scene_idx: int,
+    slug: str,
+    cache_dir: Path,
+) -> tuple[Path | None, str | None, str | None]:
+    """Generate a vertical 9:16 stylized science image ($0 free tier: Cloudflare FLUX.1 -> Pollinations backup)."""
+    clean_prompt = (
+        f"{prompt.strip()} | vertical 9:16 composition, MindToNebula dark deep-navy #0A0F1E palette, "
+        f"cyan #38BDF8 and amber #F59E0B lighting, crisp editorial science artwork, no text, no letters, no watermark"
+    )
+    digest = hashlib.sha256(f"{slug}:{scene_idx}:{clean_prompt}".encode("utf-8")).hexdigest()[:12]
+    out_file = cache_dir / f"ai_{digest}.jpg"
+    if out_file.exists() and out_file.stat().st_size > 25_000:
+        return out_file, f"ai:{digest}", "AI Science Visual (Cached)"
+
+    cf_account = os.getenv("CLOUDFLARE_ACCOUNT_ID", "").strip()
+    cf_token = os.getenv("CLOUDFLARE_API_TOKEN", "").strip()
+    if cf_account and cf_token:
+        cf_url = f"https://api.cloudflare.com/client/v4/accounts/{cf_account}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+        headers = {
+            "Authorization": f"Bearer {cf_token}",
+            "Content-Type": "application/json",
+            "User-Agent": USER_AGENT,
+        }
+        payload = {"prompt": clean_prompt[:1200], "steps": 4}
+        try:
+            resp = requests.post(cf_url, headers=headers, json=payload, timeout=45)
+            if resp.ok:
+                data = resp.json()
+                b64_img = ((data.get("result") or {}).get("image") or "").strip()
+                if b64_img:
+                    raw_bytes = base64.b64decode(b64_img)
+                    img = Image.open(io.BytesIO(raw_bytes)).convert("RGB")
+                    if img.width >= 512 and img.height >= 512:
+                        img.save(out_file, quality=92)
+                        _record_gemini_quota("ai_image_cloudflare_flux", "@cf/black-forest-labs/flux-1-schnell", None)
+                        return out_file, f"ai_cf:{digest}", "AI Science Visual (FLUX.1)"
+            else:
+                print(f"  ~ Cloudflare FLUX warning (HTTP {resp.status_code}); trying Pollinations backup...")
+        except Exception as exc:
+            print(f"  ~ Cloudflare FLUX error ({exc}); trying Pollinations backup...")
+
+    seed = int(digest[:6], 16)
+    poll_url = (
+        f"https://image.pollinations.ai/prompt/{quote(clean_prompt[:550])}"
+        f"?width=768&height=1344&nologo=true&seed={seed}"
+    )
+    for attempt in range(2):
+        try:
+            resp = requests.get(poll_url, headers={"User-Agent": USER_AGENT}, timeout=55)
+            if resp.ok and len(resp.content) > 25_000:
+                img = Image.open(io.BytesIO(resp.content)).convert("RGB")
+                if img.width >= 500 and img.height >= 700:
+                    img.save(out_file, quality=92)
+                    return out_file, f"ai_poll:{digest}", "AI Science Visual (Pollinations)"
+            if attempt == 0:
+                time.sleep(4)
+        except Exception as exc:
+            if attempt == 0:
+                time.sleep(4)
+            else:
+                print(f"  ~ Pollinations backup warning: {exc}")
+
+    return None, None, None
+
+
 def resolve_scene_media(
     scenes: list[dict[str, Any]],
     pillar_id: str,
+    slug: str,
     skip_stock: bool,
     blocked_uids_other_videos: set[str],
 ) -> tuple[list[dict[str, Any]], list[str]]:
@@ -829,20 +933,39 @@ def resolve_scene_media(
             sc["media_path"] = downloaded
             sc["media_uid"] = chosen_cand["media_uid"]
             sc["media_desc"] = chosen_cand["desc"]
+            sc["is_ai_generated"] = False
             attributions.append(chosen_cand["attr"])
             print(
                 f"  + Scene {sidx + 1}: [{chosen_cand['kind'].upper()}] {chosen_cand['attr']} "
                 f"| spoken=\"{sc.get('spoken_excerpt', '')[:42]}...\""
             )
-        else:
-            sc["media_kind"] = "procedural"
-            sc["media_path"] = None
-            sc["media_uid"] = None
-            attributions.append("Original Procedural Motion")
+            continue
+
+        ai_prompt = sc.get("ai_image_prompt") or sc.get("spoken_excerpt") or sc["query"]
+        ai_path, ai_uid, ai_attr = generate_ai_scene_image(ai_prompt, sidx, slug, MEDIA_CACHE_DIR)
+        if ai_path is not None and ai_uid is not None and ai_attr is not None:
+            used_uids_this_short.add(ai_uid)
+            sc["media_kind"] = "image"
+            sc["media_path"] = ai_path
+            sc["media_uid"] = ai_uid
+            sc["media_desc"] = ai_prompt[:120]
+            sc["is_ai_generated"] = True
+            attributions.append(ai_attr)
             print(
-                f"  ~ Scene {sidx + 1}: [PROCEDURAL] matched domain motion "
+                f"  * Scene {sidx + 1}: [AI IMAGE + MOTION] {ai_attr} "
                 f"| spoken=\"{sc.get('spoken_excerpt', '')[:42]}...\""
             )
+            continue
+
+        sc["media_kind"] = "procedural"
+        sc["media_path"] = None
+        sc["media_uid"] = None
+        sc["is_ai_generated"] = False
+        attributions.append("Original Procedural Motion")
+        print(
+            f"  ~ Scene {sidx + 1}: [PROCEDURAL] matched domain motion "
+            f"| spoken=\"{sc.get('spoken_excerpt', '')[:42]}...\""
+        )
 
     return scenes, sorted(set(attributions))
 
@@ -1078,7 +1201,7 @@ def render_fullbleed_short_to_ffmpeg(
         elif sc["media_kind"] == "image" and sc["media_path"]:
             img = Image.open(sc["media_path"]).convert("RGB")
             # Pre-fit slightly oversized (1220x2168) for smooth full-bleed Ken Burns zoom
-            fitted = ImageOps.fit(img, (1220, 2168), method=Image.Resampling.LANCZOS)
+            fitted = ImageOps.fit(img, (1260, 2240), method=Image.Resampling.LANCZOS)
             scene_buffers[s_idx] = ("image", fitted)
 
     # Subtle full-bleed vignette gradient overlay (darkens bottom third slightly so white/amber captions pop!)
@@ -1140,19 +1263,30 @@ def render_fullbleed_short_to_ffmpeg(
             elif buf and buf[0] == "image":
                 src_img = buf[1]
                 # Full-bleed smooth Ken Burns zoom/pan across 1080x1920
-                zoom = 1.0 + 0.10 * min(scene_local_t / scene_dur, 1.0)
-                cw, ch = int(w / zoom * (1220 / w)), int(h / zoom * (1220 / w))
-                cw = min(cw, src_img.width)
-                ch = min(ch, src_img.height)
-                ox = (src_img.width - cw) // 2 + (18 if s_idx % 2 == 0 else -18)
-                oy = (src_img.height - ch) // 2
-                ox = max(0, min(ox, src_img.width - cw))
-                oy = max(0, min(oy, src_img.height - ch))
+                prog = min(max(scene_local_t / scene_dur, 0.0), 1.0)
+                ease = prog * prog * (3.0 - 2.0 * prog)
+                preset = s_idx % 4
+                base_scale = src_img.width / w
+                if preset == 0:
+                    zoom, pan_x, pan_y = 1.0 + 0.13 * ease, 0.0, -0.02 * ease
+                elif preset == 1:
+                    zoom, pan_x, pan_y = 1.13 - 0.13 * ease, 0.0, 0.02 * (1.0 - ease)
+                elif preset == 2:
+                    zoom, pan_x, pan_y = 1.08, -0.04 + 0.08 * ease, 0.0
+                else:
+                    zoom, pan_x, pan_y = 1.02 + 0.09 * ease, 0.035 - 0.07 * ease, -0.015 + 0.03 * ease
+
+                cw = min(src_img.width, max(1, int((w / zoom) * base_scale)))
+                ch = min(src_img.height, max(1, int((h / zoom) * base_scale)))
+                ox = max(0, min(int((src_img.width - cw) * 0.5 + pan_x * src_img.width), src_img.width - cw))
+                oy = max(0, min(int((src_img.height - ch) * 0.5 + pan_y * src_img.height), src_img.height - ch))
                 frame = src_img.crop((ox, oy, ox + cw, oy + ch)).resize((w, h), Image.Resampling.BILINEAR)
             else:
                 frame = draw_fullbleed_procedural_frame(
                     base_bg, script.get("pillar_id", "brain_psychology"), s_idx, t_sec, w, h, cyan_rgb, amber_rgb, slate_rgb
                 )
+            if s_idx > 0 and scene_local_t < 0.22:
+                frame = Image.blend(base_bg, frame, max(0.0, min(scene_local_t / 0.22, 1.0)))
 
             # Apply cinematic dark vignette so top badge & lower captions stay crisp over any footage
             frame = Image.alpha_composite(frame.convert("RGBA"), vignette_overlay).convert("RGB")
@@ -1333,6 +1467,7 @@ def verify_final_video_qa(
         "resolution": f"{width}x{height}",
         "scene_count": len(scenes),
         "unique_stock_clips": len(set(used_uids)),
+        "ai_generated_scenes": sum(1 for sc in scenes if sc.get("is_ai_generated")),
         "mean_volume_db": mean_vol,
         "cta_start_sec": round(cta_start_sec, 2),
         "cta_duration_sec": cta_duration,
@@ -1400,6 +1535,7 @@ def run_phase5(limit: int, target_slug: str | None, skip_stock: bool, force: boo
             scenes, attributions = resolve_scene_media(
                 scenes,
                 script.get("pillar_id", ""),
+                slug=slug,
                 skip_stock=skip_stock,
                 blocked_uids_other_videos=blocked_uids_other_videos,
             )
