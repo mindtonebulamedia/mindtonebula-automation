@@ -1,0 +1,87 @@
+name: MindToNebula Sunday Hybrid Long Video
+
+on:
+  schedule:
+    # Runs every Sunday at 14:30 UTC (7:30 PM PKT); schedules upload for 17:00 UTC (10:00 PM PKT)
+    - cron: "30 14 * * 0"
+  workflow_dispatch:
+    inputs:
+      manual_topic:
+        description: "Optional manual topic override (leave blank for AUTO winning Short from Analytics)"
+        required: false
+        default: ""
+      skip_upload:
+        description: "Set true to test rendering without uploading to YouTube"
+        required: false
+        default: "false"
+      publish_mode:
+        description: "schedule (next Sunday/prime 17:00 UTC slot), public, unlisted, or private"
+        required: false
+        default: "schedule"
+
+permissions:
+  contents: write
+
+jobs:
+  produce_sunday_long:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      PYTHONUNBUFFERED: "1"
+    defaults:
+      run:
+        working-directory: pipeline
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "pipeline/requirements.txt"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Produce & Publish Sunday 16:9 Hybrid Long Video
+        timeout-minutes: 45
+        env:
+          MANUAL_TOPIC: ${{ github.event.inputs.manual_topic }}
+          SKIP_UPLOAD: ${{ github.event.inputs.skip_upload }}
+          PUBLISH_MODE: ${{ github.event.inputs.publish_mode || 'schedule' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.6-flash' }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_EXPECTED_CHANNEL_HANDLE: "@MindToNebula"
+          ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+        run: |
+          ARGS=(--publish-mode "${PUBLISH_MODE:-schedule}")
+          if [ -n "${MANUAL_TOPIC:-}" ]; then
+            ARGS+=(--manual-topic "$MANUAL_TOPIC")
+          fi
+          if [ "${SKIP_UPLOAD:-false}" = "true" ]; then
+            ARGS+=(--skip-upload)
+          fi
+          python src/phase_long_video.py "${ARGS[@]}"
+
+      - name: Commit Long Video Ledger & Quota Updates
+        if: always()
+        run: |
+          git config user.name "mindtonebula-bot"
+          git config user.email "mindtonebulamedia@gmail.com"
+          git add data/long_videos_ledger.json data/quota_usage_local.json data/alert_history.json || true
+          git diff --staged --quiet || git commit -m "chore(long-video): update Sunday long video ledger [skip ci]"
+          git push || true

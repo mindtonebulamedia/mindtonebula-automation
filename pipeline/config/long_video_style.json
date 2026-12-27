@@ -1,0 +1,47 @@
+{
+  "brand": "MindToNebula",
+  "handle": "@MindToNebula",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "min_duration_sec": 480.0,
+    "max_duration_sec": 660.0,
+    "target_words_min": 1280,
+    "target_words_max": 1480,
+    "target_scene_duration_sec": 12.0,
+    "ai_scene_ratio": 0.6,
+    "chapters_count": 5
+  },
+  "thumbnail": {
+    "width": 1280,
+    "height": 720,
+    "max_bytes": 1900000
+  },
+  "palette": {
+    "bg_navy": "#0A0F1E",
+    "surface_slate": "#131B2E",
+    "accent_cyan": "#38BDF8",
+    "accent_amber": "#F59E0B",
+    "text_ivory": "#F8FAFC",
+    "text_mist": "#94A3B8"
+  },
+  "tts": {
+    "primary_voice": "en-US-AndrewNeural",
+    "fallback_voice": "en-US-BrianNeural",
+    "rate": "-2%",
+    "pitch": "+0Hz"
+  },
+  "audio_mix": {
+    "ambient_gain": 0.06,
+    "target_lufs": -14.0
+  },
+  "schedule": {
+    "sunday_publish_utc_hour": 17,
+    "sunday_publish_utc_minute": 0
+  },
+  "qa_requirements": {
+    "min_file_bytes": 5000000,
+    "min_mean_volume_db": -42.0
+  }
+}
