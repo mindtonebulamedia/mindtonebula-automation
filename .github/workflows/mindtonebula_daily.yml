@@ -3,7 +3,7 @@ name: MindToNebula Daily Shorts Pipeline
 on:
   schedule:
     # Runs twice daily 90 min before prime US/UK/CA/AU publish windows (17:30 UTC & 23:30 UTC)
-    - cron: "0 16,22 * * *"
+    - cron: "0 16,22 * * 1-6"
   workflow_dispatch:
     inputs:
       limit:
