@@ -1957,6 +1957,355 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-27T14:59:18.182741+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-27T14:59:18.412074+00:00",
+      "phase": "phase_long_video",
+      "step": "yt_analytics_winner",
+      "model": "youtube_analytics_v2",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T14:59:18.500960+00:00",
+      "phase": "phase_long_video",
+      "step": "youtube_videos_stats",
+      "model": "youtube_data_api_v3",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T14:59:36.066810+00:00",
+      "phase": "phase_long_video",
+      "step": "plan_research_queries",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 101,
+      "output_tokens": 55,
+      "total_tokens": 928
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:00:33.506171+00:00",
+      "phase": "phase_long_video",
+      "step": "generate_long_script",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1843,
+      "output_tokens": 2033,
+      "total_tokens": 3876
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:03:14.753238+00:00",
+      "phase": "phase_long_video",
+      "step": "generate_long_script",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1843,
+      "output_tokens": 2165,
+      "total_tokens": 4008
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:05:24.919272+00:00",
+      "phase": "phase_long_video",
+      "step": "generate_long_script",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1843,
+      "output_tokens": 1819,
+      "total_tokens": 3662
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:06:16.510592+00:00",
+      "phase": "phase_long_video",
+      "step": "expand_long_script",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 3079,
+      "output_tokens": 1781,
+      "total_tokens": 4860
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:11:24.009578+00:00",
+      "phase": "phase_long_video",
+      "step": "plan_visuals_0",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 1060,
+      "output_tokens": 1023,
+      "total_tokens": 4395
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:11:49.063788+00:00",
+      "phase": "phase_long_video",
+      "step": "plan_visuals_18",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 1015,
+      "output_tokens": 1175,
+      "total_tokens": 4165
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:04.852441+00:00",
+      "phase": "phase_long_video",
+      "step": "plan_visuals_36",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 391,
+      "output_tokens": 261,
+      "total_tokens": 1866
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:06.606850+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:08.872140+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:10.803983+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:12.160829+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:14.789765+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:16.657236+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:17.970494+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:26.711347+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:27.982957+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:29.951369+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:32.042250+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:33.758766+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:35.670550+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:38.049179+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:39.309201+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:41.061279+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:43.907003+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:45.180139+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:47.278768+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:49.118693+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:50.899901+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:52.622269+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:12:54.872920+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:15:50.709370+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:15:51.011386+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:15:55.120353+00:00",
+      "phase": "phase_long_video",
+      "step": "youtube_long_video_insert",
+      "model": "youtube_data_api_v3",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "details": "how-heart-disease-secretly-smashes-your-brain-s-sleep-wire -> fxWMf4IWvps"
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:15:57.666948+00:00",
+      "phase": "phase_long_video",
+      "step": "youtube_thumbnail_set",
+      "model": "youtube_data_api_v3",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "details": "fxWMf4IWvps"
+    },
+    {
+      "timestamp_utc": "2026-12-27T15:15:58.801490+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

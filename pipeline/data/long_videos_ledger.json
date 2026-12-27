@@ -28,6 +28,33 @@
         "PMID:37562886",
         "PMID:21769117"
       ]
+    },
+    {
+      "created_at_utc": "2026-12-27T15:15:57.668565+00:00",
+      "topic_slug": "how-heart-disease-secretly-smashes-your-brain-s-sleep-wire",
+      "youtube_title": "How Heart Disease Secretly Smashes Your Brain's Sleep Wire",
+      "youtube_video_id": "fxWMf4IWvps",
+      "youtube_url": "https://www.youtube.com/watch?v=fxWMf4IWvps",
+      "publish_at_utc": "2026-12-27T17:00:00Z",
+      "source_mode": "auto_analytics",
+      "source_short_id": "Y4XKbAzsOPI",
+      "seed_topic": "How Heart Disease Attacks Your Brain's Sleep Wire",
+      "stats_summary": "Auto winner (7d): 'How Heart Disease Attacks Your Brain's Sleep Wire' | views=91, engaged=43, avg_pct=44.1%, score=194.7",
+      "duration_sec": 482.7,
+      "word_count": 1193,
+      "hybrid_assets": {
+        "ai": 24,
+        "stock": 16,
+        "procedural": 0
+      },
+      "sources": [
+        "PMID:37471539",
+        "PMID:8186991",
+        "PMID:6626969",
+        "PMID:7658197",
+        "PMID:16979427",
+        "PMID:42861617"
+      ]
     }
   ]
 }
