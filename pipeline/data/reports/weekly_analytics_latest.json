@@ -1,25 +1,40 @@
 {
-  "generated_at_utc": "2026-12-20T14:38:23.460818+00:00",
+  "generated_at_utc": "2026-12-27T14:29:41.451031+00:00",
   "channel": {
     "id": "UCQhXDmJzpNC55BKvrZvCkRA",
     "title": "MindToNebula",
     "handle": "@mindtonebula"
   },
   "lifetime_channel_stats": {
-    "viewCount": "0",
-    "subscriberCount": "0",
+    "viewCount": "554",
+    "subscriberCount": "3",
     "hiddenSubscriberCount": false,
-    "videoCount": "1"
+    "videoCount": "9"
   },
   "period_current": {
+    "start": "2026-12-19",
+    "end": "2026-12-25"
+  },
+  "period_previous": {
     "start": "2026-12-12",
     "end": "2026-12-18"
   },
-  "period_previous": {
-    "start": "2026-12-05",
-    "end": "2026-12-11"
-  },
   "overview_current": {
+    "views": 489,
+    "engaged_views": 210,
+    "engaged_view_rate_pct": 42.9,
+    "swiped_away_exact_pct": "STUDIO_UI_CHECK_REQUIRED (not exposed by YouTube Analytics REST API)",
+    "watch_time_minutes": 111.0,
+    "avg_view_duration_sec": 29.0,
+    "avg_view_percentage": 56.3,
+    "subscribers_gained": 4,
+    "subscribers_lost": 1,
+    "net_subscribers": 3,
+    "likes": 10,
+    "comments": 0,
+    "shares": 1
+  },
+  "overview_previous": {
     "views": 1,
     "engaged_views": 1,
     "engaged_view_rate_pct": 100.0,
@@ -34,35 +49,20 @@
     "comments": 0,
     "shares": 0
   },
-  "overview_previous": {
-    "views": 0,
-    "engaged_views": 0,
-    "engaged_view_rate_pct": null,
-    "swiped_away_exact_pct": "STUDIO_UI_CHECK_REQUIRED (not exposed by YouTube Analytics REST API)",
-    "watch_time_minutes": 0.0,
-    "avg_view_duration_sec": 0.0,
-    "avg_view_percentage": 0.0,
-    "subscribers_gained": 0,
-    "subscribers_lost": 0,
-    "net_subscribers": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-  },
   "week_over_week": {
-    "views_delta": "+100%+ (new baseline)",
-    "watch_minutes_delta": "N/A (no prior week data)",
-    "avg_view_pct_delta": "+100%+ (new baseline)",
-    "net_subs_delta": "+0"
+    "views_delta": "+48800.0%",
+    "watch_minutes_delta": "+100%+ (new baseline)",
+    "avg_view_pct_delta": "+161.9%",
+    "net_subs_delta": "+3"
   },
   "geography_target_markets": {
-    "total_views_measured": 0,
-    "tier1_combined_share_pct": 0.0,
+    "total_views_measured": 256,
+    "tier1_combined_share_pct": 100.0,
     "target_countries": {
       "US": {
         "country": "United States",
-        "views": 0,
-        "share_pct": 0.0
+        "views": 256,
+        "share_pct": 100.0
       },
       "GB": {
         "country": "United Kingdom",
@@ -86,26 +86,26 @@
     {
       "pillar_id": "brain_psychology",
       "pillar_name": "Human Brain & Psychology",
-      "videos": 0,
-      "views": 0,
-      "watch_minutes": 0.0,
-      "avg_view_percentage": 0.0
+      "videos": 4,
+      "views": 18,
+      "watch_minutes": 3.0,
+      "avg_view_percentage": 56.9
     },
     {
       "pillar_id": "human_body",
       "pillar_name": "Human Body Science",
-      "videos": 0,
-      "views": 0,
-      "watch_minutes": 0.0,
-      "avg_view_percentage": 0.0
+      "videos": 2,
+      "views": 447,
+      "watch_minutes": 103.0,
+      "avg_view_percentage": 52.0
     },
     {
       "pillar_id": "space_universe",
       "pillar_name": "Space & Universe",
-      "videos": 0,
-      "views": 0,
-      "watch_minutes": 0.0,
-      "avg_view_percentage": 0.0
+      "videos": 1,
+      "views": 24,
+      "watch_minutes": 2.0,
+      "avg_view_percentage": 48.4
     },
     {
       "pillar_id": "strange_science",
@@ -116,14 +116,179 @@
       "avg_view_percentage": 0.0
     }
   ],
-  "top_videos": [],
+  "top_videos": [
+    {
+      "video_id": "5B3v1zb_H88",
+      "title": "How Peaceful Gut Cells Turn Against the Brain",
+      "pillar_id": "human_body",
+      "views": 356,
+      "engaged_views": 154,
+      "watch_time_minutes": 86.0,
+      "avg_view_duration_sec": 31.0,
+      "avg_view_percentage": 59.9,
+      "likes": 7,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video_id": "Y4XKbAzsOPI",
+      "title": "How Heart Disease Attacks Your Brain's Sleep Wire",
+      "pillar_id": "human_body",
+      "views": 91,
+      "engaged_views": 43,
+      "watch_time_minutes": 17.0,
+      "avg_view_duration_sec": 21.0,
+      "avg_view_percentage": 44.1,
+      "likes": 2,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "video_id": "SPD_yJ0AyQQ",
+      "title": "How NASA Finds Hidden Planets From Their Shadow",
+      "pillar_id": "space_universe",
+      "views": 24,
+      "engaged_views": 5,
+      "watch_time_minutes": 2.0,
+      "avg_view_duration_sec": 26.0,
+      "avg_view_percentage": 48.4,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video_id": "SkLY-Co1avM",
+      "title": "Why Your Brain Recognizes Non-Alarm Screams Faster",
+      "pillar_id": "brain_psychology",
+      "views": 10,
+      "engaged_views": 6,
+      "watch_time_minutes": 3.0,
+      "avg_view_duration_sec": 22.0,
+      "avg_view_percentage": 38.9,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video_id": "ddcuaJnM7G4",
+      "title": "Why Your Brain Traps You in Bad Decisions",
+      "pillar_id": "brain_psychology",
+      "views": 5,
+      "engaged_views": 1,
+      "watch_time_minutes": 0.0,
+      "avg_view_duration_sec": 55.0,
+      "avg_view_percentage": 104.5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video_id": "fy-8OuQWMnA",
+      "title": "How Sound Can Trick Your Brain to See Flashes",
+      "pillar_id": "brain_psychology",
+      "views": 2,
+      "engaged_views": 1,
+      "watch_time_minutes": 0.0,
+      "avg_view_duration_sec": 43.0,
+      "avg_view_percentage": 84.3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video_id": "D44pw9PP4mE",
+      "title": "Can a Scent During Sleep Lock In Memories?",
+      "pillar_id": "brain_psychology",
+      "views": 1,
+      "engaged_views": 0,
+      "watch_time_minutes": 0.0,
+      "avg_view_duration_sec": 0.0,
+      "avg_view_percentage": 0.0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    }
+  ],
   "ai_strategy": {
-    "summary": "Real analytics retrieved cleanly; continue consistent daily Shorts output to build 7-day sample depth.",
+    "summary": "MindToNebula generated 489 total views and 111 watch minutes this week, heavily leaning on 'Human Body Science' which drove 447 views (91.4% of weekly views) led by a top short reaching 356 views at 59.9% retention. Conversely, 'Human Brain & Psychology' struggled for algorithmic reach (18 views across 4 videos) despite solid retention (56.9%), while 'Strange Science' remained unutilized. Overall engaged view rate sits at 42.9% with 100% US audience concentration.",
     "recommendations": [
-      "Audit opening 1-3 second visual & verbal pattern interrupts on lowest-retention Shorts.",
-      "Keep 35/30/20/15 pillar mix and link top Shorts to a biweekly long-form compilation via Related Video."
+      "Replicate the successful Human Body formula: The top video ('How Peaceful Gut Cells Turn Against the Brain') combined conflict-driven body-brain interactions with strong retention (59.9%); structure future scripts around visceral biological internal conflicts.",
+      "Overhaul the first 3 seconds of Brain & Psychology Shorts: High average retention (56.9%) indicates content quality is strong, but 18 total views across 4 videos points to weak initial hooks that fail to capture feed impressions.",
+      "Activate the dormant Strange Science pillar and scale Space content: Launch Strange Science videos (0 produced this week vs 8% target) and increase Space & Universe uploads to meet target allocations and broaden top-of-funnel appeal.",
+      "Implement explicit engagement triggers: Despite 210 engaged views, the channel received 0 comments and only 1 share; end Shorts with specific, debate-inducing questions rather than passive conclusions."
     ],
-    "next_week_14_topics": []
+    "next_week_14_topics": [
+      {
+        "pillar_id": "brain_psychology",
+        "working_title": "Why Your Brain Remembers Embarrassing Moments at 3 AM",
+        "hook_angle": "Relatable late-night overthinking mechanism explained through memory consolidation dynamics."
+      },
+      {
+        "pillar_id": "brain_psychology",
+        "working_title": "The Hidden Dopamine Trap Behind Infinite Scrolling",
+        "hook_angle": "Direct callout explaining how variable reward schedules trick your prefrontal cortex."
+      },
+      {
+        "pillar_id": "brain_psychology",
+        "working_title": "Why Fake Confidence Actually Fools Your Own Brain",
+        "hook_angle": "Neuro-hack hook showing how posture alters cortisol and testosterone balance."
+      },
+      {
+        "pillar_id": "brain_psychology",
+        "working_title": "The Deja Vu Glitch Inside Your Temporal Lobe",
+        "hook_angle": "Curiosity gap exploring why familiar sensations trigger a split-second memory delay."
+      },
+      {
+        "pillar_id": "brain_psychology",
+        "working_title": "How Silence Triggers your Brain's Threat Detector",
+        "hook_angle": "Counter-intuitive breakdown of why total quiet increases hypervigilance."
+      },
+      {
+        "pillar_id": "human_body",
+        "working_title": "How Sleep Deprivation Forces Brain Cells to Eat Themselves",
+        "hook_angle": "High-stakes biological warning focused on microglial phagocytosis during insomnia."
+      },
+      {
+        "pillar_id": "human_body",
+        "working_title": "What Sugar Does to Your Vagus Nerve in 20 Minutes",
+        "hook_angle": "Timeline-based breakdown of instant gut-brain inflammatory signalling."
+      },
+      {
+        "pillar_id": "human_body",
+        "working_title": "Why Sitting for 8 Hours Starves Your Vertebrae of Oxygen",
+        "hook_angle": "Anatomical shock hook targeting sedentary workers with fluid diffusion stats."
+      },
+      {
+        "pillar_id": "human_body",
+        "working_title": "How Extreme Cold Flushes Toxins from Your Lymph Nodes",
+        "hook_angle": "Visual explanation of vascular contraction pumping immune cells through the body."
+      },
+      {
+        "pillar_id": "space_universe",
+        "working_title": "What Happens inside the Event Horizon of a Rogue Black Hole",
+        "hook_angle": "Mind-bending physics visual explaining step-by-step gravitational spaghettification."
+      },
+      {
+        "pillar_id": "space_universe",
+        "working_title": "How NASA Listens to the Silent Roar of Deep Space",
+        "hook_angle": "Audio-driven hook transforming plasma wave sonifications into eerie soundscapes."
+      },
+      {
+        "pillar_id": "space_universe",
+        "working_title": "The Gravity Shield: How Jupiter Absorbs Asteroids Aimed at Earth",
+        "hook_angle": "Cosmic planetary defense angle illustrating gravitational redirection of killer comets."
+      },
+      {
+        "pillar_id": "strange_science",
+        "working_title": "The Zombie Fungus That Takes Control of Ant Brains",
+        "hook_angle": "Extreme visual curiosity showing parasitic Cordyceps hijacking motor neurons."
+      },
+      {
+        "pillar_id": "strange_science",
+        "working_title": "Why Blood Falls Bleeds Iron Deep Beneath Antarctic Ice",
+        "hook_angle": "Earth mystery hook unraveling subglacial microbial metabolism without oxygen."
+      }
+    ]
   },
   "free_tier_status": "HEALTHY_0_DOLLAR"
 }
