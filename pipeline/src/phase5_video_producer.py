@@ -332,8 +332,14 @@ def build_aligned_scene_beats(
         is_last = idx == len(pre_cta_words) - 1
 
         should_cut = False
+        is_opening_hook = len(beats) == 0
         if not is_last and remaining_time >= 2.8:
-            if elapsed >= target_len + 0.5:
+            if is_opening_hook:
+                if elapsed >= 3.1 or (elapsed >= 2.2 and ends_clause):
+                    should_cut = True
+            elif elapsed >= target_len + 0.5:
+                should_cut = True
+            elif elapsed >= max(3.4, target_len - 1.2) and ends_clause:
                 should_cut = True
             elif elapsed >= max(3.4, target_len - 1.2) and ends_clause:
                 should_cut = True

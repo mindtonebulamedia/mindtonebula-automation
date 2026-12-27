@@ -12,15 +12,15 @@
     {
       "id": "brain_psychology",
       "name": "Human Brain & Psychology",
-      "target_share": 0.35,
+      "target_share": 0.40,
       "weekly_slots": 5,
-      "cycle_20_slots": 7,
+      "cycle_20_slots": 8,
       "source_provider": "pubmed",
       "search_queries": [
-        "neuroscience cognitive bias decision making brain imaging",
+        "stress microglia brain immune cells behavior",
         "memory consolidation sleep hippocampus fMRI",
-        "perception optical illusion auditory brain processing",
-        "neuroplasticity emotion regulation amygdala prefrontal cortex"
+        "vagus nerve anxiety emotion brain regulation",
+        "cognitive bias decision making prefrontal cortex brain"
       ],
       "avoid_patterns": [
         "diagnostic advice",
@@ -31,15 +31,15 @@
     {
       "id": "human_body",
       "name": "Human Body Science",
-      "target_share": 0.30,
-      "weekly_slots": 4,
-      "cycle_20_slots": 6,
+      "target_share": 0.40,
+      "weekly_slots": 5,
+      "cycle_20_slots": 8,
       "source_provider": "pubmed",
       "search_queries": [
-        "human physiology circadian rhythm autonomic nervous system",
-        "human microbiome immune signaling gut brain axis",
-        "biomechanics muscle fascia cardiovascular adaptation",
-        "sensory biology thermoreception proprioception human"
+        "gut brain axis immune cells neuroinflammation",
+        "heart disease autonomic nervous system sleep brain",
+        "circadian rhythm sleep deprivation immune response",
+        "human microbiome vagus nerve mood signaling"
       ],
       "avoid_patterns": [
         "medical cure claims",
@@ -50,9 +50,9 @@
     {
       "id": "space_universe",
       "name": "Space & Universe",
-      "target_share": 0.20,
-      "weekly_slots": 3,
-      "cycle_20_slots": 4,
+      "target_share": 0.12,
+      "weekly_slots": 1,
+      "cycle_20_slots": 2,
       "source_provider": "nasa_and_openalex",
       "search_queries": [
         "exoplanet atmosphere JWST discovery",
@@ -67,9 +67,9 @@
     {
       "id": "strange_science",
       "name": "Strange Science & Discoveries",
-      "target_share": 0.15,
-      "weekly_slots": 2,
-      "cycle_20_slots": 3,
+      "target_share": 0.08,
+      "weekly_slots": 1,
+      "cycle_20_slots": 2,
       "source_provider": "openalex",
       "search_queries": [
         "quantum biology magnetoreception avian navigation",

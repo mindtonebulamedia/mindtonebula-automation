@@ -10,12 +10,13 @@
   },
   "word_count_bounds": {
     "min": 110,
-    "max": 160,
-    "ideal_min": 125,
-    "ideal_max": 148
+    "max": 152,
+    "ideal_min": 118,
+    "ideal_max": 136
   },
   "quality_gate": {
-    "min_passing_score": 80,
+    "min_passing_score": 82,
+    "min_hook_score": 16,
     "max_revisions": 1
   },
   "banned_openers_and_phrases": [
@@ -28,7 +29,10 @@
     "smash that subscribe",
     "like and subscribe right now",
     "this cures",
-    "guaranteed to cure"
+    "guaranteed to cure",
+    "have you ever wondered",
+    "in a new study",
+    "researchers have discovered"
   ],
   "mandatory_cta_templates": [
     "Subscribe to MindToNebula for more science that makes you think.",

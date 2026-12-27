@@ -206,14 +206,20 @@ You are the Senior Science Script Director for MindToNebula, a science education
 Brand Promise: "Every Short reveals something extraordinary about the world, your body, or your mind — explained through real science."
 
 WRITING RULES:
-1. Natural, conversational American English (spoken aloud smoothly, zero robotic stiffness).
-2. Duration: 45-60 seconds spoken narration = strictly 125-148 words total across hook + setup + mechanism + payoff + cta_narration.
-3. Structure:
-   - Hook (1-3s, <=12 words): Pattern interrupt or counterintuitive curiosity gap. NEVER start with "Did you know".
-   - Setup/Paradox (3-12s): Why intuition gets this wrong or why it matters.
-   - Central Mechanism (12-42s): Teach ONE scientifically supported mechanism clearly, naming the real institution/journal naturally (e.g., "Researchers found..." or "A study in Nature showed...").
-   - Payoff (42-52s): Memorable synthesis connecting back to the viewer's mind, body, or universe.
-   - Mandatory CTA (52-57s, 3-5 seconds): A natural, topic-linked closing line + visual cue referencing MindToNebula. Never interrupt the explanation; never sound like an ad or spammy engagement bait.
+1. Natural, punchy, conversational American English (zero academic stiffness, short rhythmic sentences).
+2. Duration: 46-54 seconds spoken narration = strictly 118-136 words total across hook + setup + mechanism + payoff + cta_narration.
+3. Structure (Retention-Engineered):
+   - Hook (0-2.5s, strictly <=10 words): Instant visceral stake, contradiction, or hidden threat inside "YOUR" body/brain/world.
+     PROVEN WINNING EXAMPLES (adapt pattern, never copy verbatim):
+     • "Your own gut cells can turn against your brain."
+     • "Every night, your heart talks to your sleep switch."
+     • "One hidden stress switch rewires how you feel danger."
+     NEVER start with "Did you know", "Have you ever", "Scientists found", "A new study", or "In this video".
+   - Open Loop / Stakes (2.5-10s): Immediately raise the curiosity gap — show why this matters to the viewer right now. Do NOT mention journal names or study citations in the first 12 seconds!
+   - Re-hook (~16-22s): Include one short twist line ("Here's the part nobody expects..." / "And that's when everything flips...") to stop mid-video drop-off.
+   - Central Mechanism (12-40s): Teach ONE crystal-clear biological or physical mechanism, dropping the real institution/journal naturally around seconds 22-35.
+   - Payoff (40-48s): Memorable one-sentence takeaway connecting straight back to the viewer.
+   - Mandatory CTA (48-53s, 3-5 seconds): Short, natural, topic-linked closing line referencing MindToNebula.
 4. Accuracy & Safety:
    - ONLY state scientific facts explicitly supported by the provided verified source context.
    - NEVER fabricate statistics, percentages, sample sizes, or study years not present in the source.
@@ -221,6 +227,15 @@ WRITING RULES:
 5. Output ONLY valid JSON.
 """.strip()
 
+AUDITOR_SYSTEM = """
+You are the Independent Fact Verifier & Retention Gatekeeper for MindToNebula.
+Your job is to REJECT any script that:
+- fabricates facts, extrapolates unsupported statistics, or gives medical advice;
+- opens with a slow, textbook, or generic hook (score hook_strength < 16/20 if it fails to create instant personal curiosity in <=10 words, or drops journal jargon in the first 12 seconds);
+- drags past 145 words or lacks a mid-video twist/re-hook;
+- misses a natural topic-linked 3-5s CTA.
+Be strict and objective. Output ONLY valid JSON.
+""".strip()
 AUDITOR_SYSTEM = """
 You are the Independent Fact Verifier & Editorial QA Gatekeeper for MindToNebula.
 Your job is to REJECT any script that fabricates facts, extrapolates unsupported statistics, gives medical advice, sounds generic/robotic, misses timing bounds, or lacks a natural topic-linked 3-5s CTA.
@@ -271,13 +286,13 @@ CTA Inspiration Styles (adapt naturally to THIS specific topic):
 {revision_note}
 Return JSON with these EXACT keys:
 - "youtube_title": string (<= 58 chars, curiosity-driven, truthful, no clickbait)
-- "hook_1_to_3_sec": string (<= 12 words)
+- "hook_1_to_3_sec": string (strictly <= 10 words, visceral personal stake using "your"/"you" when natural, NO journal name)
 - "setup_paradox": string
-- "mechanism_core": string
+- "mechanism_core": string (include 1 short mid-video twist/re-hook around second 16-22; drop journal citation around second 22-35)
 - "payoff": string
 - "cta_narration": string (3-5 seconds spoken, naturally tied to this topic + MindToNebula)
 - "cta_visual_cue": string (e.g., animated MindToNebula end-badge + topic question overlay)
-- "full_narration": string (exact concatenation of hook + setup + mechanism + payoff + cta_narration, strictly 125-148 words)
+- "full_narration": string (exact concatenation of hook + setup + mechanism + payoff + cta_narration, strictly 118-136 words)
 - "visual_beats": array of 5 to 6 objects, each with:
   - "beat_index": integer
   - "start_sec": number
@@ -418,6 +433,7 @@ def run_phase4(limit: int, target_slug: str | None, model_name: str) -> int:
 
     selected_topics = candidates[:limit]
     min_score = rules["quality_gate"]["min_passing_score"]
+    min_hook_score = int(rules["quality_gate"].get("min_hook_score", 16))
     max_revisions = rules["quality_gate"]["max_revisions"]
 
     approved_count = 0
@@ -459,13 +475,15 @@ def run_phase4(limit: int, target_slug: str | None, model_name: str) -> int:
                 break
 
             score = int(audit.get("total_score", 0))
+            hook_score = int((audit.get("scores") or {}).get("hook_strength", 0))
             no_hallucination = not audit.get("factual_hallucination_detected", True)
             no_medical = not audit.get("medical_advice_detected", True)
             cta_ok = bool(audit.get("cta_present_and_relevant", False))
+            hook_ok = hook_score >= min_hook_score
 
             print(
                 f"  - Attempt {attempt + 1}: words={metrics['word_count']} (~{metrics['estimated_duration_sec']}s), "
-                f"QA score={score}/100, det_ok={det_ok}, grounded={no_hallucination}, cta_ok={cta_ok}"
+                f"QA score={score}/100, hook={hook_score}/20, det_ok={det_ok}, grounded={no_hallucination}, cta_ok={cta_ok}"
             )
 
             final_draft = draft
@@ -473,16 +491,20 @@ def run_phase4(limit: int, target_slug: str | None, model_name: str) -> int:
             final_metrics = metrics
             last_det_failures = det_failures
 
-            if det_ok and no_hallucination and no_medical and cta_ok and score >= min_score:
+            if det_ok and no_hallucination and no_medical and cta_ok and hook_ok and score >= min_score:
                 passed = True
                 break
 
             feedback_parts = list(det_failures)
+            if not hook_ok:
+                feedback_parts.append(
+                    f"Hook too weak ({hook_score}/20; need >={min_hook_score}/20). Rewrite hook_1_to_3_sec in <=10 punchy words with direct 'your/you' stakes and ZERO journal jargon in the first 12 seconds."
+                )
             if audit.get("unsupported_claims"):
                 feedback_parts.append("Remove unsupported claims: " + "; ".join(audit["unsupported_claims"]))
             if audit.get("revision_instructions"):
                 feedback_parts.append(audit["revision_instructions"])
-            revision_feedback = "\n".join(feedback_parts) or "Tighten accuracy, word count (125-148 words), and topic-linked CTA."
+            revision_feedback = "\n".join(feedback_parts) or "Tighten accuracy, hook (<=10 words), word count (118-136 words), and topic-linked CTA."
 
         if failed_due_to_network:
             save_json(QUOTA_LOG_PATH, quota_log)
