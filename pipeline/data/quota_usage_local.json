@@ -1545,6 +1545,339 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:26:55.595152+00:00",
+      "phase": "phase_long_video",
+      "step": "plan_research_queries",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 99,
+      "output_tokens": 45,
+      "total_tokens": 144
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:28:10.291318+00:00",
+      "phase": "phase_long_video",
+      "step": "generate_long_script",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1921,
+      "output_tokens": 1931,
+      "total_tokens": 3852
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:30:17.336258+00:00",
+      "phase": "phase_long_video",
+      "step": "generate_long_script",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1921,
+      "output_tokens": 1920,
+      "total_tokens": 3841
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:07.504163+00:00",
+      "phase": "phase_long_video",
+      "step": "plan_visuals_0",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1031,
+      "output_tokens": 1115,
+      "total_tokens": 2146
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:10.422364+00:00",
+      "phase": "phase_long_video",
+      "step": "plan_visuals_18",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1030,
+      "output_tokens": 990,
+      "total_tokens": 2020
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:17.078922+00:00",
+      "phase": "phase_long_video",
+      "step": "plan_visuals_36",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 555,
+      "output_tokens": 441,
+      "total_tokens": 996
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:19.016879+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:22.045325+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:24.048316+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:25.773150+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:27.995225+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:29.959565+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:31.567790+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:34.504032+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:36.443373+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:38.121630+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:40.177715+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:42.639034+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:44.310918+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:46.351698+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:48.615847+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:50.353621+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:52.446501+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:54.683096+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:56.371251+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:36:58.784560+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:37:03.213818+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:37:04.928088+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:37:07.488058+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:37:09.601718+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:37:11.379050+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:37:14.556878+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:39:58.761473+00:00",
+      "phase": "phase_long_video",
+      "step": "ai_image_cf_long",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:40:00.899738+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:40:05.902029+00:00",
+      "phase": "phase_long_video",
+      "step": "youtube_long_video_insert",
+      "model": "youtube_data_api_v3",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "details": "how-peaceful-gut-cells-turn-against-the-brain -> e0Hu1rfObHs"
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:40:08.796264+00:00",
+      "phase": "phase_long_video",
+      "step": "youtube_thumbnail_set",
+      "model": "youtube_data_api_v3",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "details": "e0Hu1rfObHs"
+    },
+    {
+      "timestamp_utc": "2026-12-27T04:40:11.862204+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

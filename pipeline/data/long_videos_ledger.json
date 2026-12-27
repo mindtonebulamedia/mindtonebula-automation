@@ -1,5 +1,33 @@
 {
   "schema_version": "1.0",
   "brand": "MindToNebula",
-  "long_videos": []
+  "long_videos": [
+    {
+      "created_at_utc": "2026-12-27T04:40:08.797644+00:00",
+      "topic_slug": "how-peaceful-gut-cells-turn-against-the-brain",
+      "youtube_title": "How Peaceful Gut Cells Turn Against the Brain",
+      "youtube_video_id": "e0Hu1rfObHs",
+      "youtube_url": "https://www.youtube.com/watch?v=e0Hu1rfObHs",
+      "publish_at_utc": "2026-12-27T17:00:00Z",
+      "source_mode": "manual",
+      "source_short_id": "5B3v1zb_H88",
+      "seed_topic": "How Peaceful Gut Cells Turn Against the Brain",
+      "stats_summary": "Manual selection: How Peaceful Gut Cells Turn Against the Brain",
+      "duration_sec": 529.3,
+      "word_count": 1254,
+      "hybrid_assets": {
+        "ai": 26,
+        "stock": 18,
+        "procedural": 0
+      },
+      "sources": [
+        "PMID:37258450",
+        "PMID:37422929",
+        "PMID:35017199",
+        "PMID:16469272",
+        "PMID:37562886",
+        "PMID:21769117"
+      ]
+    }
+  ]
 }
