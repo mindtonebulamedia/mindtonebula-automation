@@ -1262,7 +1262,7 @@
         "unknown",
         "vigilance"
       ],
-      "status": "approved_for_scripting",
+      "status": "script_approved",
       "created_at": "2026-12-26T18:07:55.490204+00:00"
     },
     {
@@ -1348,6 +1348,54 @@
       ],
       "status": "approved_for_scripting",
       "created_at": "2026-12-28T16:43:44.625737+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-waves-sync-up-while-you-sleep",
+      "pillar_id": "brain_psychology",
+      "title_working": "How Your Brain Waves Sync Up While You Sleep",
+      "hook_1_to_3_sec": "Deep sleep isn't just rest—it's a precise neural symphony, and when the beat drops, memory fades.",
+      "central_concept": "Memory consolidation during sleep relies on the precise synchronization, or coupling, of slow oscillations, theta bursts, and sleep spindles in the brain. When these distinct brain rhythms misalign—linked to biological markers like tau and amyloid burden—it predicts accelerated cognitive decline.",
+      "visual_metaphor": "An animation of glowing brain waves (slow, rolling waves) locking in sync with fast ripples (spindles and theta bursts) like gears clicking together, which then progressively fall out of sync as a clock ticks forward.",
+      "cta_angle": "What other hidden patterns is your brain running while you dream? Let us know in the comments.",
+      "source_id": "PMID:40175177",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40175177/",
+      "source_institution": "Science bulletin",
+      "concept_tokens": [
+        "accelerated",
+        "amyloid",
+        "biological",
+        "burden",
+        "bursts",
+        "cognitive",
+        "consolidation",
+        "coupling",
+        "decline",
+        "distinct",
+        "during",
+        "like",
+        "linked",
+        "markers",
+        "memory",
+        "misalign",
+        "oscillations",
+        "precise",
+        "predicts",
+        "relies",
+        "rhythms",
+        "sleep",
+        "slow",
+        "spindles",
+        "sync",
+        "synchronization",
+        "tau",
+        "these",
+        "theta",
+        "waves",
+        "while",
+        "you"
+      ],
+      "status": "approved_for_scripting",
+      "created_at": "2026-12-28T22:33:12.970037+00:00"
     }
   ]
 }

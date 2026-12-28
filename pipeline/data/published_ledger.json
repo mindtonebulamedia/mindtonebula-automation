@@ -144,6 +144,19 @@
       "scheduled_publish_at_utc": "2026-12-27T17:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-26T22:34:17.382932+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-fears-the-unknown-more-than-danger",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:32958570",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32958570/",
+      "youtube_video_id": "yfP9JWs1BxE",
+      "youtube_url": "https://www.youtube.com/shorts/yfP9JWs1BxE",
+      "youtube_title": "Why Your Brain Fears the Unknown More Than Danger",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-28T23:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-28T22:42:25.077754+00:00"
     }
   ]
 }

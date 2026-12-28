@@ -291,6 +291,16 @@
       "source_url": "https://doi.org/10.1029/2020sw002641",
       "publication_date": "2021",
       "verified_at": "2026-12-28T16:43:44.625737+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-waves-sync-up-while-you-sleep",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:40175177",
+      "source_type": "NIH PubMed",
+      "source_institution": "Science bulletin",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40175177/",
+      "publication_date": "2025",
+      "verified_at": "2026-12-28T22:33:12.970037+00:00"
     }
   ]
 }

@@ -1095,6 +1095,58 @@
       "youtube_url": "https://www.youtube.com/shorts/oOSmuiNOEqk",
       "scheduled_publish_at_utc": "2026-12-27T17:30:00Z",
       "uploaded_at_utc": "2026-12-26T22:34:17.382932+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-fears-the-unknown-more-than-danger",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:32958570",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32958570/",
+      "video_path": "output/videos/why-your-brain-fears-the-unknown-more-than-danger.mp4",
+      "youtube_title": "Why Your Brain Fears the Unknown More Than Danger",
+      "youtube_description": "Discover why your brain fears uncertainty more than actual danger and how frontocortical regions drive hyper-vigilance. Source: https://pubmed.ncbi.nlm.nih.gov/32958570/ Subscribe to MindToNebula for more science that makes you think. #BrainScience #Neuroscience #Psychology #Anxiety #MindToNebula",
+      "youtube_tags": [
+        "brain science",
+        "neuroscience",
+        "extended amygdala",
+        "frontocortical",
+        "psychology",
+        "uncertainty",
+        "anxiety neurobiology",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "AI Science Visual (FLUX.1)",
+        "Pixabay Video (#187914)"
+      ],
+      "used_media_uids": [
+        "ai_cf:4ac19dba734c",
+        "ai_cf:ac2ebb77c110",
+        "ai_cf:7b929158b23d",
+        "ai_cf:17f6340aa128",
+        "ai_cf:561099f46fb0",
+        "ai_cf:8c8bc35ac0f8",
+        "ai_cf:afaadb810e67",
+        "pixabay:187914"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 15126023,
+        "duration_sec": 46.07,
+        "resolution": "1080x1920",
+        "scene_count": 8,
+        "unique_stock_clips": 8,
+        "ai_generated_scenes": 7,
+        "mean_volume_db": -14.8,
+        "cta_start_sec": 39.6,
+        "cta_duration_sec": 6.47,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-28T22:42:19.770655+00:00",
+      "youtube_video_id": "yfP9JWs1BxE",
+      "youtube_url": "https://www.youtube.com/shorts/yfP9JWs1BxE",
+      "scheduled_publish_at_utc": "2026-12-28T23:30:00Z",
+      "uploaded_at_utc": "2026-12-28T22:42:25.077754+00:00"
     }
   ]
 }
