@@ -1217,7 +1217,7 @@
         "these",
         "unlike"
       ],
-      "status": "approved_for_scripting",
+      "status": "rejected_in_qa",
       "created_at": "2026-12-26T17:54:42.390226+00:00"
     },
     {
@@ -1308,6 +1308,46 @@
       ],
       "status": "approved_for_scripting",
       "created_at": "2026-12-26T22:28:46.961370+00:00"
+    },
+    {
+      "topic_slug": "earth-s-invisible-shield-against-solar-storms",
+      "pillar_id": "space_universe",
+      "title_working": "Earth's Invisible Shield Against Solar Storms",
+      "hook_1_to_3_sec": "Every second, invisible particles from the Sun slam into Earth's magnetic field—and scientists track the shockwaves using a single number.",
+      "central_concept": "The Kp index measures geomagnetic activity on a scale from 0 to 9 by quantifying disturbances in Earth's magnetic field caused by solar wind interaction, helping us monitor space weather and potential grid disruptions.",
+      "visual_metaphor": "An animation of glowing solar wind particles crashing against Earth's glowing, distorted magnetosphere, with a fluctuating 0-to-9 index meter overlaid on the screen.",
+      "cta_angle": "Have you ever checked the space weather forecast? Let us know below.",
+      "source_id": "DOI:10.1029/2020sw002641",
+      "source_url": "https://doi.org/10.1029/2020sw002641",
+      "source_institution": "Space Weather",
+      "concept_tokens": [
+        "activity",
+        "against",
+        "caused",
+        "disruptions",
+        "disturbances",
+        "earth",
+        "field",
+        "geomagnetic",
+        "grid",
+        "helping",
+        "index",
+        "interaction",
+        "invisible",
+        "magnetic",
+        "measures",
+        "monitor",
+        "potential",
+        "quantifying",
+        "scale",
+        "shield",
+        "solar",
+        "storms",
+        "weather",
+        "wind"
+      ],
+      "status": "approved_for_scripting",
+      "created_at": "2026-12-28T16:43:44.625737+00:00"
     }
   ]
 }

@@ -281,6 +281,16 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/30089765/",
       "publication_date": "2019",
       "verified_at": "2026-12-26T22:28:46.961370+00:00"
+    },
+    {
+      "topic_slug": "earth-s-invisible-shield-against-solar-storms",
+      "pillar_id": "space_universe",
+      "source_id": "DOI:10.1029/2020sw002641",
+      "source_type": "OpenAlex Peer-Reviewed",
+      "source_institution": "Space Weather",
+      "source_url": "https://doi.org/10.1029/2020sw002641",
+      "publication_date": "2021",
+      "verified_at": "2026-12-28T16:43:44.625737+00:00"
     }
   ]
 }

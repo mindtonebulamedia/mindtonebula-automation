@@ -1,5 +1,33 @@
 {
   "schema_version": "1.0",
   "brand": "MindToNebula",
-  "rejected": []
+  "rejected": [
+    {
+      "topic_slug": "how-cosmic-radiation-shreds-human-dna-in-deep-space",
+      "source_id": "DOI:10.1007/978-3-031-18810-7_10",
+      "deterministic_failures": [],
+      "audit_result": {
+        "factual_hallucination_detected": true,
+        "unsupported_claims": [
+          "The specific detail that space radiation consists of 'heavy atomic nuclei moving near the speed of light' is not stated in the provided source abstract, which only broadly mentions the origin and characterization of space radiation."
+        ],
+        "medical_advice_detected": false,
+        "cta_present_and_relevant": true,
+        "scores": {
+          "hook_strength": 16,
+          "scientific_accuracy": 14,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 17,
+          "cta_quality": 18
+        },
+        "total_score": 83,
+        "revision_instructions": "Tighten the scientific accuracy by grounding the description of space radiation directly in what the cited text details (e.g., unique biomolecular impacts that differ from terrestrial radiation exposure), or ensure specific physical definitions like HZE ions/heavy atomic nuclei are explicitly supported by the source."
+      },
+      "metrics": {
+        "word_count": 129,
+        "estimated_duration_sec": 49.9
+      },
+      "rejected_at": "2026-12-28T16:49:33.704068+00:00"
+    }
+  ]
 }
