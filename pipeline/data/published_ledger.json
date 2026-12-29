@@ -157,6 +157,19 @@
       "scheduled_publish_at_utc": "2026-12-28T23:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-28T22:42:25.077754+00:00"
+    },
+    {
+      "topic_slug": "what-night-shifts-do-to-your-heart-s-rhythm",
+      "pillar_id": "human_body",
+      "source_id": "PMID:30089765",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30089765/",
+      "youtube_video_id": "_pb_v50qLSY",
+      "youtube_url": "https://www.youtube.com/shorts/_pb_v50qLSY",
+      "youtube_title": "What Night Shifts Do to Your Heart's Rhythm",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-29T23:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-29T22:34:20.223713+00:00"
     }
   ]
 }

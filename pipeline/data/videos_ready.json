@@ -1147,6 +1147,66 @@
       "youtube_url": "https://www.youtube.com/shorts/yfP9JWs1BxE",
       "scheduled_publish_at_utc": "2026-12-28T23:30:00Z",
       "uploaded_at_utc": "2026-12-28T22:42:25.077754+00:00"
+    },
+    {
+      "topic_slug": "what-night-shifts-do-to-your-heart-s-rhythm",
+      "pillar_id": "human_body",
+      "source_id": "PMID:30089765",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30089765/",
+      "video_path": "output/videos/what-night-shifts-do-to-your-heart-s-rhythm.mp4",
+      "youtube_title": "What Night Shifts Do to Your Heart's Rhythm",
+      "youtube_description": "Pulling night shifts does far more than make you sleepy—it fundamentally alters your heart's autonomic balance. Groundbreaking research shows how displaced sleep and activity clash with your endogenous circadian clock to disrupt cardiac control. \n\nVerified Scientific Source: Industrial Health (PMID: 30089765) https://pubmed.ncbi.nlm.nih.gov/30089765/\n\nSubscribe to MindToNebula for real science explained simply.\n\n#HeartHealth #CircadianRhythm #HumanBiology #ScienceShorts #MindToNebula",
+      "youtube_tags": [
+        "heart rate variability",
+        "night shift health",
+        "circadian rhythm",
+        "cardiac autonomic activity",
+        "sleep science",
+        "human biology",
+        "heart rhythm",
+        "shift work",
+        "MindToNebula",
+        "science shorts"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "AI Science Visual (FLUX.1)",
+        "Pixabay Video (#22139)",
+        "Pixabay Video (#362487)",
+        "Pixabay Video (#4167)",
+        "Pixabay Video (#4172)",
+        "Pixabay Video (#4213)",
+        "Pixabay Video (#57691)"
+      ],
+      "used_media_uids": [
+        "pixabay:4167",
+        "pixabay:57691",
+        "pixabay:22139",
+        "ai_cf:c3a75d71f694",
+        "ai_cf:2d39643493c6",
+        "pixabay:4213",
+        "pixabay:362487",
+        "pixabay:4172",
+        "ai_cf:c8b8eb36ed31"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 13652163,
+        "duration_sec": 46.97,
+        "resolution": "1080x1920",
+        "scene_count": 9,
+        "unique_stock_clips": 9,
+        "ai_generated_scenes": 3,
+        "mean_volume_db": -14.9,
+        "cta_start_sec": 40.56,
+        "cta_duration_sec": 6.41,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-29T22:34:15.711850+00:00",
+      "youtube_video_id": "_pb_v50qLSY",
+      "youtube_url": "https://www.youtube.com/shorts/_pb_v50qLSY",
+      "scheduled_publish_at_utc": "2026-12-29T23:30:00Z",
+      "uploaded_at_utc": "2026-12-29T22:34:20.223713+00:00"
     }
   ]
 }

@@ -2509,6 +2509,110 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:29:23.403936+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.8-flash",
+      "prompt_tokens": 786,
+      "output_tokens": 239,
+      "total_tokens": 3106
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:30:14.464072+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.8-flash",
+      "prompt_tokens": 741,
+      "output_tokens": 206,
+      "total_tokens": 1834
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:30:50.083936+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-3.8-flash",
+      "prompt_tokens": 1672,
+      "output_tokens": 1564,
+      "total_tokens": 7171
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:31:13.344281+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.8-flash",
+      "prompt_tokens": 961,
+      "output_tokens": 138,
+      "total_tokens": 1743
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:31:55.231394+00:00",
+      "phase": "phase5_video_producer",
+      "step": "plan_scene_queries",
+      "model": "gemini-3.8-flash",
+      "prompt_tokens": 553,
+      "output_tokens": 499,
+      "total_tokens": 2714
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:32:20.081247+00:00",
+      "phase": "phase5_video_producer",
+      "step": "rerank_scene_clips",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 4104,
+      "output_tokens": 54,
+      "total_tokens": 7300
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:32:25.121637+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:32:26.947703+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:32:29.104216+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:34:18.402638+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:34:20.221564+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded what-night-shifts-do-to-your-heart-s-rhythm -> _pb_v50qLSY"
+    },
+    {
+      "timestamp_utc": "2026-12-29T22:34:22.888705+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

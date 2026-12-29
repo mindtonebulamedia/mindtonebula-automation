@@ -1908,6 +1908,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-28T22:37:45.808745+00:00"
+    },
+    {
+      "topic_slug": "what-night-shifts-do-to-your-heart-s-rhythm",
+      "pillar_id": "human_body",
+      "source_id": "PMID:30089765",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30089765/",
+      "source_institution": "Industrial health",
+      "youtube_title": "What Night Shifts Do to Your Heart's Rhythm",
+      "hook_1_to_3_sec": "Working all night scrambles your heart's internal control signals.",
+      "setup_paradox": "Most people assume midnight fatigue is just in your head, but deep inside your chest, an invisible conflict begins.",
+      "mechanism_core": "Here's the part nobody expects. Your heart rate and heart rate variability naturally follow an internal circadian master clock. But when you stay awake all night, displaced sleep and shifted physical activity clash directly against that biological rhythm. Research published in Industrial Health reveals that flipping your routine alters cardiac autonomic control, disrupting the nervous system signals that dynamically regulate your heart.",
+      "payoff": "Your heart isn't just physically exhausted; its autonomic timing network is knocked completely out of sync.",
+      "cta_narration": "Have you ever felt that brutal night shift toll? Share your experience below, and follow MindToNebula.",
+      "cta_visual_cue": "Cyan pulse logo of MindToNebula centers on screen with animated comment prompt: 'Felt the night shift strain?'",
+      "full_narration": "Working all night scrambles your heart's internal control signals. Most people assume midnight fatigue is just in your head, but deep inside your chest, an invisible conflict begins. Here's the part nobody expects. Your heart rate and heart rate variability naturally follow an internal circadian master clock. But when you stay awake all night, displaced sleep and shifted physical activity clash directly against that biological rhythm. Research published in Industrial Health reveals that flipping your routine alters cardiac autonomic control, disrupting the nervous system signals that dynamically regulate your heart. Your heart isn't just physically exhausted; its autonomic timing network is knocked completely out of sync. Have you ever felt that brutal night shift toll? Share your experience below, and follow MindToNebula.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "narration_segment": "Working all night scrambles your heart's internal control signals.",
+          "caption_text": "Working all night scrambles your heart.",
+          "visual_prompt": "Vertical 9:16 animation. Dark navy #0A0F1E background. A glowing holographic human silhouette with a luminous neon heart pulsing in electrical amber #F59E0B. Sudden erratic electrical interference flickers across the chest cavity.",
+          "citation_badge": ""
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3.0,
+          "end_sec": 10.5,
+          "narration_segment": "Most people assume midnight fatigue is just in your head, but deep inside your chest, an invisible conflict begins.",
+          "caption_text": "An invisible conflict begins inside.",
+          "visual_prompt": "Cinematic zoom-in from the glowing brain down into the chest. Neon cyan #38BDF8 neural tracts run down toward cardiac tissue, where competing pulse waves begin colliding in sharp visual dissonance.",
+          "citation_badge": ""
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 10.5,
+          "end_sec": 22.0,
+          "narration_segment": "Here's the part nobody expects. Your heart rate and heart rate variability naturally follow an internal circadian master clock.",
+          "caption_text": "Your heart obeys a circadian clock.",
+          "visual_prompt": "Split motion graphic. On the left, a rhythmic circadian clock dial revolves smoothly in golden amber #F59E0B, sending steady sinusoidal rhythm waves across an EKG monitor trace.",
+          "citation_badge": ""
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 22.0,
+          "end_sec": 37.5,
+          "narration_segment": "But when you stay awake all night, displaced sleep and shifted physical activity clash directly against that biological rhythm. Research published in Industrial Health reveals that flipping your routine alters cardiac autonomic control, disrupting the nervous system signals that dynamically regulate your heart.",
+          "caption_text": "Flipping sleep alters autonomic control.",
+          "visual_prompt": "Visual shifts to night shift mode. Physical motion icons and inverted daytime sleep cycles collide against the circadian pulse. Waveforms turn chaotic with jagged cyan #38BDF8 spikes over the autonomic nerve pathways leading to the heart.",
+          "citation_badge": "Source: Industrial Health (PMID: 30089765)"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 37.5,
+          "end_sec": 47.5,
+          "narration_segment": "Your heart isn't just physically exhausted; its autonomic timing network is knocked completely out of sync.",
+          "caption_text": "Timing knocked completely out of sync.",
+          "visual_prompt": "Full view of the heart illuminated in alternating tension pulses of red-amber and desaturated cyan, showing desynchronized heart rate variability waveforms drifting completely apart.",
+          "citation_badge": "Source: Industrial Health (PMID: 30089765)"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 47.5,
+          "end_sec": 53.0,
+          "narration_segment": "Have you ever felt that brutal night shift toll? Share your experience below, and follow MindToNebula.",
+          "caption_text": "Share below & follow MindToNebula.",
+          "visual_prompt": "Sleek dark navy #0A0F1E outro screen featuring a pulsing glowing MindToNebula cyan brand badge, clean typography prompt asking 'Ever worked the graveyard shift?', and animated follow icon.",
+          "citation_badge": ""
+        }
+      ],
+      "youtube_description": "Pulling night shifts does far more than make you sleepy—it fundamentally alters your heart's autonomic balance. Groundbreaking research shows how displaced sleep and activity clash with your endogenous circadian clock to disrupt cardiac control. \n\nVerified Scientific Source: Industrial Health (PMID: 30089765) https://pubmed.ncbi.nlm.nih.gov/30089765/\n\nSubscribe to MindToNebula for real science explained simply.\n\n#HeartHealth #CircadianRhythm #HumanBiology #ScienceShorts #MindToNebula",
+      "youtube_tags": [
+        "heart rate variability",
+        "night shift health",
+        "circadian rhythm",
+        "cardiac autonomic activity",
+        "sleep science",
+        "human biology",
+        "heart rhythm",
+        "shift work",
+        "MindToNebula",
+        "science shorts"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 122,
+        "estimated_duration_sec": 47.2,
+        "qa_score": 93,
+        "scores_breakdown": {
+          "hook_strength": 18,
+          "scientific_accuracy": 19,
+          "storytelling_clarity": 19,
+          "pacing_and_visual_fit": 18,
+          "cta_quality": 19
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-29T22:31:13.344370+00:00"
     }
   ]
 }
