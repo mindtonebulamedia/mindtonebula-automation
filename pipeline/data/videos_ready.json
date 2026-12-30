@@ -1207,6 +1207,66 @@
       "youtube_url": "https://www.youtube.com/shorts/_pb_v50qLSY",
       "scheduled_publish_at_utc": "2026-12-29T23:30:00Z",
       "uploaded_at_utc": "2026-12-29T22:34:20.223713+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-waves-sync-up-while-you-sleep",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:40175177",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40175177/",
+      "video_path": "output/videos/how-your-brain-waves-sync-up-while-you-sleep.mp4",
+      "youtube_title": "How Your Brain Waves Sync Up While You Sleep",
+      "youtube_description": "Discover how the precise synchronization of slow oscillations, theta bursts, and sleep spindles during deep sleep protects memory and why rhythm disruption predicts cognitive decline. Read the study in Science Bulletin: https://pubmed.ncbi.nlm.nih.gov/40175177/ for more details. Subscribe to MindToNebula for real science explained clearly. #BrainScience #SleepScience #Neuroscience #AlzheimersResearch #MindToNebula",
+      "youtube_tags": [
+        "brain waves",
+        "sleep science",
+        "memory consolidation",
+        "neuroscience",
+        "sleep spindles",
+        "cognitive decline",
+        "brain health",
+        "science bulletin",
+        "mindtonebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "AI Science Visual (FLUX.1)",
+        "Pixabay Video (#17075)",
+        "Pixabay Video (#22102)",
+        "Pixabay Video (#37837)",
+        "Wikimedia (CC BY 4.0)",
+        "Wikimedia (CC BY-SA 2.0)",
+        "Wikimedia (CC BY-SA 4.0)"
+      ],
+      "used_media_uids": [
+        "wiki:1e86dac7bf",
+        "pixabay:17075",
+        "ai_cf:c65922ea93ff",
+        "ai_cf:300a9352eb8d",
+        "ai_cf:01c04369d91c",
+        "wiki:8c136a17aa",
+        "wiki:66bc40d479",
+        "ai_cf:30e1d59cc808",
+        "pixabay:22102",
+        "pixabay:37837"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 14059441,
+        "duration_sec": 56.6,
+        "resolution": "1080x1920",
+        "scene_count": 10,
+        "unique_stock_clips": 10,
+        "ai_generated_scenes": 4,
+        "mean_volume_db": -14.7,
+        "cta_start_sec": 49.78,
+        "cta_duration_sec": 6.82,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-30T22:42:53.295308+00:00",
+      "youtube_video_id": "UMyiSvCIo24",
+      "youtube_url": "https://www.youtube.com/shorts/UMyiSvCIo24",
+      "scheduled_publish_at_utc": "2026-12-30T23:30:00Z",
+      "uploaded_at_utc": "2026-12-30T22:42:58.354341+00:00"
     }
   ]
 }

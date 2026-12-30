@@ -170,6 +170,19 @@
       "scheduled_publish_at_utc": "2026-12-29T23:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-29T22:34:20.223713+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-waves-sync-up-while-you-sleep",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:40175177",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40175177/",
+      "youtube_video_id": "UMyiSvCIo24",
+      "youtube_url": "https://www.youtube.com/shorts/UMyiSvCIo24",
+      "youtube_title": "How Your Brain Waves Sync Up While You Sleep",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-30T23:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-30T22:42:58.354341+00:00"
     }
   ]
 }

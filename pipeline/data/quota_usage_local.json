@@ -2667,6 +2667,128 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:34:23.486534+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 703,
+      "output_tokens": 238,
+      "total_tokens": 1818
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:36:00.543631+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1763,
+      "output_tokens": 1404,
+      "total_tokens": 3167
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:36:25.116262+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 999,
+      "output_tokens": 238,
+      "total_tokens": 1897
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:38:04.737589+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_revision",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1925,
+      "output_tokens": 1354,
+      "total_tokens": 3279
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:38:22.818620+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 1040,
+      "output_tokens": 138,
+      "total_tokens": 2204
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:39:38.167684+00:00",
+      "phase": "phase5_video_producer",
+      "step": "plan_scene_queries",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 595,
+      "output_tokens": 688,
+      "total_tokens": 4222
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:41:21.583646+00:00",
+      "phase": "phase5_video_producer",
+      "step": "rerank_scene_clips",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 3983,
+      "output_tokens": 82,
+      "total_tokens": 4065
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:41:23.998848+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:41:25.435957+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:41:27.490921+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:41:29.272673+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:42:55.810099+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:42:58.352658+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded how-your-brain-waves-sync-up-while-you-sleep -> UMyiSvCIo24"
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:43:01.310287+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }
