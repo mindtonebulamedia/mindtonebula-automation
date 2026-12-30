@@ -102,7 +102,7 @@ def call_gemini_json(
         http_options=types.HttpOptions(timeout=45_000),
     )
     env_fallbacks = [m.strip() for m in os.getenv("GEMINI_FALLBACK_MODELS", "").split(",") if m.strip()]
-    defaults = env_fallbacks or ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+    defaults = env_fallbacks or ["gemini-helium", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-4-hydrogen"]
     models_to_try = list(dict.fromkeys([model_name, *defaults]))
     unavailable_models: set[str] = set()
 
@@ -143,6 +143,44 @@ def call_gemini_json(
                     raise
                 last_error = exc
                 continue
+
+    # Cross-provider $0 safety net: only invoked if ALL Gemini models fail all 3 rounds
+    cf_account = os.getenv("CLOUDFLARE_ACCOUNT_ID", "").strip()
+    cf_token = os.getenv("CLOUDFLARE_API_TOKEN", "").strip()
+    if cf_account and cf_token:
+        try:
+            print("  ~ All Gemini models busy; trying Cloudflare Llama-3.3-70B backup...")
+            cf_model = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+            cf_url = f"https://api.cloudflare.com/client/v4/accounts/{cf_account}/ai/run/{cf_model}"
+            cf_resp = requests.post(
+                cf_url,
+                headers={"Authorization": f"Bearer {cf_token}", "Content-Type": "application/json"},
+                json={
+                    "messages": [
+                        {"role": "system", "content": system_instruction + "\nRespond with valid JSON ONLY (no markdown fences)."},
+                        {"role": "user", "content": prompt},
+                    ],
+                    "response_format": {"type": "json_object"},
+                    "stream": False,
+                },
+                timeout=60,
+            )
+            if cf_resp.ok:
+                raw_result = (cf_resp.json().get("result") or {}).get("response")
+                if isinstance(raw_result, dict):
+                    parsed_cf = raw_result
+                else:
+                    clean_txt = str(raw_result or "").strip()
+                    clean_txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", clean_txt, flags=re.IGNORECASE).strip()
+                    parsed_cf = json.loads(clean_txt)
+                if isinstance(parsed_cf, dict):
+                    log_quota_event(quota_log, cf_model, step_name, None)
+                    print(f"  + Cloudflare backup succeeded ({cf_model})!")
+                    return parsed_cf, cf_model
+            else:
+                print(f"  ~ Cloudflare backup failed ({cf_resp.status_code}).")
+        except Exception as cf_exc:
+            print(f"  ~ Cloudflare backup error: {cf_exc}")
 
     raise RuntimeError(f"All free-tier Gemini models unavailable: {last_error}")
 

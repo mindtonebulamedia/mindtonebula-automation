@@ -217,7 +217,7 @@ def call_gemini_json(prompt: str, step_name: str, max_rounds: int = 3) -> Any | 
     client = genai.Client(api_key=api_key, http_options=types.HttpOptions(timeout=45_000))
     primary = os.getenv("GEMINI_MODEL", "gemini-3.6-flash").strip() or "gemini-3.6-flash"
     env_fb = [m.strip() for m in os.getenv("GEMINI_FALLBACK_MODELS", "").split(",") if m.strip()]
-    defaults = env_fb or ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-4-hydrogen"]
+    defaults = env_fb or ["gemini-helium", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-4-hydrogen"]
     models_to_try = list(dict.fromkeys([primary, *defaults]))
     unavailable: set[str] = set()
 
