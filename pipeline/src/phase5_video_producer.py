@@ -117,7 +117,7 @@ def _call_gemini_json_with_fallback(prompt: str, step_name: str) -> Any | None:
     )
     primary = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen").strip() or "gemini-4-hydrogen"
     env_fallbacks = [m.strip() for m in os.getenv("GEMINI_FALLBACK_MODELS", "").split(",") if m.strip()]
-    defaults = env_fallbacks or ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+    defaults = env_fallbacks or ["gemini-helium", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-4-hydrogen"]
     models_to_try = list(dict.fromkeys([primary, *defaults]))
     unavailable: set[str] = set()
 
