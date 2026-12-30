@@ -28,6 +28,34 @@
         "estimated_duration_sec": 49.9
       },
       "rejected_at": "2026-12-28T16:49:33.704068+00:00"
+    },
+    {
+      "topic_slug": "earth-s-invisible-shield-against-solar-storms",
+      "source_id": "DOI:10.1029/2020sw002641",
+      "deterministic_failures": [],
+      "audit_result": {
+        "factual_hallucination_detected": true,
+        "unsupported_claims": [
+          "Claiming near real-time Kp tracking monitors shifts 'before solar particles reach us' is scientifically inaccurate and unsupported; Kp nowcasting measures geomagnetic activity occurring at Earth in near real-time, not prior to particle arrival.",
+          "The claim that the Kp index measures on a 'scale from zero to nine' is not contained in the provided source text."
+        ],
+        "medical_advice_detected": false,
+        "cta_present_and_relevant": true,
+        "scores": {
+          "hook_strength": 15,
+          "scientific_accuracy": 10,
+          "storytelling_clarity": 16,
+          "pacing_and_visual_fit": 15,
+          "cta_quality": 16
+        },
+        "total_score": 72,
+        "revision_instructions": "1. Remove the inaccurate assertion that Kp index tracking monitors space weather 'before solar particles reach us'—nowcasting provides real-time measurement of ongoing geomagnetic activity. 2. Remove or strictly ground secondary details not present in the reference text (such as the 0-9 scale detail). 3. Adjust narration to focus accurately on near real-time operational nowcasting of Earth's geomagnetic disturbances as described in the GFZ reference."
+      },
+      "metrics": {
+        "word_count": 119,
+        "estimated_duration_sec": 46.1
+      },
+      "rejected_at": "2026-12-30T16:41:49.547903+00:00"
     }
   ]
 }

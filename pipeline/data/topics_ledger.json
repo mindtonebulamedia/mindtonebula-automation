@@ -1346,7 +1346,7 @@
         "weather",
         "wind"
       ],
-      "status": "approved_for_scripting",
+      "status": "rejected_in_qa",
       "created_at": "2026-12-28T16:43:44.625737+00:00"
     },
     {
@@ -1494,6 +1494,55 @@
       ],
       "status": "approved_for_scripting",
       "created_at": "2026-12-29T22:28:58.769770+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-thinks-tasks-get-easier-tomorrow",
+      "pillar_id": "brain_psychology",
+      "title_working": "Why Your Brain Thinks Tasks Get Easier Tomorrow",
+      "hook_1_to_3_sec": "When you put off a task until tomorrow, your brain isn't being lazy—it's running a flawed math equation.",
+      "central_concept": "Neuroscientists discovered that procrastination is driven by how the dorsomedial prefrontal cortex calculates effort over time. The brain heavily discounts the expected effort cost of a task when pushed to the future, making tomorrow's work feel dramatically less exhausting than doing it right now.",
+      "visual_metaphor": "A glowing 3D balance scale comparing 'Today' versus 'Tomorrow'. For today, the effort block is massive and heavy, but as the task slides into tomorrow, the effort block shrinks into a tiny feather while the reward coin stays the exact same size.",
+      "cta_angle": "Ever notice your brain tricking you into thinking tomorrow's workload will feel lighter? Subscribe to MindToNebula for more real brain science.",
+      "source_id": "PMID:36163352",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36163352/",
+      "source_institution": "Nature communications",
+      "concept_tokens": [
+        "calculates",
+        "cortex",
+        "cost",
+        "discounts",
+        "discovered",
+        "doing",
+        "dorsomedial",
+        "dramatically",
+        "driven",
+        "easier",
+        "effort",
+        "exhausting",
+        "expected",
+        "feel",
+        "future",
+        "get",
+        "heavily",
+        "less",
+        "making",
+        "neuroscientists",
+        "now",
+        "over",
+        "prefrontal",
+        "procrastination",
+        "pushed",
+        "right",
+        "task",
+        "tasks",
+        "than",
+        "thinks",
+        "time",
+        "tomorrow",
+        "work"
+      ],
+      "status": "approved_for_scripting",
+      "created_at": "2026-12-30T16:39:52.286928+00:00"
     }
   ]
 }

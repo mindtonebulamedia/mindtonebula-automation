@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-30T06:44:15.098936+00:00",
+  "generated_at_utc": "2026-12-30T16:41:52.509596+00:00",
   "brand": "MindToNebula",
   "billing_policy": "STRICT_FREE_TIER_ONLY_NO_AUTO_BILLING",
   "overall_status": "HEALTHY_0_DOLLAR",
   "stop_pipeline": false,
   "tracked_usage": {
-    "gemini_requests_today_local": 0,
-    "gemini_requests_month_local": 120,
+    "gemini_requests_today_local": 5,
+    "gemini_requests_month_local": 125,
     "gemini_live_upstream_status": "MANUAL CHECK REQUIRED in https://aistudio.google.com/usage",
     "youtube_uploads_today": 0,
     "youtube_uploads_daily_limit": 100,
@@ -25,11 +25,11 @@
     "status": "OK",
     "repo": "mindtonebulamedia/mindtonebula-automation",
     "visibility": "public",
-    "days_since_last_commit": 0.1,
+    "days_since_last_commit": 0.4,
     "disabled_workflows": [],
-    "monthly_runs_count": 61,
-    "estimated_monthly_minutes": 213.5,
-    "last_commit_utc": "2026-12-30T04:55:02Z"
+    "monthly_runs_count": 62,
+    "estimated_monthly_minutes": 217.0,
+    "last_commit_utc": "2026-12-30T06:44:17Z"
   },
   "active_alerts": []
 }
