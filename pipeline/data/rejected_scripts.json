@@ -56,6 +56,39 @@
         "estimated_duration_sec": 46.1
       },
       "rejected_at": "2026-12-30T16:41:49.547903+00:00"
+    },
+    {
+      "topic_slug": "the-brain-s-secret-internal-cleanup-crew",
+      "source_id": "PMID:38722789",
+      "deterministic_failures": [
+        "Word count 91 outside required [110, 152] (~45-60s) range."
+      ],
+      "audit_result": {
+        "factual_hallucination_detected": false,
+        "unsupported_claims": [
+          "\"Your aging immune system quietly reshapes your brain.\" overstates the source, which describes a bidirectional relationship between dysregulated aging immunity and neuroinflammation rather than confirming the brain is reshaped.",
+          "\"Here is the part nobody expects.\" falsely frames a well-established neuroscience fact (microglia play a role in neuroinflammation) as an unexpected twist.",
+          "\"These sentinels are directly involved in conditions ranging from age-related macular degeneration to tuberculous meningitis.\" slightly overstates the source, which only says the special issue examines the role of microglia in those diseases.",
+          "\"Understanding these complex neurological pathways is the key to unlocking future treatments.\" exaggerates the source's measured phrasing (\"identifies potential avenues for therapeutic intervention\").",
+          "\"According to research published in the journal Aging and Disease\" mildly mischaracterizes PMID:38722789, which is an editorial overview of a special issue rather than a single primary research study."
+        ],
+        "medical_advice_detected": false,
+        "cta_present_and_relevant": false,
+        "scores": {
+          "hook_strength": 12,
+          "scientific_accuracy": 15,
+          "storytelling_clarity": 10,
+          "pacing_and_visual_fit": 12,
+          "cta_quality": 11
+        },
+        "total_score": 60,
+        "revision_instructions": "1. Cut generic AI filler in lines 2-4 (\"As we grow older, our bodies undergo massive changes,\" \"a hidden battle brews,\" \"Here is the part nobody expects\")—it wastes over a third of the 91-word script and sounds robotic. 2. Open with a concrete, accurate tension grounded directly in the editorial (e.g., the bidirectional link between an aging, dysregulated immune system and brain neuroinflammation). 3. Correctly identify the source as an editorial/special issue overview in Aging and Disease rather than a single research study, and soften overstated claims (\"directly involved,\" \"the key to unlocking future treatments\") to match the source's actual scope (\"examines the role of,\" \"potential avenues for therapeutic intervention\"). 4. Replace abstract phrases (\"massive changes,\" \"complex neurological pathways\") with concrete, visualizable points actually in the abstract—such as blood flow assessment, saliva-based Alzheimer's biomarkers, MDSCs in Multiple Sclerosis, or stem cell/extracellular vesicle therapies for stroke—and briefly clarify why AMD and TBM are mentioned so the script doesn't feel like an abrupt name-drop. 5. Replace the generic template CTA (\"What neurological mystery should we decode next?\") with a 3-5s CTA specifically linked to this topic (e.g., asking viewers whether to cover the gut-brain axis, saliva biomarkers, or blood flow next from the same special issue)."
+      },
+      "metrics": {
+        "word_count": 91,
+        "estimated_duration_sec": 35.2
+      },
+      "rejected_at": "2026-12-31T22:35:17.342842+00:00"
     }
   ]
 }

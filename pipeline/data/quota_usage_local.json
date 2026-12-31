@@ -2911,6 +2911,60 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-31T22:31:29.054423+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-helium",
+      "prompt_tokens": 894,
+      "output_tokens": 283,
+      "total_tokens": 3794
+    },
+    {
+      "timestamp_utc": "2026-12-31T22:32:19.273007+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-helium",
+      "prompt_tokens": 1787,
+      "output_tokens": 1720,
+      "total_tokens": 13979
+    },
+    {
+      "timestamp_utc": "2026-12-31T22:32:42.420034+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 1005,
+      "output_tokens": 301,
+      "total_tokens": 2275
+    },
+    {
+      "timestamp_utc": "2026-12-31T22:34:14.291164+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_revision",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1861,
+      "output_tokens": 1228,
+      "total_tokens": 3089
+    },
+    {
+      "timestamp_utc": "2026-12-31T22:35:17.342747+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-helium",
+      "prompt_tokens": 997,
+      "output_tokens": 646,
+      "total_tokens": 5808
+    },
+    {
+      "timestamp_utc": "2026-12-31T22:35:25.667790+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }
