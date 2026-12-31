@@ -2789,6 +2789,128 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:42:50.550045+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 749,
+      "output_tokens": 229,
+      "total_tokens": 978
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:43:29.355000+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 1789,
+      "output_tokens": 1531,
+      "total_tokens": 7312
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:43:58.308431+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 1078,
+      "output_tokens": 138,
+      "total_tokens": 2166
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:45:25.293998+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_revision",
+      "model": "gemini-helium",
+      "prompt_tokens": 1901,
+      "output_tokens": 1765,
+      "total_tokens": 9383
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:46:16.662335+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 1127,
+      "output_tokens": 138,
+      "total_tokens": 1265
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:48:08.396170+00:00",
+      "phase": "phase5_video_producer",
+      "step": "plan_scene_queries",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_tokens": 559,
+      "output_tokens": 644,
+      "total_tokens": 1203
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:48:46.419958+00:00",
+      "phase": "phase5_video_producer",
+      "step": "rerank_scene_clips",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 3822,
+      "output_tokens": 54,
+      "total_tokens": 5689
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:48:47.709254+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:48:49.492550+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:48:50.906448+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:48:52.562063+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:50:54.413470+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:50:57.362226+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded how-your-gut-bacteria-talks-directly-to-your-brain -> 1CcpV2RXA6w"
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:51:00.915941+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }

@@ -2100,6 +2100,107 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-30T22:38:22.820041+00:00"
+    },
+    {
+      "topic_slug": "how-your-gut-bacteria-talks-directly-to-your-brain",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:21876150",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/21876150/",
+      "source_institution": "Proceedings of the National Academy of Sciences of the United States of America",
+      "youtube_title": "How Your Gut Bacteria Talk Directly to Your Brain",
+      "hook_1_to_3_sec": "Your gut microbes have a hotline to your brain.",
+      "setup_paradox": "And we're not just talking about digestion. Those tiny passengers can shift how your brain handles stress.",
+      "mechanism_core": "In healthy mice, a bacterium called Lactobacillus rhamnosus directly shifted brain chemistry. Here is the twist nobody expects. That gut microbe altered GABA receptors, the brain's main calming system, inside regions like the amygdala and hippocampus. Published in the Proceedings of the National Academy of Sciences, the study showed lower stress hormone spikes and fewer anxious behaviors. Then researchers cut the vagus nerve, and every single effect vanished completely.",
+      "payoff": "That hidden nerve highway shows how physically connected your gut and emotions really are.",
+      "cta_narration": "Would you guess microbes wire straight to your brain? Tell us below, and follow MindToNebula.",
+      "cta_visual_cue": "Animated MindToNebula end-badge glowing in #38BDF8 and #F59E0B on #0A0F1E backdrop, with on-screen comment prompt overlay: 'Did you expect a gut-to-brain hotline? Comment below!'",
+      "full_narration": "Your gut microbes have a hotline to your brain. And we're not just talking about digestion. Those tiny passengers can shift how your brain handles stress. In healthy mice, a bacterium called Lactobacillus rhamnosus directly shifted brain chemistry. Here is the twist nobody expects. That gut microbe altered GABA receptors, the brain's main calming system, inside regions like the amygdala and hippocampus. Published in the Proceedings of the National Academy of Sciences, the study showed lower stress hormone spikes and fewer anxious behaviors. Then researchers cut the vagus nerve, and every single effect vanished completely. That hidden nerve highway shows how physically connected your gut and emotions really are. Would you guess microbes wire straight to your brain? Tell us below, and follow MindToNebula.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "narration_segment": "Your gut microbes have a hotline to your brain.",
+          "caption_text": "Gut Hotline To Your Brain",
+          "visual_prompt": "9:16 vertical stylized motion graphic on deep navy #0A0F1E background: a translucent silhouette of a human torso revealing glowing amber #F59E0B gut microbes firing electric cyan #38BDF8 light pulses upward along the glowing vagus nerve cable straight into the brain like fiber-optic data.",
+          "citation_badge": ""
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3.5,
+          "end_sec": 10.5,
+          "narration_segment": "And we're not just talking about digestion. Those tiny passengers can shift how your brain handles stress.",
+          "caption_text": "More Than Just Digestion",
+          "visual_prompt": "9:16 vertical editorial infographic on #0A0F1E background: camera glides down from a stress-lit #F59E0B pulsing brain silhouette into a stylized digestive tract illuminated with orbiting #38BDF8 bacterial nodes connected by data arcs.",
+          "citation_badge": ""
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 10.5,
+          "end_sec": 18.0,
+          "narration_segment": "In healthy mice, a bacterium called Lactobacillus rhamnosus directly shifted brain chemistry. Here is the twist nobody expects.",
+          "caption_text": "Here Is The Big Twist",
+          "visual_prompt": "9:16 vertical motion graphic on #0A0F1E background: minimal glowing cyan #38BDF8 outline of a mouse alongside a magnified floating capsule labeled 'Lactobacillus rhamnosus', shifting dramatically into a zoomed-in glowing neural network snapshot in warm amber #F59E0B.",
+          "citation_badge": "Source: Proceedings of the National Academy of Sciences of the United States of America"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 18.0,
+          "end_sec": 27.5,
+          "narration_segment": "That gut microbe altered GABA receptors, the brain's main calming system, inside regions like the amygdala and hippocampus.",
+          "caption_text": "Rewiring Your Calming System",
+          "visual_prompt": "9:16 vertical brain cross-section diagram on #0A0F1E background: glowing #38BDF8 fiber-optic signals illuminate the amygdala and hippocampus in amber #F59E0B, with stylized geometric GABA receptor nodes visibly pulsing and rearranging.",
+          "citation_badge": "Source: Proceedings of the National Academy of Sciences of the United States of America"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 27.5,
+          "end_sec": 40.5,
+          "narration_segment": "Published in the Proceedings of the National Academy of Sciences, the study showed lower stress hormone spikes and fewer anxious behaviors. Then researchers cut the vagus nerve, and every single effect vanished completely.",
+          "caption_text": "Cut The Nerve, Zero Effect",
+          "visual_prompt": "9:16 vertical split-phase motion graphic on #0A0F1E background: sleek minimalist wave line representing stress hormone spikes drops smoothly downward in #38BDF8, then a bright cyan fiber-optic vagus nerve line snaps cleanly in the middle, causing brain pulse glow to fade instantly to dim slate.",
+          "citation_badge": "Source: Proceedings of the National Academy of Sciences of the United States of America"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 40.5,
+          "end_sec": 52.0,
+          "narration_segment": "That hidden nerve highway shows how physically connected your gut and emotions really are. Would you guess microbes wire straight to your brain? Tell us below, and follow MindToNebula.",
+          "caption_text": "Gut Wired To Your Emotions",
+          "visual_prompt": "9:16 vertical wide editorial pullback on #0A0F1E background: the glowing vagus nerve reconnects gut and brain with rhythmic cyan #38BDF8 and amber #F59E0B light pulses before smoothly transitioning into the MindToNebula geometric logo badge and comment prompt overlay.",
+          "citation_badge": ""
+        }
+      ],
+      "youtube_description": "Inside your gut, specific bacteria can influence brain chemistry and emotional behavior by sending signals straight up the vagus nerve. Research in healthy mice showed that Lactobacillus rhamnosus altered GABA receptors and lowered stress responses until that physical nerve pathway was cut.\n\nSource: Proceedings of the National Academy of Sciences of the United States of America (PMID:21876150) — https://pubmed.ncbi.nlm.nih.gov/21876150/\n\nSubscribe to MindToNebula for science Shorts that reveal the hidden systems inside your mind, body, and universe.\n\n#BrainScience #GutBrainAxis #Microbiome #Neuroscience #MindToNebula",
+      "youtube_tags": [
+        "gut brain axis",
+        "gut bacteria",
+        "microbiome",
+        "vagus nerve",
+        "GABA receptors",
+        "Lactobacillus rhamnosus",
+        "neuroscience",
+        "brain science",
+        "anxiety science",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 124,
+        "estimated_duration_sec": 48.0,
+        "qa_score": 95,
+        "scores_breakdown": {
+          "hook_strength": 19,
+          "scientific_accuracy": 20,
+          "storytelling_clarity": 19,
+          "pacing_and_visual_fit": 18,
+          "cta_quality": 19
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2026-12-31T16:46:16.662430+00:00"
     }
   ]
 }

@@ -1267,6 +1267,65 @@
       "youtube_url": "https://www.youtube.com/shorts/UMyiSvCIo24",
       "scheduled_publish_at_utc": "2026-12-30T23:30:00Z",
       "uploaded_at_utc": "2026-12-30T22:42:58.354341+00:00"
+    },
+    {
+      "topic_slug": "how-your-gut-bacteria-talks-directly-to-your-brain",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:21876150",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/21876150/",
+      "video_path": "output/videos/how-your-gut-bacteria-talks-directly-to-your-brain.mp4",
+      "youtube_title": "How Your Gut Bacteria Talk Directly to Your Brain",
+      "youtube_description": "Inside your gut, specific bacteria can influence brain chemistry and emotional behavior by sending signals straight up the vagus nerve. Research in healthy mice showed that Lactobacillus rhamnosus altered GABA receptors and lowered stress responses until that physical nerve pathway was cut.\n\nSource: Proceedings of the National Academy of Sciences of the United States of America (PMID:21876150) — https://pubmed.ncbi.nlm.nih.gov/21876150/\n\nSubscribe to MindToNebula for science Shorts that reveal the hidden systems inside your mind, body, and universe.\n\n#BrainScience #GutBrainAxis #Microbiome #Neuroscience #MindToNebula",
+      "youtube_tags": [
+        "gut brain axis",
+        "gut bacteria",
+        "microbiome",
+        "vagus nerve",
+        "GABA receptors",
+        "Lactobacillus rhamnosus",
+        "neuroscience",
+        "brain science",
+        "anxiety science",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "AI Science Visual (FLUX.1)",
+        "Pixabay Video (#152923)",
+        "Pixabay Video (#278388)",
+        "Pixabay Video (#314351)",
+        "Pixabay Video (#38719)",
+        "Wikimedia (CC BY 3.0)"
+      ],
+      "used_media_uids": [
+        "ai_cf:afe6713c7d63",
+        "pixabay:314351",
+        "pixabay:38719",
+        "ai_cf:939837490e13",
+        "wiki:28bcbf30e4",
+        "ai_cf:e9f6d469f96c",
+        "pixabay:152923",
+        "ai_cf:c0ecb629890f",
+        "pixabay:278388"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 13938121,
+        "duration_sec": 46.4,
+        "resolution": "1080x1920",
+        "scene_count": 9,
+        "unique_stock_clips": 9,
+        "ai_generated_scenes": 4,
+        "mean_volume_db": -15.0,
+        "cta_start_sec": 40.77,
+        "cta_duration_sec": 5.63,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2026-12-31T16:50:50.769803+00:00",
+      "youtube_video_id": "1CcpV2RXA6w",
+      "youtube_url": "https://www.youtube.com/shorts/1CcpV2RXA6w",
+      "scheduled_publish_at_utc": "2026-12-31T17:30:00Z",
+      "uploaded_at_utc": "2026-12-31T16:50:57.364865+00:00"
     }
   ]
 }

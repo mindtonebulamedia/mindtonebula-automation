@@ -1441,7 +1441,7 @@
         "through",
         "vagus"
       ],
-      "status": "approved_for_scripting",
+      "status": "script_approved",
       "created_at": "2026-12-29T16:42:38.131860+00:00"
     },
     {
@@ -1597,6 +1597,52 @@
       ],
       "status": "approved_for_scripting",
       "created_at": "2026-12-30T22:33:52.339523+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-forces-you-to-sleep-after-heart-damage",
+      "pillar_id": "human_body",
+      "title_working": "Why Your Brain Forces You to Sleep After Heart Damage",
+      "hook_1_to_3_sec": "When your heart suffers an injury, your immune system does something extraordinary: it hijacks your brain to force you to sleep.",
+      "central_concept": "Following a myocardial infarction, immune cells called monocytes travel to the brain's thalamus to trigger deep slow-wave sleep. This sleep response dampens sympathetic nervous system activity, lowering heart inflammation and promoting tissue repair.",
+      "visual_metaphor": "A 3D animation starting at a pulsing heart, tracing glowing immune cells traveling up the spinal cord into the brain, lighting up a specific thalamus region, and transitioning the brainwaves into slow, deep delta waves while the heart rate calms.",
+      "cta_angle": "What other hidden loops exist between your immune system and your brain? Let us know in the comments.",
+      "source_id": "PMID:39478215",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39478215/",
+      "source_institution": "Nature",
+      "concept_tokens": [
+        "activity",
+        "after",
+        "called",
+        "cells",
+        "damage",
+        "dampens",
+        "deep",
+        "following",
+        "forces",
+        "heart",
+        "immune",
+        "infarction",
+        "inflammation",
+        "lowering",
+        "monocytes",
+        "myocardial",
+        "nervous",
+        "promoting",
+        "repair",
+        "response",
+        "sleep",
+        "slow",
+        "sympathetic",
+        "system",
+        "thalamus",
+        "tissue",
+        "travel",
+        "trigger",
+        "wave",
+        "you"
+      ],
+      "status": "approved_for_scripting",
+      "created_at": "2026-12-31T16:42:01.474331+00:00"
     }
   ]
 }

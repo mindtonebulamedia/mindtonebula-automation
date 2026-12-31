@@ -183,6 +183,19 @@
       "scheduled_publish_at_utc": "2026-12-30T23:30:00Z",
       "contains_synthetic_media": false,
       "uploaded_at_utc": "2026-12-30T22:42:58.354341+00:00"
+    },
+    {
+      "topic_slug": "how-your-gut-bacteria-talks-directly-to-your-brain",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:21876150",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/21876150/",
+      "youtube_video_id": "1CcpV2RXA6w",
+      "youtube_url": "https://www.youtube.com/shorts/1CcpV2RXA6w",
+      "youtube_title": "How Your Gut Bacteria Talk Directly to Your Brain",
+      "privacy_status": "private",
+      "scheduled_publish_at_utc": "2026-12-31T17:30:00Z",
+      "contains_synthetic_media": false,
+      "uploaded_at_utc": "2026-12-31T16:50:57.364865+00:00"
     }
   ]
 }

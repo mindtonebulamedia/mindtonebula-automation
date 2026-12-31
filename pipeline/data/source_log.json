@@ -341,6 +341,16 @@
       "source_url": "https://doi.org/10.1088/1538-3873/acd1b5",
       "publication_date": "2023",
       "verified_at": "2026-12-30T22:33:52.339523+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-forces-you-to-sleep-after-heart-damage",
+      "pillar_id": "human_body",
+      "source_id": "PMID:39478215",
+      "source_type": "NIH PubMed",
+      "source_institution": "Nature",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39478215/",
+      "publication_date": "2024",
+      "verified_at": "2026-12-31T16:42:01.474331+00:00"
     }
   ]
 }
