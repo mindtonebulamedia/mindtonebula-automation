@@ -89,6 +89,38 @@
         "estimated_duration_sec": 35.2
       },
       "rejected_at": "2026-12-31T22:35:17.342842+00:00"
+    },
+    {
+      "topic_slug": "why-the-james-webb-telescope-sees-better-than-expected",
+      "source_id": "DOI:10.1088/1538-3873/acd1b5",
+      "deterministic_failures": [
+        "Word count 103 outside required [110, 152] (~45-60s) range."
+      ],
+      "audit_result": {
+        "factual_hallucination_detected": false,
+        "unsupported_claims": [
+          "\"Twenty-six years of building space history\" reframes the source timeline; the abstract states a small committee report proposed the vision 26 years ago, not 26 years of continuous construction.",
+          "\"a four-meter infrared telescope\" omits the source qualifier \"at least 4 m.\"",
+          "\"And here is the part nobody expects\" is unsubstantiated hyperbole/filler.",
+          "\"reveal the universe sharper than ever\" is an unsupported superlative; the source only states image quality is \"much better than expected.\""
+        ],
+        "medical_advice_detected": false,
+        "cta_present_and_relevant": false,
+        "scores": {
+          "hook_strength": 11,
+          "scientific_accuracy": 15,
+          "storytelling_clarity": 11,
+          "pacing_and_visual_fit": 13,
+          "cta_quality": 8
+        },
+        "total_score": 58,
+        "revision_instructions": "1. Align title and content: the title promises \"Why\" JWST beat expectations, but neither the draft nor the provided abstract explains the technical reasons why; either retitle to match what the source supports or source the engineering details. 2. Strengthen the hook and cut generic filler: replace \"Twenty-six years of building space history just paid off\" and the cliché \"And here is the part nobody expects\" with a punchy, topic-specific contrast between the proposed minimum 4 m vision and the 6.5 m reality. 3. Tighten factual accuracy: say the vision began 26 years ago in a small committee report, restore \"at least\" four meters, and remove \"sharper than ever.\" Consider briefly mentioning the US/Europe/Canada partnership or 20+ year mission potential from the source to add substance. 4. Smooth pacing on the citation: reading the full journal name aloud drags the middle; cite it concisely in voiceover while showing the full name on screen and in the description. 5. Replace the generic boilerplate CTA (\"What cosmic mystery should we explore next?\") and matching visual cue with a natural 3-5s topic-linked prompt tied directly to JWST (e.g., asking what distant target or infrared view viewers want Webb to capture next, followed by following MindToNebula)."
+      },
+      "metrics": {
+        "word_count": 103,
+        "estimated_duration_sec": 39.9
+      },
+      "rejected_at": "2027-01-01T22:33:53.850771+00:00"
     }
   ]
 }

@@ -1595,7 +1595,7 @@
         "wavelengths",
         "webb"
       ],
-      "status": "approved_for_scripting",
+      "status": "rejected_in_qa",
       "created_at": "2026-12-30T22:33:52.339523+00:00"
     },
     {
@@ -1749,6 +1749,54 @@
       ],
       "status": "approved_for_scripting",
       "created_at": "2027-01-01T16:39:26.836484+00:00"
+    },
+    {
+      "topic_slug": "how-sleep-loss-breaks-your-stress-hub",
+      "pillar_id": "human_body",
+      "title_working": "How Sleep Loss Breaks Your Stress Hub",
+      "hook_1_to_3_sec": "When your circadian rhythm shatters, your brain's master stress system stops responding normally.",
+      "central_concept": "Chronic sleep desynchrony disrupts the Hypothalamic-Pituitary-Adrenal (HPA) axis, altering stress hormone regulation and immune cell counts. Research shows that targeted biological interventions like vitamin D3 can help restore proper HPA axis feedback loops and immune balance.",
+      "visual_metaphor": "An animation of a glowing brain structure (the hypothalamus) connected to the adrenal glands via pulsing neural pathways that flicker and desynchronize as a digital clock spins wildly.",
+      "cta_angle": "How many hours of sleep did you actually get last week? Let us know in the comments.",
+      "source_id": "PMID:41273001",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41273001/",
+      "source_institution": "Brain and behavior",
+      "concept_tokens": [
+        "adrenal",
+        "altering",
+        "axis",
+        "balance",
+        "biological",
+        "breaks",
+        "can",
+        "cell",
+        "chronic",
+        "counts",
+        "desynchrony",
+        "disrupts",
+        "feedback",
+        "help",
+        "hormone",
+        "hpa",
+        "hub",
+        "hypothalamic",
+        "immune",
+        "interventions",
+        "like",
+        "loops",
+        "loss",
+        "pituitary",
+        "proper",
+        "regulation",
+        "restore",
+        "shows",
+        "sleep",
+        "stress",
+        "targeted",
+        "vitamin"
+      ],
+      "status": "approved_for_scripting",
+      "created_at": "2027-01-01T22:29:19.830516+00:00"
     }
   ]
 }
