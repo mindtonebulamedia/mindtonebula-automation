@@ -1541,7 +1541,7 @@
         "tomorrow",
         "work"
       ],
-      "status": "approved_for_scripting",
+      "status": "script_approved",
       "created_at": "2026-12-30T16:39:52.286928+00:00"
     },
     {
@@ -1705,6 +1705,50 @@
       ],
       "status": "approved_for_scripting",
       "created_at": "2026-12-31T22:30:33.439826+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-s-immune-cells-control-fat",
+      "pillar_id": "brain_psychology",
+      "title_working": "How Your Brain's Immune Cells Control Fat",
+      "hook_1_to_3_sec": "Your brain cells don't just pass signals—they actively manage specialized fats to clean up microscopic damage.",
+      "central_concept": "Microglia, the resident immune cells of the brain, selectively regulate specific lipid accumulation in response to protein plaque buildup. Research reveals that these cells act as specialized metabolic regulators, controlling how distinct fat molecules are processed around affected brain tissues.",
+      "visual_metaphor": "A 3D microscopic animation zooming into a neural tissue network, showing star-shaped microglial cells extending arms to surround glowing protein clusters while processing floating lipid droplets.",
+      "cta_angle": "What microscopic feature of human biology fascinates you most? Let us know below and subscribe to MindToNebula for real science.",
+      "source_id": "PMID:41093842",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41093842/",
+      "source_institution": "Nature communications",
+      "concept_tokens": [
+        "accumulation",
+        "act",
+        "affected",
+        "around",
+        "buildup",
+        "cells",
+        "control",
+        "controlling",
+        "distinct",
+        "fat",
+        "immune",
+        "lipid",
+        "metabolic",
+        "microglia",
+        "molecules",
+        "plaque",
+        "processed",
+        "protein",
+        "regulate",
+        "regulators",
+        "resident",
+        "response",
+        "reveals",
+        "selectively",
+        "specialized",
+        "specific",
+        "these",
+        "tissues"
+      ],
+      "status": "approved_for_scripting",
+      "created_at": "2027-01-01T16:39:26.836484+00:00"
     }
   ]
 }

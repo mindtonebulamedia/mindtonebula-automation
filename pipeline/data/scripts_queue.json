@@ -2201,6 +2201,106 @@
       },
       "status": "video_ready",
       "created_at": "2026-12-31T16:46:16.662430+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-thinks-tasks-get-easier-tomorrow",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:36163352",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36163352/",
+      "source_institution": "Nature communications",
+      "youtube_title": "Why Your Brain Thinks Tomorrow Is So Easy",
+      "hook_1_to_3_sec": "Your brain is lying about how hard tomorrow will be.",
+      "setup_paradox": "When you put off a task, you probably feel like you're just being lazy. But lab experiments and administrative paperwork tracking reveal a much deeper cognitive bias at play.",
+      "mechanism_core": "Researchers using brain scans in Nature Communications discovered that procrastination might stem from how your dorsomedial prefrontal cortex signals expected effort cost. As tasks are pushed into the future, your brain sharply discounts that effort. And here's the twist: the expected reward barely drops at all. This creates a flawed math equation where tomorrow's work feels dramatically less demanding than doing it right now.",
+      "payoff": "Your mind tricks you into postponing chores because it scales down future effort while keeping the reward looking just as good.",
+      "cta_narration": "Notice your brain pulling this delay trick? Subscribe to MindToNebula for more real science.",
+      "cta_visual_cue": "Animated MindToNebula end-badge with text overlay: 'Notice your brain pulling this delay trick?'",
+      "full_narration": "Your brain is lying about how hard tomorrow will be. When you put off a task, you probably feel like you're just being lazy. But lab experiments and administrative paperwork tracking reveal a much deeper cognitive bias at play. Researchers using brain scans in Nature Communications discovered that procrastination might stem from how your dorsomedial prefrontal cortex signals expected effort cost. As tasks are pushed into the future, your brain sharply discounts that effort. And here's the twist: the expected reward barely drops at all. This creates a flawed math equation where tomorrow's work feels dramatically less demanding than doing it right now. Your mind tricks you into postponing chores because it scales down future effort while keeping the reward looking just as good. Notice your brain pulling this delay trick? Subscribe to MindToNebula for more real science.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0,
+          "end_sec": 3,
+          "narration_segment": "Your brain is lying about how hard tomorrow will be.",
+          "caption_text": "Your brain is lying.",
+          "visual_prompt": "Cinematic 9:16 dark sci-fi lab background (#0A0F1E) with a glowing electric blue (#38BDF8) clock ticking towards tomorrow, bold minimalist typography.",
+          "citation_badge": ""
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3,
+          "end_sec": 12,
+          "narration_segment": "When you put off a task, you probably feel like you're just being lazy. But lab experiments and administrative paperwork tracking reveal a much deeper cognitive bias at play.",
+          "caption_text": "It's not just laziness.",
+          "visual_prompt": "Clean 3D motion graphic showing a floating stack of paperwork sliding away from the camera into a dark grid.",
+          "citation_badge": ""
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 12,
+          "end_sec": 24,
+          "narration_segment": "Researchers using brain scans in Nature Communications discovered that procrastination might stem from how your dorsomedial prefrontal cortex signals expected effort cost.",
+          "caption_text": "Brain scans reveal the trigger.",
+          "visual_prompt": "An anatomical 3D holographic render of a human brain on a dark backdrop, with the dorsomedial prefrontal cortex lighting up in bright amber (#F59E0B).",
+          "citation_badge": "Source: Nature communications"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 24,
+          "end_sec": 40,
+          "narration_segment": "As tasks are pushed into the future, your brain sharply discounts that effort. And here's the twist: the expected reward barely drops at all. This creates a flawed math equation where tomorrow's work feels dramatically less demanding than doing it right now.",
+          "caption_text": "Here's the twist.",
+          "visual_prompt": "A glowing 3D balance scale comparing today versus tomorrow; the effort block shrinks into a tiny fragment while the reward coin stays the exact same size.",
+          "citation_badge": "Source: Nature communications (PMID: 36163352)"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 40,
+          "end_sec": 48,
+          "narration_segment": "Your mind tricks you into postponing chores because it scales down future effort while keeping the reward looking just as good.",
+          "caption_text": "The mind tricks you.",
+          "visual_prompt": "Abstract particle streams converging into a glowing neural network pattern against a deep navy field.",
+          "citation_badge": ""
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 48,
+          "end_sec": 53,
+          "narration_segment": "Notice your brain pulling this delay trick? Subscribe to MindToNebula for more real science.",
+          "caption_text": "Subscribe to MindToNebula.",
+          "visual_prompt": "Sleek animated MindToNebula brand badge glowing in #38BDF8 against a dark gradient background with clean typography.",
+          "citation_badge": ""
+        }
+      ],
+      "youtube_description": "Neuroscience reveals why your brain tricks you into thinking tomorrow's workload will feel much less demanding. Research published in Nature Communications shows how effort discounting drives procrastination. Source: https://pubmed.ncbi.nlm.nih.gov/36163352/. Subscribe to MindToNebula for more real science that makes you think. #Procrastination #Neuroscience #BrainScience #Psychology #MindToNebula",
+      "youtube_tags": [
+        "procrastination",
+        "neuroscience",
+        "brain science",
+        "psychology",
+        "prefrontal cortex",
+        "cognitive bias",
+        "nature communications",
+        "how the brain works",
+        "mindtonebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 138,
+        "estimated_duration_sec": 53.4,
+        "qa_score": 84,
+        "scores_breakdown": {
+          "hook_strength": 18,
+          "scientific_accuracy": 17,
+          "storytelling_clarity": 16,
+          "pacing_and_visual_fit": 16,
+          "cta_quality": 17
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2027-01-01T16:41:57.399588+00:00"
     }
   ]
 }

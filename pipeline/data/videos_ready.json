@@ -1326,6 +1326,62 @@
       "youtube_url": "https://www.youtube.com/shorts/1CcpV2RXA6w",
       "scheduled_publish_at_utc": "2026-12-31T17:30:00Z",
       "uploaded_at_utc": "2026-12-31T16:50:57.364865+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-thinks-tasks-get-easier-tomorrow",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:36163352",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36163352/",
+      "video_path": "output/videos/why-your-brain-thinks-tasks-get-easier-tomorrow.mp4",
+      "youtube_title": "Why Your Brain Thinks Tomorrow Is So Easy",
+      "youtube_description": "Neuroscience reveals why your brain tricks you into thinking tomorrow's workload will feel much less demanding. Research published in Nature Communications shows how effort discounting drives procrastination. Source: https://pubmed.ncbi.nlm.nih.gov/36163352/. Subscribe to MindToNebula for more real science that makes you think. #Procrastination #Neuroscience #BrainScience #Psychology #MindToNebula",
+      "youtube_tags": [
+        "procrastination",
+        "neuroscience",
+        "brain science",
+        "psychology",
+        "prefrontal cortex",
+        "cognitive bias",
+        "nature communications",
+        "how the brain works",
+        "mindtonebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "media_attributions": [
+        "AI Science Visual (FLUX.1)",
+        "Pixabay Video (#130645)",
+        "Pixabay Video (#250487)",
+        "Pixabay Video (#337736)"
+      ],
+      "used_media_uids": [
+        "pixabay:337736",
+        "pixabay:130645",
+        "ai_cf:9633bc7b42a9",
+        "ai_cf:66279c9532e1",
+        "ai_cf:49706cf7be4a",
+        "ai_cf:8890820e6c37",
+        "ai_cf:c38fa82d2f5f",
+        "ai_cf:fd72af81b5bb",
+        "pixabay:250487"
+      ],
+      "video_qa_metrics": {
+        "file_bytes": 11969985,
+        "duration_sec": 48.1,
+        "resolution": "1080x1920",
+        "scene_count": 9,
+        "unique_stock_clips": 9,
+        "ai_generated_scenes": 6,
+        "mean_volume_db": -14.8,
+        "cta_start_sec": 42.27,
+        "cta_duration_sec": 5.83,
+        "cta_verified": true
+      },
+      "status": "scheduled",
+      "produced_at": "2027-01-01T16:46:17.796085+00:00",
+      "youtube_video_id": "HerF2CmXkWw",
+      "youtube_url": "https://www.youtube.com/shorts/HerF2CmXkWw",
+      "scheduled_publish_at_utc": "2027-01-01T17:30:00Z",
+      "uploaded_at_utc": "2027-01-01T16:46:22.709831+00:00"
     }
   ]
 }

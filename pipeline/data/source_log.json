@@ -361,6 +361,16 @@
       "source_url": "https://doi.org/10.1080/00018732.2021.1876991",
       "publication_date": "2020",
       "verified_at": "2026-12-31T22:30:33.439826+00:00"
+    },
+    {
+      "topic_slug": "how-your-brain-s-immune-cells-control-fat",
+      "pillar_id": "brain_psychology",
+      "source_id": "PMID:41093842",
+      "source_type": "NIH PubMed",
+      "source_institution": "Nature communications",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41093842/",
+      "publication_date": "2025",
+      "verified_at": "2027-01-01T16:39:26.836484+00:00"
     }
   ]
 }
