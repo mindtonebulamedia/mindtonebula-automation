@@ -2301,6 +2301,107 @@
       },
       "status": "video_ready",
       "created_at": "2027-01-01T16:41:57.399588+00:00"
+    },
+    {
+      "topic_slug": "why-your-brain-forces-you-to-sleep-after-heart-damage",
+      "pillar_id": "human_body",
+      "source_id": "PMID:39478215",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39478215/",
+      "source_institution": "Nature",
+      "youtube_title": "Why Your Body Forces Deep Sleep After Heart Damage",
+      "hook_1_to_3_sec": "After heart damage, your immune system hijacks your sleep.",
+      "setup_paradox": "It sounds backward. You'd expect a damaged heart to keep your body wired. Instead, it flips a hidden switch that pulls you into deep rest.",
+      "mechanism_core": "Here is the twist nobody expects. Following a heart attack, microglia summon circulating monocytes into your brain's thalamus. Researchers reporting in Nature found those reprogrammed immune cells release TNF, activating neurons that drive deep slow-wave sleep. That sleep dials down sympathetic nerve signals racing to your heart, cutting inflammation and helping tissue heal. Cut that sleep short, and those nerve signals surge right back, worsening heart recovery.",
+      "payoff": "Your sleep is not passive downtime. It is an immune-driven repair circuit protecting your heart.",
+      "cta_narration": "Which immune-brain loop should we decode next? Share this, and follow MindToNebula.",
+      "cta_visual_cue": "Animated MindToNebula end-badge over a slowing #38BDF8 delta wave with text overlay: 'Which immune-brain loop next?'",
+      "full_narration": "After heart damage, your immune system hijacks your sleep. It sounds backward. You'd expect a damaged heart to keep your body wired. Instead, it flips a hidden switch that pulls you into deep rest. Here is the twist nobody expects. Following a heart attack, microglia summon circulating monocytes into your brain's thalamus. Researchers reporting in Nature found those reprogrammed immune cells release TNF, activating neurons that drive deep slow-wave sleep. That sleep dials down sympathetic nerve signals racing to your heart, cutting inflammation and helping tissue heal. Cut that sleep short, and those nerve signals surge right back, worsening heart recovery. Your sleep is not passive downtime. It is an immune-driven repair circuit protecting your heart. Which immune-brain loop should we decode next? Share this, and follow MindToNebula.",
+      "visual_beats": [
+        {
+          "beat_index": 1,
+          "start_sec": 0.0,
+          "end_sec": 3.2,
+          "narration_segment": "After heart damage, your immune system hijacks your sleep.",
+          "caption_text": "Immune system hijacks sleep",
+          "visual_prompt": "9:16 vertical stylized 3D scientific animation on deep navy #0A0F1E background. A glowing amber #F59E0B anatomical heart pulses rapidly with a subtle cracked-amber damage zone, sending electric cyan #38BDF8 signal rings upward toward a translucent wireframe brain silhouette. Crisp editorial motion graphics.",
+          "citation_badge": ""
+        },
+        {
+          "beat_index": 2,
+          "start_sec": 3.2,
+          "end_sec": 13.2,
+          "narration_segment": "It sounds backward. You'd expect a damaged heart to keep your body wired. Instead, it flips a hidden switch that pulls you into deep rest.",
+          "caption_text": "A hidden deep-rest switch",
+          "visual_prompt": "9:16 vertical minimalist motion graphic on #0A0F1E. Split visual tension: jagged amber #F59E0B alert spikes fade away as a glowing cyan #38BDF8 neural switch smoothly flips inside a sleek geometric brain diagram, transitioning sharp lines into soft rhythmic waves.",
+          "citation_badge": ""
+        },
+        {
+          "beat_index": 3,
+          "start_sec": 13.2,
+          "end_sec": 20.4,
+          "narration_segment": "Here is the twist nobody expects. Following a heart attack, microglia summon circulating monocytes into your brain's thalamus.",
+          "caption_text": "Immune cells enter thalamus",
+          "visual_prompt": "9:16 vertical stylized 3D medical animation on #0A0F1E. Glowing cyan #38BDF8 spherical monocytes stream upward from the heart along a luminous vascular pathway into the brain, where delicate branching microglia pull them through the choroid plexus toward a highlighted deep thalamic region glowing amber #F59E0B.",
+          "citation_badge": "Source: Nature"
+        },
+        {
+          "beat_index": 4,
+          "start_sec": 20.4,
+          "end_sec": 27.6,
+          "narration_segment": "Researchers reporting in Nature found those reprogrammed immune cells release TNF, activating neurons that drive deep slow-wave sleep.",
+          "caption_text": "TNF triggers slow-wave sleep",
+          "visual_prompt": "9:16 vertical macro scientific animation on #0A0F1E. Inside the thalamic lateral posterior nucleus, cyan #38BDF8 monocytes release bursts of glowing amber #F59E0B TNF particles that bind to neural receptors, illuminating connected neurons and blooming into broad, smooth #38BDF8 slow-wave delta oscillations across the top of the frame.",
+          "citation_badge": "Source: Nature"
+        },
+        {
+          "beat_index": 5,
+          "start_sec": 27.6,
+          "end_sec": 40.0,
+          "narration_segment": "That sleep dials down sympathetic nerve signals racing to your heart, cutting inflammation and helping tissue heal. Cut that sleep short, and those nerve signals surge right back, worsening heart recovery.",
+          "caption_text": "Deep sleep calms heart",
+          "visual_prompt": "9:16 vertical split-state 3D diagram on #0A0F1E. First, descending amber #F59E0B nerve pulses down the spinal cord dim into calm cyan #38BDF8 streams as the heart slows and inflamed glows recede. Then the delta waves briefly fracture, triggering a flashing surge of amber nerve pulses rushing back down toward the heart.",
+          "citation_badge": "Source: Nature"
+        },
+        {
+          "beat_index": 6,
+          "start_sec": 40.0,
+          "end_sec": 51.0,
+          "narration_segment": "Your sleep is not passive downtime. It is an immune-driven repair circuit protecting your heart. Which immune-brain loop should we decode next? Share this, and follow MindToNebula.",
+          "caption_text": "Follow MindToNebula for more",
+          "visual_prompt": "9:16 vertical clean editorial diagram on #0A0F1E. A unified glowing feedback loop links the calm cyan #38BDF8 heart and brain silhouette in steady harmony, accompanied by slow delta waves. Transitions cleanly into the MindToNebula emblem in #38BDF8 and #F59E0B with an animated question prompt.",
+          "citation_badge": ""
+        }
+      ],
+      "youtube_description": "After a heart attack, immune cells called monocytes travel into the brain's thalamus to trigger deep slow-wave sleep. That restorative sleep dials down sympathetic nerve signals to the heart, helping limit inflammation and protect recovery. Source: Nature (PMID:39478215) — https://pubmed.ncbi.nlm.nih.gov/39478215/ Subscribe to MindToNebula for real science that reveals how your body, brain, and universe really work. #Science #HumanBody #SleepScience #HeartHealth #MindToNebula",
+      "youtube_tags": [
+        "sleep science",
+        "heart health",
+        "immune system",
+        "slow wave sleep",
+        "thalamus",
+        "monocytes",
+        "neuroscience",
+        "human body",
+        "Nature study",
+        "MindToNebula"
+      ],
+      "requires_altered_ai_disclosure": false,
+      "qa_metrics": {
+        "word_count": 128,
+        "estimated_duration_sec": 49.5,
+        "qa_score": 89,
+        "scores_breakdown": {
+          "hook_strength": 18,
+          "scientific_accuracy": 19,
+          "storytelling_clarity": 18,
+          "pacing_and_visual_fit": 17,
+          "cta_quality": 17
+        },
+        "cta_verified": true,
+        "fact_verified": true
+      },
+      "status": "video_ready",
+      "created_at": "2027-01-02T16:31:41.571400+00:00"
     }
   ]
 }

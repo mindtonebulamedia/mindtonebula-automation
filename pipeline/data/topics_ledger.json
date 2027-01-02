@@ -1641,7 +1641,7 @@
         "wave",
         "you"
       ],
-      "status": "approved_for_scripting",
+      "status": "script_approved",
       "created_at": "2026-12-31T16:42:01.474331+00:00"
     },
     {
@@ -1797,6 +1797,49 @@
       ],
       "status": "approved_for_scripting",
       "created_at": "2027-01-01T22:29:19.830516+00:00"
+    },
+    {
+      "topic_slug": "how-black-hole-collisions-ripple-space-time",
+      "pillar_id": "space_universe",
+      "title_working": "How Black Hole Collisions Ripple Space-Time",
+      "hook_1_to_3_sec": "When massive black holes collide, they don't just explode—they warp the fabric of space itself.",
+      "central_concept": "When ultra-dense cosmic objects like black holes spiral toward a collision, their rapid acceleration radiates energy as gravitational waves, stretching and squeezing space-time as they travel across the universe.",
+      "visual_metaphor": "A 3D grid representing space-time stretching and flexing like a liquid surface as two dark, heavy spheres orbit each other at near light speed.",
+      "cta_angle": "Which cosmic mystery should we decode next? Drop your thoughts below and follow MindToNebula.",
+      "source_id": "DOI:10.1103/physrevx.13.041039",
+      "source_url": "https://doi.org/10.1103/physrevx.13.041039",
+      "source_institution": "Physical Review X",
+      "concept_tokens": [
+        "acceleration",
+        "across",
+        "black",
+        "collision",
+        "collisions",
+        "cosmic",
+        "dense",
+        "energy",
+        "gravitational",
+        "hole",
+        "holes",
+        "like",
+        "objects",
+        "radiates",
+        "rapid",
+        "ripple",
+        "spiral",
+        "squeezing",
+        "stretching",
+        "their",
+        "they",
+        "time",
+        "toward",
+        "travel",
+        "ultra",
+        "universe",
+        "waves"
+      ],
+      "status": "approved_for_scripting",
+      "created_at": "2027-01-02T16:29:20.772491+00:00"
     }
   ]
 }

@@ -3168,6 +3168,137 @@
       "prompt_tokens": 0,
       "output_tokens": 0,
       "total_tokens": 0
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:30:00.321231+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 614,
+      "output_tokens": 206,
+      "total_tokens": 1175
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:30:21.130799+00:00",
+      "phase": "phase3_topic_researcher",
+      "step": "distill_topic",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 556,
+      "output_tokens": 196,
+      "total_tokens": 1498
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:30:46.582327+00:00",
+      "phase": "phase4_script_engine",
+      "step": "scriptwriter_draft",
+      "model": "gemini-helium",
+      "prompt_tokens": 1844,
+      "output_tokens": 1766,
+      "total_tokens": 8530
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:31:41.571318+00:00",
+      "phase": "phase4_script_engine",
+      "step": "fact_and_qa_audit",
+      "model": "gemini-helium",
+      "prompt_tokens": 1139,
+      "output_tokens": 136,
+      "total_tokens": 3705
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:32:49.989426+00:00",
+      "phase": "phase5_video_producer",
+      "step": "plan_scene_queries",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 566,
+      "output_tokens": 624,
+      "total_tokens": 2780
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:33:09.610115+00:00",
+      "phase": "phase5_video_producer",
+      "step": "rerank_scene_clips",
+      "model": "gemini-3.6-flash",
+      "prompt_tokens": 3829,
+      "output_tokens": 53,
+      "total_tokens": 6098
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:33:11.066166+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:33:12.674756+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:33:14.489499+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:33:16.010087+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:33:17.750818+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:33:19.597900+00:00",
+      "phase": "phase5_video_producer",
+      "step": "ai_image_cloudflare_flux",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:34:42.908567+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_channels_list",
+      "model": "youtube_data_api_v3",
+      "details": "Verify MindToNebula channel identity"
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:34:44.978834+00:00",
+      "phase": "phase6_youtube_publisher",
+      "step": "youtube_videos_insert",
+      "model": "youtube_data_api_v3",
+      "details": "Uploaded why-your-brain-forces-you-to-sleep-after-heart-damage -> JVxBMHkumDo"
+    },
+    {
+      "timestamp_utc": "2027-01-02T16:34:47.540307+00:00",
+      "phase": "phase6_notifier",
+      "step": "gmail_smtp_send",
+      "model": "gmail_smtp_free",
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
     }
   ]
 }
